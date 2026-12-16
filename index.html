@@ -34,23 +34,41 @@
     <p class="eyebrow">생활비 아끼는 비교 상점</p>
     <h1>살림살이, 숫자로<br>비교해 고르는 가게</h1>
     <p class="desc">전기요금·스펙·가격을 직접 계산해 정리한 살림용품만 모았어요.</p>
-    <div class="search">🔎 <b>상품·키워드 검색</b>&nbsp;— 예: 욕실 온풍기</div>
+    <div class="search">
+      <span class="sico" aria-hidden="true">🔎</span>
+      <input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="상품·키워드 검색 — 예: 욕실 온풍기" aria-label="상품·키워드 검색">
+      <button id="qclear" type="button" class="sclear" aria-label="검색어 지우기" hidden>✕</button>
+    </div>
   </section>
 
-  <nav class="chips">
-    <a class="on">전체</a>
-    <a>겨울 난방</a>
-    <a>욕실</a>
-    <a>사무실</a>
-    <a>자동차</a>
-    <a>여행 준비물</a>
+  <nav class="chips" aria-label="상품 카테고리">
+    <button type="button" class="on" data-cat="" aria-pressed="true">전체</button>
+    <button type="button" data-cat="겨울 난방" aria-pressed="false">겨울 난방</button>
+    <button type="button" data-cat="욕실" aria-pressed="false">욕실</button>
+    <button type="button" data-cat="사무실" aria-pressed="false">사무실</button>
+    <button type="button" data-cat="자동차" aria-pressed="false">자동차</button>
+    <button type="button" data-cat="여행 준비물" aria-pressed="false">여행 준비물</button>
   </nav>
 
-  <section>
+  <p class="filterbar" id="filterbar" aria-live="polite" hidden></p>
+
+  <div class="empty" id="empty-cat" hidden>
+    <div class="eico" aria-hidden="true">🧺</div>
+    <p class="etitle">아직 준비 중인 상품이에요. 곧 채워질 예정입니다.</p>
+    <p class="edesc">다른 카테고리를 눌러 먼저 둘러보세요.</p>
+  </div>
+
+  <div class="empty" id="empty-search" hidden>
+    <div class="eico" aria-hidden="true">🔍</div>
+    <p class="etitle">조건에 맞는 상품을 찾지 못했어요.</p>
+    <p class="edesc">다른 키워드로 찾아보거나 ‘전체’를 눌러 주세요.</p>
+  </div>
+
+  <section class="catsec" data-group="heat">
     <div class="sechead"><h2>🔥 겨울 난방가전</h2><span>전기요금 비교</span></div>
     <div class="grid">
 
-      <a class="card" href="p/hanil-bath-heater.html">
+      <a class="card" href="p/hanil-bath-heater.html" data-cat="욕실 겨울 난방">
         <div class="thumb"><img src="assets/heater.jpg" alt="한일 IPX4 욕실 온풍기"><span class="badge">전기요금 비교</span></div>
         <div class="body">
           <div class="cat">욕실 온풍기</div>
@@ -60,7 +78,7 @@
         </div>
       </a>
 
-      <a class="card" href="p/rgen-ptc-heater.html">
+      <a class="card" href="p/rgen-ptc-heater.html" data-cat="욕실 겨울 난방">
         <div class="thumb"><img src="assets/miniheater.jpg" alt="르젠 PTC 욕실 벽걸이 온풍기"><span class="badge">가성비</span></div>
         <div class="body">
           <div class="cat">욕실 온풍기</div>
@@ -70,7 +88,7 @@
         </div>
       </a>
 
-      <a class="card" href="p/anyclear-hand-warmer.html">
+      <a class="card" href="p/anyclear-hand-warmer.html" data-cat="겨울 난방">
         <div class="thumb"><img src="assets/handwarmer.jpg" alt="애니클리어 미니 조약돌 충전식 손난로"><span class="badge">143g</span></div>
         <div class="body">
           <div class="cat">충전식 손난로</div>
@@ -80,7 +98,7 @@
         </div>
       </a>
 
-      <a class="card" href="p/inko-usb-cushion.html">
+      <a class="card" href="p/inko-usb-cushion.html" data-cat="사무실 겨울 난방">
         <div class="thumb"><img src="assets/cushion.jpg" alt="잉코 스웨이드 USB 온열 전기방석"><span class="badge">사무실 필수</span></div>
         <div class="body">
           <div class="cat">사무실 온열</div>
@@ -93,11 +111,11 @@
     </div>
   </section>
 
-  <section>
+  <section class="catsec" data-group="bath-car">
     <div class="sechead"><h2>🚿 욕실 · 자동차</h2><span>겨울 준비</span></div>
     <div class="grid">
 
-      <a class="card" href="p/met-home-showerhead.html">
+      <a class="card" href="p/met-home-showerhead.html" data-cat="욕실">
         <div class="thumb"><img src="assets/shower.jpg" alt="코멧 홈 3단 수압조절 절수 샤워기 헤드"><span class="badge">6천 원대</span></div>
         <div class="body">
           <div class="cat">욕실 절수</div>
@@ -107,7 +125,7 @@
         </div>
       </a>
 
-      <a class="card" href="p/bullsone-washer-fluid.html">
+      <a class="card" href="p/bullsone-washer-fluid.html" data-cat="자동차 겨울 난방">
         <div class="thumb"><img src="assets/washer.jpg" alt="불스원 에탄올 워셔액 6개"><span class="badge">겨울 세차</span></div>
         <div class="body">
           <div class="cat">자동차 겨울</div>
@@ -131,5 +149,99 @@
   </footer>
 
 </div>
+
+<script>
+(function () {
+  var q = document.getElementById('q');
+  var clearBtn = document.getElementById('qclear');
+  var chips = [].slice.call(document.querySelectorAll('.chips button'));
+  var cards = [].slice.call(document.querySelectorAll('a.card'));
+  var sections = [].slice.call(document.querySelectorAll('section.catsec'));
+  var bar = document.getElementById('filterbar');
+  var emptyCat = document.getElementById('empty-cat');
+  var emptySearch = document.getElementById('empty-search');
+  var cat = '';
+
+  function norm(s) { return String(s || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+
+  // 카드에서 검색에 쓸 텍스트(상품명·카테고리·태그·스펙)를 뽑아 두다.
+  var items = cards.map(function (card) {
+    var hay = ['.name', '.cat', '.meta', '.badge'].map(function (sel) {
+      var el = card.querySelector(sel);
+      return el ? el.textContent : '';
+    }).join(' ');
+    return {
+      el: card,
+      hay: norm(hay),
+      cats: ' ' + norm(card.getAttribute('data-cat')) + ' '
+    };
+  });
+
+  function label(raw, n) {
+    var unit = n + '개 상품';
+    if (cat && raw) return '‘' + cat + '’ 안에서 ‘' + raw + '’ ' + unit;
+    if (cat) return '‘' + cat + '’ ' + unit;
+    return '‘' + raw + '’ 검색 결과 ' + unit;
+  }
+
+  function apply() {
+    var raw = q.value.trim();
+    var query = norm(raw);
+    var tokens = query ? query.split(' ') : [];
+    var active = !!cat || !!query;
+    var shown = 0;
+
+    items.forEach(function (it) {
+      var okCat = !cat || it.cats.indexOf(' ' + cat + ' ') !== -1;
+      var okText = true;
+      for (var i = 0; i < tokens.length; i++) {
+        if (it.hay.indexOf(tokens[i]) === -1) { okText = false; break; }
+      }
+      if (okCat && okText) { it.el.removeAttribute('hidden'); shown++; }
+      else { it.el.setAttribute('hidden', ''); }
+    });
+
+    // 보이는 상품이 하나도 없는 섹션은 통째로 접는다.
+    sections.forEach(function (sec) {
+      if (sec.querySelector('a.card:not([hidden])')) sec.removeAttribute('hidden');
+      else sec.setAttribute('hidden', '');
+    });
+
+    document.body.classList.toggle('is-filtering', active);
+    bar.hidden = !active;
+    if (active) bar.textContent = label(raw, shown);
+
+    var none = shown === 0;
+    emptyCat.hidden = !(none && !query);
+    emptySearch.hidden = !(none && !!query);
+    clearBtn.hidden = !raw;
+  }
+
+  chips.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      cat = btn.getAttribute('data-cat') || '';
+      chips.forEach(function (b) {
+        var on = b === btn;
+        b.classList.toggle('on', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+
+  q.addEventListener('input', apply);
+  q.addEventListener('search', apply);
+  q.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') { q.value = ''; apply(); }
+  });
+  clearBtn.addEventListener('click', function () {
+    q.value = '';
+    apply();
+    q.focus();
+  });
+
+  apply();
+})();
+</script>
 </body>
 </html>
