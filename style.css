@@ -104,7 +104,7 @@ body.is-filtering .catsec+.catsec{margin-top:16px}
 .phead{display:flex;justify-content:space-between;align-items:center;padding:14px 0 10px;font-size:13px}
 .phead .back{font-weight:700}
 .phead .host{color:var(--sub);font-size:12px}
-.phero{margin-top:2px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.phero{margin:2px auto 0;max-width:560px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .phero img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
 .crumb{font-size:12px;color:var(--sub);margin-top:14px}
 h1.pt{font-size:26px;font-weight:800;letter-spacing:-.8px;margin-top:6px;line-height:1.3}
