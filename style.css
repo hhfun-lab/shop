@@ -51,6 +51,7 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
 .tbl-wrap table{min-width:620px}
 .tbl-wrap td,.tbl-wrap th{vertical-align:top}
+@media (max-width:700px){.tbl-wrap+.cap::before{content:'← 표를 좌우로 넘겨 보세요. ';font-weight:700;color:var(--accent)}}
 
 /* filter status + empty state */
 .filterbar{margin-top:12px;font-size:12.5px;font-weight:700;color:var(--sub)}
