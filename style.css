@@ -54,6 +54,19 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .cmpbn b .num{display:inline-block;font-size:10.5px;font-weight:800;background:rgba(255,255,255,.22);border-radius:99px;padding:2px 7px;margin-right:6px;vertical-align:1px;letter-spacing:0}
 @media (min-width:760px){.cmpgrid{grid-template-columns:1fr 1fr}}
 
+/* 30초 결론 (추천 대상 / 주의 대상) */
+.q30{display:grid;grid-template-columns:1fr;gap:8px;margin-top:14px}
+.q30 .row{display:flex;gap:8px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.55}
+.q30 .k{flex:none;font-size:11px;font-weight:800;border-radius:99px;padding:3px 8px;color:#fff;line-height:1.4}
+.q30 .yes .k{background:var(--green)}
+.q30 .no .k{background:#a8471f}
+.q30 .tx{min-width:0}
+@media (min-width:680px){.q30{grid-template-columns:1fr 1fr}}
+
+/* 비교표 모음 3개 */
+.cmpbn.three{background:linear-gradient(135deg,#1e7a45,#14532d);box-shadow:0 6px 16px rgba(30,122,69,.18)}
+@media (min-width:900px){.cmpgrid{grid-template-columns:repeat(3,1fr)}}
+
 /* 넓은 비교표 */
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
 .tbl-wrap table{min-width:620px}
