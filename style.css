@@ -43,6 +43,7 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 /* 비교표 모음 — 섹션 헤더 + 가로 1줄 슬라이드 */
 .cmpsec{margin-top:2px;max-width:100%;min-width:0}
 .cmpsechead{margin:14px 0 8px}
+.cmpsechead .morelinks{display:flex;align-items:baseline;gap:12px;flex:none;white-space:nowrap}
 .cmpsechead .more{flex:none;font-size:12.5px;font-weight:800;color:var(--accent);white-space:nowrap}
 .cmpsechead .more:hover{text-decoration:underline;text-underline-offset:2px}
 .cmpslide{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:6px 2px 10px;margin:-6px -2px -6px;scrollbar-width:none;max-width:calc(100% + 4px)}
@@ -128,6 +129,20 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .gcard.b2 .go{background:#1f5f8b}
 .gcard.b3 .go{background:var(--green)}
 .gcard.b4 .go{background:#4b3a86}
+/* 1:1 대결 모음 (p/versus.html) — 1:1 대결은 보라색으로 구분 */
+.gcard.vs .n{background:#7a2e5a}
+.gcard.vs .go{background:#7a2e5a}
+.gcard.vs li::before{background:#7a2e5a}
+/* 비교표 모음 ↔ 1:1 대결 모음 서로 오가는 링크 */
+.xlink{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px;line-height:1.45;max-width:100%}
+.xlink:hover{border-color:#d6c9b2}
+.xlink .tx{min-width:0;font-size:13.5px;font-weight:800;letter-spacing:-.2px;word-break:keep-all}
+.xlink .tx small{display:block;margin-top:2px;font-size:11.5px;font-weight:600;color:var(--sub);line-height:1.5}
+.xlink .go{flex:none;font-size:12.5px;font-weight:800;background:var(--accent);color:#fff;border-radius:99px;padding:8px 13px;white-space:nowrap}
+.xlink.vs{border-color:#e6cfdb;background:#fdf7fa}
+.xlink.vs .go{background:#7a2e5a}
+.crumb a{text-decoration:underline;text-underline-offset:2px}
+.crumb a:hover{color:var(--accent)}
 
 /* filter status + empty state */
 .filterbar{margin-top:12px;font-size:12.5px;font-weight:700;color:var(--sub)}
