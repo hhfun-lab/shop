@@ -152,6 +152,7 @@ h1.pt{font-size:26px;font-weight:800;letter-spacing:-.8px;margin-top:6px;line-he
 .pricerow{display:flex;align-items:baseline;gap:4px 8px;flex-wrap:wrap;margin-top:8px}
 .pricerow .p{font-size:30px;font-weight:800;white-space:nowrap}
 .pricerow .ref{font-size:12px;color:var(--sub)}
+@media (max-width:560px){.pricerow{flex-direction:column;align-items:flex-start;gap:2px}.pricerow .ref{font-size:11.5px;line-height:1.5}}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .tag{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--sub);background:var(--paper)}
 .cta{display:block;text-align:center;background:var(--accent);color:#fff;border-radius:14px;padding:15px;font-size:16px;font-weight:800;margin-top:14px}
