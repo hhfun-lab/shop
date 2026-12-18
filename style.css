@@ -66,6 +66,36 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .q30 .tx{min-width:0}
 @media (min-width:680px){.q30{grid-template-columns:1fr 1fr}}
 
+/* 상황별 최종 추천 — 본문 맨 위 2장 카드 */
+.picksec{margin-top:20px}
+.picksec h2{font-size:19px;font-weight:800;letter-spacing:-.4px;margin-bottom:4px}
+.picks{display:grid;grid-template-columns:1fr;gap:10px;margin-top:9px}
+@media (min-width:760px){.picks{grid-template-columns:1fr 1fr}}
+.pick{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 13px 11px;display:flex;flex-direction:column;word-break:keep-all;overflow-wrap:break-word}
+.pick .pickb{display:inline-block;align-self:flex-start;font-size:11px;font-weight:800;color:#fff;background:var(--accent);border-radius:99px;padding:2px 9px;line-height:1.5;margin-bottom:8px}
+.pick.b .pickb{background:#1f5f8b}
+.pick .picktop{display:flex;gap:11px;align-items:flex-start;min-width:0}
+.pick .pickthumb{flex:none;width:72px;height:72px;border-radius:12px;overflow:hidden;background:#efe8db;border:1px solid var(--line)}
+.pick .pickthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.pick .pickinfo{min-width:0;flex:1 1 auto}
+.pick .pickname{font-size:14px;font-weight:800;line-height:1.35;letter-spacing:-.2px}
+.pick .pickname a:hover{text-decoration:underline;text-underline-offset:2px}
+.pick .pickprice{font-size:19px;font-weight:800;letter-spacing:-.3px;margin-top:2px}
+.pick .pickwhy{font-size:12.5px;line-height:1.55;color:var(--sub);margin-top:4px}
+.pick .pickwhy::before{content:'✓';color:var(--green);font-weight:800;margin-right:4px}
+.pick .pickgo{margin-top:10px;display:block;text-align:center;font-size:12.5px;font-weight:800;color:var(--accent);background:var(--accent-soft);border:1px solid #f3d6c6;border-radius:10px;padding:8px 6px;line-height:1.4}
+.pick .pickgo:hover{background:#f7ddcd}
+.pick.b .pickgo{color:#1f5f8b;background:#eef5fa;border-color:#d3e3ef}
+.picknote{font-size:11.5px;line-height:1.6;color:var(--sub);margin-top:8px;word-break:keep-all;overflow-wrap:break-word}
+
+/* 선정 기준 · 제외 이유 콜아웃 */
+.whybox{margin-top:18px;background:#f7f1e6;border:1px solid var(--line);border-radius:14px;padding:13px 15px;word-break:keep-all;overflow-wrap:break-word}
+.whybox h2{font-size:13px;font-weight:800;letter-spacing:-.2px;line-height:1.4;margin-bottom:6px;color:var(--ink)}
+.whybox h2 .ico{margin-right:4px}
+.whybox ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+.whybox li{position:relative;padding-left:12px;font-size:12.5px;line-height:1.62;color:#4e463a}
+.whybox li::before{content:'';position:absolute;left:2px;top:7px;width:4px;height:4px;border-radius:50%;background:var(--accent)}
+
 /* 넓은 비교표 */
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
 .tbl-wrap table{min-width:620px}
