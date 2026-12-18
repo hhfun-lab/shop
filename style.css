@@ -51,6 +51,7 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .cmpcard .s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:11.5px;line-height:1.45;opacity:.94;word-break:keep-all}
 .cmpcard.r2{background:linear-gradient(135deg,#1f5f8b,#153f5c);box-shadow:0 4px 12px rgba(31,95,139,.16)}
 .cmpcard.r3{background:linear-gradient(135deg,#1e7a45,#14532d);box-shadow:0 4px 12px rgba(30,122,69,.16)}
+.cmpcard.r4{background:linear-gradient(135deg,#4b3a86,#33265c);box-shadow:0 4px 12px rgba(75,58,134,.18)}
 .cmpcard:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 @media (min-width:760px){.cmpslide{overflow-x:visible}.cmpcard{flex:1 1 0;width:auto;min-width:0;height:116px}.cmpcard b{font-size:15px}}
 
@@ -78,6 +79,7 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .gcard .n{flex:none;font-size:11px;font-weight:800;color:#fff;background:var(--accent);border-radius:99px;padding:2px 9px;line-height:1.5}
 .gcard .n.b{background:#1f5f8b}
 .gcard .n.g{background:var(--green)}
+.gcard .n.v{background:#4b3a86}
 .gcard .date{font-size:11.5px;color:var(--sub)}
 .gcard h2{font-size:17px;font-weight:800;letter-spacing:-.4px;line-height:1.35}
 .gcard h2 a:hover{text-decoration:underline;text-underline-offset:2px}
@@ -90,6 +92,7 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .gcard .go{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:800;background:var(--accent);color:#fff;border-radius:99px;padding:8px 14px}
 .gcard.b2 .go{background:#1f5f8b}
 .gcard.b3 .go{background:var(--green)}
+.gcard.b4 .go{background:#4b3a86}
 
 /* filter status + empty state */
 .filterbar{margin-top:12px;font-size:12.5px;font-weight:700;color:var(--sub)}
