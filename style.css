@@ -4,6 +4,8 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Noto Sans CJK KR',sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+/* 한글 단어가 중간에서 쪼개지지 않게 — 띄어쓰기·문장부호에서만 줄이 바뀐다 */
+body,h1,h2,h3,h4,h5,p,td,th,li,dd,dt,summary,figcaption,blockquote,.sub,.cap,.crumb,.desc,.ref,.tx,.card,.note{word-break:keep-all;overflow-wrap:break-word}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:960px;margin:0 auto;padding:0 18px}
 
@@ -68,6 +70,7 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px}
 .tbl-wrap table{min-width:620px}
 .tbl-wrap td,.tbl-wrap th{vertical-align:top}
+.tbl-wrap table th:first-child,.tbl-wrap table td:first-child{min-width:92px}
 @media (max-width:700px){.tbl-wrap+.cap::before{content:'← 표를 좌우로 넘겨 보세요. ';font-weight:700;color:var(--accent)}}
 
 /* 비교표 모음 페이지 (p/guides.html) */
@@ -163,7 +166,7 @@ h1.pt{font-size:26px;font-weight:800;letter-spacing:-.8px;margin-top:6px;line-he
 .sec h2{font-size:19px;font-weight:800;letter-spacing:-.4px;margin-bottom:4px}
 .sec .cap{font-size:11.5px;color:var(--sub);margin-bottom:10px}
 table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:13.5px}
-th,td{padding:10px;text-align:left;border-bottom:1px solid var(--line)}
+th,td{padding:10px;text-align:left;border-bottom:1px solid var(--line);word-break:keep-all;overflow-wrap:break-word}
 tr:last-child td{border-bottom:0}
 th{font-size:12px;color:var(--sub);font-weight:600;background:#f7f1e6}
 .num{text-align:right;white-space:nowrap}
@@ -179,3 +182,19 @@ ul.facts li.good::before{background:var(--green)}
 .faq p{font-size:13.5px;color:var(--sub);margin-top:6px;line-height:1.65}
 .srcnote{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.6}
 .srcnote a{text-decoration:underline}
+
+/* 모바일 — 긴 상품명·메타 줄을 두 줄 안쪽으로 떨어뜨린다 */
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  h1.pt{font-size:22px;line-height:1.35;letter-spacing:-.5px}
+  .pricerow{margin-top:9px;gap:3px}
+  .pricerow .ref{font-size:11.5px;line-height:1.6;letter-spacing:-.05px}
+  .sec h2{font-size:18px;line-height:1.4}
+  .card .name{font-size:14px;line-height:1.4}
+  .card .meta{line-height:1.5}
+  th,td{padding:9px 8px;font-size:13px}
+  th{font-size:11.5px}
+}
+@media (max-width:380px){
+  h1.pt{font-size:21px}
+}
