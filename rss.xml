@@ -5,7 +5,7 @@
     <link>https://shop.hh-fun.com/</link>
     <description>전기요금과 스펙을 비교해 정리한 생활 살림용품 상점</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 09:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:35:00 +0900</lastBuildDate>
     <generator>실속살림 상점</generator>
     <item>
       <title>비교표 모음 — 겨울 난방가전·기내 반입 기준·생활가전 1년 유지비·겨울 결로·동파</title>
@@ -96,7 +96,7 @@
       <link>https://shop.hh-fun.com/p/winter-heating-compare.html</link>
       <guid isPermaLink="true">https://shop.hh-fun.com/p/winter-heating-compare.html</guid>
       <pubDate>Wed, 16 Dec 2026 11:49:00 +0900</pubDate>
-      <description>2026년 12월 쿠팡 실판가 기준. 한일 IPX4 욕실 온풍기(159,000원)와 르젠 PTC(39,470원)는 둘 다 2,000W라 하루 30분 월 7,730원·8시간 164,570원으로 같고, 잉코 USB 온열방석(9W·49,000원)은 8시간 써도 월 330~560원입니다. 소비전력·방수등급·가격을 한 표로 비교했습니다.</description>
+      <description>2026년 12월 쿠팡 판매가 기준(르젠 27,290원). 한일 IPX4 욕실 온풍기(159,000원)와 르젠 PTC(27,290원)는 둘 다 2,000W라 하루 30분 월 7,730원·8시간 164,570원으로 같고, 잉코 USB 온열방석(9W·49,000원)은 8시간 써도 월 330~560원입니다. 한전 누진 1·2·3단계별 4종 월 유지비와 욕실·책상·야외 손익분기를 한 표로 계산했습니다.</description>
     </item>
     <item>
       <title>한일 IPX4 욕실 온풍기 159,000원 — 전기요금 비교</title>
@@ -106,11 +106,11 @@
       <description>한일 IPX4 욕실 온풍기(159,000원)의 가격·스펙·전기요금을 정리했습니다. 2,000W 기준 하루 30분이면 한 달 7,730원, 하루 8시간이면 164,570원이 더 나옵니다.</description>
     </item>
     <item>
-      <title>르젠 PTC 욕실 벽걸이 온풍기 LZH-B12S-P 39,470원 — 전기요금 비교</title>
+      <title>르젠 PTC 욕실 벽걸이 온풍기 LZH-B12S-P 27,290원 — 누진 구간별 전기요금</title>
       <link>https://shop.hh-fun.com/p/rgen-ptc-heater.html</link>
       <guid isPermaLink="true">https://shop.hh-fun.com/p/rgen-ptc-heater.html</guid>
       <pubDate>Wed, 16 Dec 2026 11:15:00 +0900</pubDate>
-      <description>르젠 PTC 욕실 벽걸이 온풍기 LZH-B12S-P(39,470원)의 가격·스펙·전기요금을 정리했습니다. 2,000W 기준 하루 30분이면 한 달 7,730원, 하루 8시간이면 164,570원이 더 나옵니다.</description>
+      <description>르젠 PTC 욕실 벽걸이 온풍기 LZH-B12S-P(27,290원, 2026-12-18 확인). 한전 누진 1·2·3단계별로 하루 30분이면 4,531·7,730·10,863원, 하루 8시간이면 164,570원입니다. IPX4 한일(159,000원)과는 전기요금이 같아 본체 차액 131,710원이 회수되지 않습니다.</description>
     </item>
     <item>
       <title>애니클리어 미니 조약돌 충전식 손난로 5,000mAh 15,840원 — 핫팩 90일값과 비교</title>
@@ -148,11 +148,11 @@
       <description>컴스 슬림형 GaN 65W 멀티어댑터 OG315(37,400원)의 출력·포트·무게를 정리했습니다. 65W면 20,000mAh 보조배터리를 1시간 20분에 채우고, 5,900원 12W 어댑터로는 7시간 넘게 걸립니다. 110V 국가에서 변압기 없이 쓰면 안 되는 이유도 표로 봅니다.</description>
     </item>
     <item>
-      <title>아이리버 보조배터리 20000mAh PD22.5W IRV-PD20A 22,560원 — 74Wh 기내 반입 기준</title>
+      <title>아이리버 보조배터리 20000mAh PD22.5W IRV-PD20A 22,790원 — 74Wh 기내 반입·충전 횟수</title>
       <link>https://shop.hh-fun.com/p/travel-powerbank-20000mah.html</link>
       <guid isPermaLink="true">https://shop.hh-fun.com/p/travel-powerbank-20000mah.html</guid>
       <pubDate>Wed, 16 Dec 2026 09:40:00 +0900</pubDate>
-      <description>아이리버 20000mAh 보조배터리(22,560원)는 74Wh라 100Wh 이하 기준에 들어 기내 휴대가 됩니다. 다만 2026년 4월 20일부터 1인 2개까지·위탁 불가·기내 사용과 충전 금지입니다. 폰 완충 3~4회, 자체 충전 약 4시간.</description>
+      <description>아이리버 20000mAh 보조배터리(22,790원, 2026-12-18 확인)는 74Wh라 국내 기준 100Wh 이하·승인 없이 2개까지 기내 휴대가 됩니다. 위탁 불가와 기내 사용·충전 금지는 2026년 4월 20일부터. 변환 손실 30~35%를 반영하면 폰 3회 안팎, 1Wh당 308원입니다.</description>
     </item>
     <item>
       <title>리브맘 청소기없이 5초 맨손 압축팩 5개입 7,800원 — 패딩 여행 짐 줄이기</title>
