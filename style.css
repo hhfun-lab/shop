@@ -186,7 +186,7 @@ ul.facts li.good::before{background:var(--green)}
 /* 모바일 — 긴 상품명·메타 줄을 두 줄 안쪽으로 떨어뜨린다 */
 @media (max-width:600px){
   .wrap{padding:0 16px}
-  h1.pt{font-size:22px;line-height:1.35;letter-spacing:-.5px}
+  h1.pt{font-size:21px;line-height:1.35;letter-spacing:-.45px}
   .pricerow{margin-top:9px;gap:3px}
   .pricerow .ref{font-size:11.5px;line-height:1.6;letter-spacing:-.05px}
   .sec h2{font-size:18px;line-height:1.4}
