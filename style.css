@@ -44,25 +44,51 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .chips .on,.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
 .chips button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 
-/* 비교표 모음 — 섹션 헤더 + 가로 1줄 슬라이드 */
+/* 비교표 모음 — 프리미엄 화이트 에디토리얼 카드 (2026-12-20 개편) */
 .cmpsec{margin-top:2px;max-width:100%;min-width:0}
-.cmpsechead{margin:14px 0 8px}
+.cmpsechead{margin:14px 0 10px}
 .cmpsechead .morelinks{display:flex;align-items:baseline;gap:12px;flex:none;white-space:nowrap}
 .cmpsechead .more{flex:none;font-size:12.5px;font-weight:800;color:var(--accent);white-space:nowrap}
 .cmpsechead .more:hover{text-decoration:underline;text-underline-offset:2px}
-.cmpslide{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:6px 2px 10px;margin:-6px -2px -6px;scrollbar-width:none;max-width:calc(100% + 4px)}
+.cmpslide{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:6px 2px 12px;margin:-6px -2px -6px;scrollbar-width:none;max-width:calc(100% + 4px)}
 .cmpslide::-webkit-scrollbar{display:none}
-.cmpcard{flex:0 0 236px;width:236px;height:110px;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;gap:5px;border-radius:15px;padding:12px 14px;color:#fff;background:linear-gradient(135deg,#1d4ed8,#14275e);box-shadow:0 4px 12px rgba(29,78,216,.18)}
-.cmpcard .n{flex:none;align-self:flex-start;font-size:10.5px;font-weight:800;line-height:1.35;background:rgba(255,255,255,.22);border-radius:99px;padding:2px 7px}
-.cmpcard b{display:block;font-size:14.5px;font-weight:800;letter-spacing:-.3px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cmpcard .s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:11.5px;line-height:1.45;opacity:.94;word-break:keep-all}
-.cmpcard.r2{background:linear-gradient(135deg,#0f766e,#0b5450);box-shadow:0 4px 12px rgba(15,118,110,.2)}
-.cmpcard.r3{background:linear-gradient(135deg,#1e3a8a,#0f2544);box-shadow:0 4px 12px rgba(15,37,68,.2)}
-.cmpcard.r4{background:linear-gradient(135deg,#115e59,#0b3f3c);box-shadow:0 4px 12px rgba(17,94,89,.2)}
-/* 국내 여행 비교(네이버 여행커넥트) — 살림·가전 비교표와 구분되는 청록색 */
-.cmpcard.r5{background:linear-gradient(135deg,#0e7490,#155e75);box-shadow:0 4px 12px rgba(14,116,144,.2)}
-.cmpcard:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-@media (min-width:760px){.cmpslide{overflow-x:visible}.cmpcard{flex:1 1 0;width:auto;min-width:0;height:116px}.cmpcard b{font-size:15px}}
+.cmpcard{flex:0 0 252px;width:252px;min-height:158px;scroll-snap-align:start;display:flex;flex-direction:column;gap:6px;border-radius:18px;padding:14px 16px 13px;background:#FFFFFF;border:1px solid #E2E8F0;box-shadow:0 2px 8px rgba(15,37,68,.04);color:var(--text);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.cmpcard:hover,.cmpcard:active{border-color:#CBD5E1;box-shadow:0 6px 18px rgba(15,37,68,.08);transform:translateY(-2px)}
+.cmpcard .cmptop{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.cmpcard .n,.tripcard .n,.gcard .n{display:inline-flex;align-items:center;align-self:flex-start;flex:none;font-size:11px;font-weight:800;line-height:1.4;border-radius:99px;padding:3px 9px;letter-spacing:-.1px;white-space:nowrap}
+.cmpcard .ico,.gcard .ico{flex:none;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px}
+.cmpcard .ico svg,.gcard .ico svg,.tripcard .chev svg{display:block}
+.cmpcard b{display:block;font-size:15.5px;font-weight:800;letter-spacing:-.4px;line-height:1.32;color:#0F2544;word-break:keep-all}
+.cmpcard .s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:12px;line-height:1.5;color:#475569;word-break:keep-all}
+.cmpcard .go{margin-top:auto;padding-top:4px;font-size:12px;font-weight:600;color:#1D4ED8;letter-spacing:-.1px}
+.cmpcard:hover .go{text-decoration:underline;text-underline-offset:2px}
+/* 파스텔 배지 — 1탄 가전·2탄 여행·3탄 유지비·4탄 단열·1:1 대결·네이버 여행커넥트 */
+.cmpcard.r1 .n,.gcard.b1 .n{background:#EFF6FF;color:#1D4ED8}
+.cmpcard.r2 .n,.gcard.b2 .n{background:#ECFDF5;color:#047857}
+.cmpcard.r3 .n,.gcard.b3 .n{background:#F5F3FF;color:#6D28D9}
+.cmpcard.r4 .n,.gcard.b4 .n{background:#FFFBEB;color:#B45309}
+.gcard.vs .n{background:#F1F5F9;color:#0F2544}
+.gcard.trip .n,.tripcard .n{background:#F0FDFA;color:#0F766E}
+/* 라인 아이콘 색 — 배지와 같은 계열의 단색 */
+.cmpcard.r1 .ico,.gcard.b1 .ico{color:#1D4ED8}
+.cmpcard.r2 .ico,.gcard.b2 .ico{color:#047857}
+.cmpcard.r3 .ico,.gcard.b3 .ico{color:#6D28D9}
+.cmpcard.r4 .ico,.gcard.b4 .ico{color:#B45309}
+.gcard.vs .ico{color:#0F2544}
+.gcard.trip .ico{color:#0F766E}
+.cmpcard:focus-visible,.tripcard:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+/* 국내 여행 비교 — 가로 100% 수평 화이트 카드 */
+.tripslide{display:block}
+.tripcard{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;box-shadow:0 2px 8px rgba(15,37,68,.04);padding:15px 16px 15px 18px;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.tripcard:hover,.tripcard:active{border-color:#CBD5E1;box-shadow:0 6px 18px rgba(15,37,68,.08);transform:translateY(-2px)}
+.tripcard .tm{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:5px}
+.tripcard b{font-size:17px;font-weight:800;color:#0F2544;letter-spacing:-.4px;line-height:1.3}
+.tripcard .pchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:3px}
+.tripcard .chev{flex:none;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;color:#94A3B8;transition:color .16s ease,transform .16s ease}
+.tripcard:hover .chev{color:#1D4ED8;transform:translateX(2px)}
+/* 가격·핵심 요약 칩 */
+.pchip{display:inline-flex;align-items:center;font-size:12px;font-weight:700;color:#334155;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:4px 9px;line-height:1.35;white-space:nowrap;letter-spacing:-.1px}
+@media (min-width:760px){.cmpslide{overflow-x:visible}.cmpcard{flex:1 1 0;width:auto;min-width:0;min-height:158px}}
 
 /* 30초 결론 (추천 대상 / 주의 대상) */
 .q30{display:grid;grid-template-columns:1fr;gap:8px;margin-top:14px}
@@ -115,45 +141,38 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .tbl-wrap table th:first-child,.tbl-wrap table td:first-child{min-width:92px}
 @media (max-width:700px){.tbl-wrap+.cap::before{content:'← 표를 좌우로 넘겨 보세요. ';font-weight:700;color:var(--accent)}}
 
-/* 비교표 모음 페이지 (p/guides.html) */
+/* 비교표 모음 페이지 (p/guides.html) — 프리미엄 화이트 에디토리얼 카드 */
 .glead{font-size:13.5px;color:var(--sub);line-height:1.65;margin-top:12px}
-.glist{display:flex;flex-direction:column;gap:12px;margin-top:16px}
-.gcard{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:15px 16px;max-width:100%}
-.gcard:hover{border-color:#cbd5e1}
-.gcard .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
-.gcard .n{flex:none;font-size:11px;font-weight:800;color:#fff;background:var(--accent);border-radius:99px;padding:2px 9px;line-height:1.5}
-.gcard .n.b{background:var(--teal)}
-.gcard .n.g{background:#1e3a8a}
-.gcard .n.v{background:var(--teal-deep)}
-.gcard .date{font-size:11.5px;color:var(--sub)}
-.gcard h2{font-size:17px;font-weight:800;letter-spacing:-.4px;line-height:1.35}
+.glist{display:flex;flex-direction:column;gap:14px;margin-top:16px}
+.gcard{position:relative;display:block;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;padding:16px 17px 15px;max-width:100%;box-shadow:0 2px 8px rgba(15,37,68,.04);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.gcard:hover{border-color:#CBD5E1;box-shadow:0 6px 18px rgba(15,37,68,.08);transform:translateY(-1px)}
+.gcard .top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:9px;padding-right:30px;min-height:22px}
+.gcard .ico{position:absolute;top:16px;right:17px;width:20px;height:20px}
+.gcard .date{font-size:11.5px;color:#64748B}
+.gcard h2{font-size:17px;font-weight:800;letter-spacing:-.4px;line-height:1.38;color:#0F2544}
 .gcard h2 a:hover{text-decoration:underline;text-underline-offset:2px}
-.gcard .sum{font-size:13px;line-height:1.6;margin-top:5px;color:var(--sub);word-break:keep-all}
+.gcard .sum{font-size:13px;line-height:1.62;margin-top:6px;color:#475569;word-break:keep-all}
+.gcard .pchips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .gcard ul{list-style:none;margin-top:10px;display:flex;flex-direction:column;gap:4px}
 .gcard li{position:relative;padding-left:13px;font-size:13px;line-height:1.6;word-break:keep-all}
-.gcard li::before{content:'';position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+.gcard li::before{content:'';position:absolute;left:2px;top:8px;width:5px;height:5px;border-radius:50%;background:#1D4ED8}
 .gcard li a{text-decoration:underline;text-decoration-color:#94a3b8;text-underline-offset:2px}
 .gcard li a:hover{color:var(--accent);text-decoration-color:var(--accent)}
-.gcard .go{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:800;background:var(--accent);color:#fff;border-radius:99px;padding:8px 14px}
-.gcard.b2 .go{background:var(--teal)}
-.gcard.b3 .go{background:#1e3a8a}
-.gcard.b4 .go{background:var(--teal-deep)}
-/* 1:1 대결 모음 (p/versus.html) — 1:1 대결은 보라색으로 구분 */
-.gcard.vs .n{background:var(--indigo)}
-.gcard.vs .go{background:var(--indigo)}
-.gcard.vs li::before{background:var(--indigo)}
+.gcard .go{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:600;color:#1D4ED8;letter-spacing:-.1px}
+.gcard:hover .go{text-decoration:underline;text-underline-offset:2px}
+.gcard.b2 li::before{background:#047857}
+.gcard.b3 li::before{background:#6D28D9}
+.gcard.b4 li::before{background:#B45309}
+/* 1:1 대결 모음 (p/versus.html) — 연네이비 배지 */
+.gcard.vs li::before{background:#0F2544}
 /* 국내 여행 비교(네이버 여행커넥트) 카드 */
-.gcard.trip .n{background:var(--cyan)}
-.gcard.trip .go{background:var(--cyan)}
-.gcard.trip li::before{background:var(--cyan)}
-/* 비교표 모음 ↔ 1:1 대결 모음 서로 오가는 링크 */
-.xlink{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px;line-height:1.45;max-width:100%}
-.xlink:hover{border-color:#cbd5e1}
-.xlink .tx{min-width:0;font-size:13.5px;font-weight:800;letter-spacing:-.2px;word-break:keep-all}
-.xlink .tx small{display:block;margin-top:2px;font-size:11.5px;font-weight:600;color:var(--sub);line-height:1.5}
-.xlink .go{flex:none;font-size:12.5px;font-weight:800;background:var(--accent);color:#fff;border-radius:99px;padding:8px 13px;white-space:nowrap}
-.xlink.vs{border-color:#c7d2fe;background:#eef2ff}
-.xlink.vs .go{background:var(--indigo)}
+.gcard.trip li::before{background:#0F766E}
+/* 비교표 모음 ↔ 1:1 대결 모음 서로 오가는 링크 — 홈과 같은 화이트 카드 */
+.xlink{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;padding:13px 16px;line-height:1.45;max-width:100%;box-shadow:0 2px 8px rgba(15,37,68,.04);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.xlink:hover{border-color:#CBD5E1;box-shadow:0 6px 18px rgba(15,37,68,.08);transform:translateY(-1px)}
+.xlink .tx{min-width:0;font-size:13.5px;font-weight:800;letter-spacing:-.2px;word-break:keep-all;color:#0F2544}
+.xlink .tx small{display:block;margin-top:2px;font-size:11.5px;font-weight:600;color:#475569;line-height:1.5}
+.xlink .go{flex:none;font-size:12px;font-weight:600;color:#1D4ED8;white-space:nowrap}
 .crumb a{text-decoration:underline;text-underline-offset:2px}
 .crumb a:hover{color:var(--accent)}
 
