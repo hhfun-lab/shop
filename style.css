@@ -13,28 +13,29 @@ body,h1,h2,h3,h4,h5,p,td,th,li,dd,dt,summary,figcaption,blockquote,.sub,.cap,.cr
 a{color:inherit;text-decoration:none}
 .wrap{max-width:960px;margin:0 auto;padding:0 18px}
 
-/* header */
-.sitehead{padding:16px 0 6px;display:flex;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:8px}
-.brand .mark{width:30px;height:30px;border-radius:9px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:17px}
-.brand b{font-size:17px;letter-spacing:-.3px}
-.stamp{font-size:11px;border:1px solid var(--line);border-radius:99px;padding:4px 9px;color:var(--sub);background:var(--paper)}
+/* header — 노써치형 슬림 한 줄 바: [로고 실속살림] + 검색창 */
+.sitehead{padding:11px 0 11px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:8px;flex:none;min-width:0}
+.brand .logo{flex:none;width:30px;height:30px;border-radius:8px;display:block}
+.brand b{font-size:17px;font-weight:800;letter-spacing:-.3px;white-space:nowrap;color:var(--ink)}
+.hsearch{flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:4px;background:#f1f5f9;border:1px solid #e6edf5;border-radius:999px;height:40px;padding:0 11px 0 15px;color:var(--muted);transition:border-color .15s,box-shadow .15s,background .15s}
+.hsearch:focus-within{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px var(--accent-soft)}
+.hsearch input{flex:1 1 auto;min-width:0;width:100%;border:0;background:transparent;outline:none;color:var(--ink);font-family:inherit;font-size:16px;line-height:1.4;padding:0}
+.hsearch input::placeholder{color:var(--muted)}
+.hsearch input::-webkit-search-cancel-button,.hsearch input::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
+.hsearch .sclear{flex:none;width:22px;height:22px;border:0;border-radius:50%;background:#e2e8f0;color:var(--sub);font-size:11px;line-height:1;cursor:pointer;display:grid;place-items:center;font-family:inherit}
+.hsearch .sclear:hover{background:#dbeafe;color:var(--accent)}
+.hsearch .sico{flex:none;width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;color:#334155}
+.hsearch .sico svg{display:block}
+@media (min-width:760px){.hsearch{max-width:560px;margin-left:auto}}
 
 /* hero */
-.hero{padding:22px 0 6px}
+.hero{padding:14px 0 4px}
 .eyebrow{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.4px;margin-bottom:8px}
 h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .desc{font-size:14px;color:var(--sub);margin-top:10px;line-height:1.55}
 [hidden]{display:none!important}
 
-.search{margin-top:14px;display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 12px 10px 14px;font-size:14px;color:var(--muted);transition:border-color .15s,box-shadow .15s}
-.search:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
-.search .sico{flex:none;font-size:15px;line-height:1}
-.search input{flex:1 1 auto;min-width:0;width:100%;border:0;background:transparent;outline:none;color:var(--ink);font-family:inherit;font-size:16px;line-height:1.4;padding:2px 0}
-.search input::placeholder{color:var(--muted)}
-.search input::-webkit-search-cancel-button,.search input::-webkit-search-decoration{-webkit-appearance:none;appearance:none}
-.search .sclear{flex:none;width:24px;height:24px;border:0;border-radius:50%;background:#eef2f7;color:var(--sub);font-size:12px;line-height:1;cursor:pointer;display:grid;place-items:center;font-family:inherit}
-.search .sclear:hover{background:var(--accent-soft);color:var(--accent)}
 
 /* chips */
 .chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 4px;scrollbar-width:none}
@@ -46,7 +47,7 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 
 /* 비교표 모음 — 프리미엄 화이트 에디토리얼 카드 (2026-12-20 개편) */
 .cmpsec{margin-top:2px;max-width:100%;min-width:0}
-.cmpsechead{margin:14px 0 10px}
+.cmpsechead{margin:12px 0 8px}
 .cmpsechead .morelinks{display:flex;align-items:baseline;gap:12px;flex:none;white-space:nowrap}
 .cmpsechead .more{flex:none;font-size:12.5px;font-weight:800;color:var(--accent);white-space:nowrap}
 .cmpsechead .more:hover{text-decoration:underline;text-underline-offset:2px}
@@ -211,7 +212,7 @@ body.is-filtering .catsec+.catsec{margin-top:16px}
 .foot{margin-top:20px;padding:0 0 44px;font-size:12px;color:var(--sub);line-height:1.7}
 .srcnote + .foot{margin-top:16px;border-top:1px solid var(--line);padding-top:16px}
 .footbrand{display:flex;align-items:center;gap:7px;flex-wrap:wrap;color:var(--ink);font-size:14px;font-weight:800;letter-spacing:-.3px;line-height:1.4}
-.footbrand .mark{flex:none;width:22px;height:22px;border-radius:7px;background:var(--ink);color:#fff;display:grid;place-items:center;font-weight:800;font-size:12px;line-height:1}
+.footbrand .logo{flex:none;width:22px;height:22px;border-radius:6px;display:block}
 .footbrand .footshop{font-size:11px;font-weight:600;color:var(--sub);border:1px solid var(--line);border-radius:99px;padding:2px 8px;background:var(--paper);letter-spacing:0}
 .footdesc{margin-top:7px;font-size:12px;line-height:1.65}
 .footinfo{list-style:none;margin-top:9px;display:flex;flex-direction:column;gap:4px}
@@ -224,9 +225,14 @@ body.is-filtering .catsec+.catsec{margin-top:16px}
 .footcopy{margin-top:11px;font-size:11px;color:var(--muted)}
 
 /* product page */
-.phead{display:flex;justify-content:space-between;align-items:center;padding:14px 0 10px;font-size:13px}
-.phead .back{font-weight:700}
-.phead .host{color:var(--sub);font-size:12px}
+.phead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}
+.phead .brand{display:flex;align-items:center;gap:8px;flex:none;min-width:0}
+.phead .brand .logo{flex:none;width:30px;height:30px;border-radius:8px;display:block}
+.phead .brand b{font-size:17px;letter-spacing:-.3px;white-space:nowrap;color:var(--ink)}
+.pnav{display:flex;align-items:center;gap:6px;flex:none}
+.pnav a{display:inline-flex;align-items:center;height:32px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:12.5px;font-weight:700;color:var(--ink);line-height:1;white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.pnav a:hover{border-color:#cbd5e1;background:#f1f5f9}
+.pnav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .phero{margin:2px auto 0;max-width:560px;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff}
 .phero img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
 .crumb{font-size:12px;color:var(--sub);margin-top:14px}
