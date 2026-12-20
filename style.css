@@ -81,10 +81,12 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 /* 국내 여행 비교 — 비교표 카드와 같은 252px 수평 스크롤 화이트 카드 */
 .tripslide{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:6px 2px 12px;margin:-6px -2px -6px;scrollbar-width:none;max-width:calc(100% + 4px)}
 .tripslide::-webkit-scrollbar{display:none}
-.tripcard{position:relative;flex:0 0 252px;width:252px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;box-shadow:0 2px 8px rgba(15,37,68,.04);padding:10px 16px 10px;color:var(--text);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.tripcard{position:relative;flex:0 0 252px;width:252px;min-height:130px;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;background:#FFFFFF;border:1px solid #E2E8F0;border-radius:18px;box-shadow:0 2px 8px rgba(15,37,68,.04);padding:10px 16px 10px;color:var(--text);transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
 .tripcard:hover,.tripcard:active{border-color:#CBD5E1;box-shadow:0 6px 18px rgba(15,37,68,.08);transform:translateY(-2px)}
 .tripcard .tm{min-width:0;width:100%;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
-.tripcard b{display:block;font-size:15.5px;font-weight:800;color:#0F2544;letter-spacing:-.4px;line-height:1.32;word-break:keep-all}
+.tripcard b{display:block;font-size:15.5px;font-weight:800;color:#0F2544;letter-spacing:-.4px;line-height:1.32;word-break:keep-all;padding-right:26px}
+.tripcard .go{margin-top:auto;padding-top:2px;font-size:12px;font-weight:600;color:#1D4ED8;letter-spacing:-.1px}
+.tripcard:hover .go{text-decoration:underline;text-underline-offset:2px}
 .tripcard .pchips{display:flex;flex-wrap:wrap;gap:4px;margin-top:0;max-width:100%}
 .tripcard .pchip{max-width:100%;padding:3px 9px}
 .tripcard .chev{position:absolute;top:10px;right:15px;display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;color:#94A3B8;transition:color .16s ease,transform .16s ease}
