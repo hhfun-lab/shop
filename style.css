@@ -2,7 +2,7 @@
   --bg:#ffffff; --paper:#ffffff; --surface:#f4f7fb; --ink:#0f2544; --text:#1e293b;
   --sub:#475569; --muted:#64748b; --line:#e2e8f0; --accent:#1d4ed8; --accent-hover:#1e40af;
   --accent-soft:#eff6ff; --accent-line:#bfdbfe; --teal:#0f766e; --teal-deep:#115e59;
-  --cyan:#0e7490; --indigo:#3730a3; --green:#0f766e; --warn:#b45309; --warn-ink:#9a3412;
+  --cyan:#0e7490; --indigo:#3730a3; --green:#0f766e; --pos:#1d4ed8; --neg:#dc2626; --warn:#b45309; --warn-ink:#9a3412;
   --warn-bg:#fff7ed; --warn-line:#fcd9b0; --th:#f0f4f8;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -264,7 +264,9 @@ tr.hi td{background:var(--accent-soft);font-weight:700}
 ul.facts{list-style:none;font-size:14px;line-height:1.7}
 ul.facts li{padding-left:16px;position:relative}
 ul.facts li::before{content:'';position:absolute;left:2px;top:9px;width:5px;height:5px;border-radius:50%;background:var(--accent)}
-ul.facts li.good::before{background:var(--green)}
+/* 장단점 점 색 — 좋은 점(장점)=파랑 #1d4ed8, 아쉬운 점(단점)=빨강 #dc2626 */
+ul.facts li.good::before{background:var(--pos)}
+ul.facts li.bad::before{background:var(--neg)}
 .faq{border-top:1px solid var(--line)}
 .faq details{padding:12px 0;border-bottom:1px solid var(--line)}
 .faq summary{font-size:14.5px;font-weight:700;cursor:pointer;list-style:none}
