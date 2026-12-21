@@ -247,8 +247,9 @@ h1.pt{font-size:26px;font-weight:800;letter-spacing:-.8px;margin-top:6px;line-he
 @media (max-width:560px){.pricerow{flex-direction:column;align-items:flex-start;gap:2px}.pricerow .ref{font-size:11.5px;line-height:1.5}}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .tag{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--sub);background:var(--paper)}
-.cta{display:block;text-align:center;background:var(--accent);color:#fff;border-radius:14px;padding:15px;font-size:16px;font-weight:800;margin-top:14px}
+.cta{display:block;text-align:center;background:#ea580c;color:#fff;border-radius:14px;padding:15px;font-size:16px;font-weight:800;margin-top:14px}
 .cta small{display:block;font-size:11px;font-weight:500;opacity:.85;margin-top:3px}
+.cta:hover{background:#c2410c}
 .summary{margin-top:18px;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.6}
 .summary b{display:block;font-size:12px;color:var(--accent);margin-bottom:4px}
 .sec{margin-top:26px}
