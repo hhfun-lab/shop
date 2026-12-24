@@ -9,54 +9,86 @@
 <link rel="alternate" type="application/rss+xml" title="실속살림 상점 RSS" href="https://shop.hh-fun.com/rss.xml" />
 <link rel="stylesheet" href="../style.css?v=20261221c">
 <style>
-/* 6탄 전기히터 페이지 전용 — 본문 가독성(15px+)과 모델별 카드. 기존 색·변수·컴포넌트 재사용 */
-.knum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px}
+/* 6탄 전기히터 페이지 전용 — 모델 카드·접이식 전체 스펙·표 가독성. 기존 색·변수·컴포넌트 재사용 */
+.knum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
 .knum>div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
 .knum b{display:block;font-size:18px;font-weight:800;letter-spacing:-.5px;line-height:1.25;color:#0F2544}
 .knum span{display:block;font-size:11.5px;color:var(--sub);line-height:1.4;margin-top:3px;word-break:keep-all}
-.mcards{display:grid;grid-template-columns:1fr;gap:10px;margin-top:10px}
+.summary{margin-top:14px}
+.concl{padding:10px 13px}
+.concl>b{font-size:12px;margin-bottom:6px}
+.concl ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+.concl li{font-size:15px;line-height:1.4;color:#334155;font-weight:700;letter-spacing:-.2px}
+.concl li .ar{color:var(--accent);font-weight:800;margin:0 2px}
+.concl li .pp{white-space:nowrap}
+.concl li a{color:#0F2544;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.concl li b{display:inline;font-size:15px;color:#0F2544;margin:0;font-weight:800}
+.picksec{margin-top:16px}
+.picks{gap:8px}
+.pick{padding:10px 12px 9px}
+.pick .pickb{margin-bottom:6px}
+.pick .pickwhy{line-height:1.5}
+.pick .pickcon{margin-top:5px;padding:5px 8px}
+.pick .pickgo{margin-top:8px;padding:7px 6px}
+.mcards{display:grid;grid-template-columns:1fr;gap:8px;margin-top:9px}
 @media(min-width:700px){.mcards{grid-template-columns:1fr 1fr}}
-.mcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:12px 14px}
+.mcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 12px}
 .mcard h3{font-size:16px;font-weight:800;letter-spacing:-.3px;line-height:1.35}
-.mcard .tagline{font-size:13px;color:var(--sub);margin-top:2px}
-.mcard .grid4{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
-.mcard .grid4 div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 9px}
+.mcard .tagline{font-size:13px;line-height:1.4;color:var(--sub);margin-top:2px}
+.mcard .grid4{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:7px}
+.mcard .grid4 div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 8px}
 .mcard .grid4 b{display:block;font-size:18px;font-weight:800;letter-spacing:-.4px;line-height:1.25;color:#0F2544}
 .mcard .grid4 span{display:block;font-size:12px;color:var(--sub);line-height:1.35;margin-top:1px}
-.mcard .note{font-size:13.5px;line-height:1.6;color:#334155;margin-top:8px}
+.mcard .note{font-size:13.5px;line-height:1.55;color:#334155;margin-top:6px}
 .mcard a{color:#1D4ED8;font-weight:800;text-decoration:underline;text-underline-offset:2px}
-.fold{margin-top:10px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
-.fold>summary{cursor:pointer;padding:12px 14px;font-size:15px;font-weight:800;color:var(--accent);letter-spacing:-.3px;line-height:1.45}
+.fold{margin-top:9px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.fold>summary{cursor:pointer;padding:10px 12px;font-size:15px;font-weight:800;color:var(--accent);letter-spacing:-.3px;line-height:1.45}
 .fold>*:not(summary){margin-left:8px;margin-right:8px}
-.fold>p.cap{margin-top:8px}
-.fold .tbl-wrap{margin-bottom:10px}
+.fold>p.cap{margin-top:8px;margin-bottom:8px}
+.spec-cards{margin-bottom:10px}
+.spec-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:9px 12px;margin-top:8px}
+.spec-card h3{font-size:15px;font-weight:800;line-height:1.35}
+.spec-card h3 a{color:#1D4ED8;text-decoration:underline;text-underline-offset:2px}
+.spec-tbl{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:4px}
+.spec-tbl th{width:31%;text-align:left;vertical-align:top;background:transparent;color:#334155;font-size:12px;font-weight:700;padding:6px 6px 6px 0;border-bottom:1px solid var(--line);line-height:1.45}
+.spec-tbl td{padding:6px 0;vertical-align:top;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5;font-weight:600}
+.spec-tbl tr:last-child th,.spec-tbl tr:last-child td{border-bottom:0}
+.spec-tbl .s2{display:inline;font-weight:400;color:var(--sub)}
 .fnref{font-size:11px;line-height:1;vertical-align:super;margin-left:1px}
 .fnref a{color:var(--accent);font-weight:800;text-decoration:none}
-.fnlist{margin:8px 0 0;padding-left:20px;font-size:12px;line-height:1.65;color:var(--sub)}
-.fnlist li{margin-bottom:2px;word-break:keep-all;overflow-wrap:break-word}
-.tbl-wrap.fit table{min-width:0;table-layout:fixed;width:100%}
-.tbl-wrap.fit .num{white-space:normal}
-.tbl-wrap.fit td,.tbl-wrap.fit th{padding:8px 5px}
-@media (max-width:700px){.tbl-wrap.fit+.cap::before{content:''}}
+.fnlist{margin:8px 0 0;padding-left:20px;font-size:12px;line-height:1.6;color:var(--sub)}
+.fnlist li{font-size:12px;line-height:1.6;margin-bottom:2px;word-break:keep-all;overflow-wrap:break-word}
 .fnlist a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
 .fndate{white-space:nowrap}
-.sec p:not(.cap):not(.srcs),.sec li{font-size:15.5px;line-height:1.7}
-.sec p.cap{font-size:12.5px;line-height:1.65}
-.sec table td{font-size:15px;line-height:1.55}
-.sec table th{font-size:12.5px}
-.whybox li{font-size:15px;line-height:1.7}
+.tbl-wrap.fit table{min-width:0;table-layout:fixed;width:100%}
+.tbl-wrap.fit .num{white-space:normal}
+.tbl-wrap.fit td,.tbl-wrap.fit th{padding:6px 5px}
+@media (max-width:700px){.tbl-wrap.fit+.cap::before{content:''}}
+/* 본문 글씨 — 문단·목록 15~15.5px 유지, 표·각주·카드 보조문은 컴포넌트 기본 크기 */
+.sec{margin-top:14px}
+.sec h2{margin-bottom:2px}
+.sec p:not(.cap):not(.srcs){font-size:15.5px;line-height:1.7}
+.sec table td{font-size:13px;line-height:1.5}
+.sec table th{font-size:12px}
+.sec .qa-table table td{font-size:13px;line-height:1.55}
+.sec .qa-table table td:first-child,.sec .qa-table table th:first-child{width:30%}
+.sec .datacard table td{font-size:12.5px;line-height:1.55}
+.sec .datacard table td:first-child,.sec .datacard table th:first-child{width:24%}
+.sec p.cap{font-size:11.5px;line-height:1.55}
+.whybox{margin-top:10px;padding:11px 13px}
+.whybox li{font-size:15px;line-height:1.5}
 .whybox h2{font-size:15.5px}
-ul.facts{font-size:15.5px;line-height:1.75}
-.faq summary{font-size:15.5px}
-.faq p{font-size:15px}
-.summary{font-size:15.5px}
-.q30 .row{font-size:15px}
-.q30 .row b{font-weight:800}
+ul.facts{font-size:15px;line-height:1.5}
+ul.facts li{font-size:15px;line-height:1.5}
+.faq details{padding:8px 0}
+.faq summary{font-size:15px;line-height:1.45}
+.faq p{font-size:15px;line-height:1.55}
 @media (max-width:600px){
   .knum b{font-size:16px}
   .knum span{font-size:11px}
   .mcard .grid4 b{font-size:17px}
   .fnlist{padding-left:18px;font-size:11.5px}
+  .fnlist li{font-size:11.5px}
 }
 </style>
 <script type="application/ld+json">
@@ -236,13 +268,18 @@ ul.facts{font-size:15.5px;line-height:1.75}
 
   <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
 
-  <div class="summary" id="concl">
-    <b>결론 한 줄</b>
-    3만 원 이하 1인용 복사열은 <b style="display:inline">신일 SEH-W800S 19,900원</b>, 1,000W 세라믹 온풍은 <b style="display:inline">에어보나 AB-1014SSH 30,900원</b>, 6평 방 전체 무풍은 <b style="display:inline">홈플래닛 NDFL1709R 49,990원</b>, 33㎡·9단계 복사열은 <b style="display:inline">엄공 UG-3LHR 149,000원</b>입니다.
+  <div class="summary concl" id="concl">
+    <b>결론 한 줄 — 상황별로 고르면</b>
+    <ul>
+      <li><span class="sit">3만 원 이하 1인용 복사열</span><span class="ar">→</span><span class="pp"><a href="shinil-seh-w800s-heater.html">신일 SEH-W800S</a> <b>19,900원</b></span></li>
+      <li><span class="sit">세라믹 온풍 1,000W</span><span class="ar">→</span><span class="pp"><a href="airbona-ab-1014ssh-heater.html">에어보나 AB-1014SSH</a> <b>30,900원</b></span></li>
+      <li><span class="sit">6평 방 전체 무풍</span><span class="ar">→</span><span class="pp"><a href="homeplanet-ndfl1709r-convection.html">홈플래닛 NDFL1709R</a> <b>49,990원</b></span></li>
+      <li><span class="sit">33㎡·9단계 복사열</span><span class="ar">→</span><span class="pp"><a href="eomgong-ug-3lhr-highlight-heater.html">엄공 UG-3LHR</a> <b>149,000원</b></span></li>
+    </ul>
   </div>
   <div class="knum" aria-label="핵심 숫자 3개">
-    <div><b>18,550원</b><span>하루 2시간 월 요금 최대 차이<br>12,370원 vs 30,920원</span></div>
-    <div><b>104,280원</b><span>하루 8시간 월 요금 최대 차이<br>60,280원 vs 164,560원</span></div>
+    <div><b>18,550원</b><span>하루 2시간(월 60시간) 최대 차이<br>12,370원 vs 30,920원</span></div>
+    <div><b>104,280원</b><span>하루 8시간 최대 차이(2.7배)<br>60,280원 vs 164,560원</span></div>
     <div><b>31.9개월</b><span>엄공 본체값 회수<br>하루 2시간 (8시간 5.7개월)</span></div>
   </div>
 
@@ -305,39 +342,9 @@ ul.facts{font-size:15.5px;line-height:1.75}
     <p class="picknote">가격은 2026-12-24 확인 쿠팡 판매가 · 전기요금은 2026년 4분기 한전 주택용 저압(월 250kWh 가정, 2단계 257.6원/kWh, 하루 2·8시간 × 30일) · 소비전력은 한국에너지공단 효율관리제도 신고값(정격·측정)과 제조사·판매 표기 기준입니다. 욕실 벽걸이 온풍기 4종은 <a href="winter-heating-compare.html">1탄 욕실 온풍기 4종 비교</a>에서 다룹니다.</p>
   </section>
 
-  <div class="summary">
-    <b>한 줄 정리</b>
-    전기히터는 발열 방식보다 <b style="display:inline">소비전력과 켜 두는 시간</b>이 요금을 정합니다. 하루 2시간(월 60시간) 기준 월 전기요금은 800W 신일 SEH-W800S 12,370원, 1,000W 에어보나 AB-1014SSH 15,460원, 1,800W 엄공 UG-3LHR 27,820원, 2,000W 홈플래닛 NDFL1709R 30,920원입니다(2단계 257.6원/kWh, 월 250kWh 가정). 하루 8시간이면 60,280원·77,660원·147,180원·164,560원으로 최대 <b style="display:inline">2.7배</b> 차이이고 400kWh를 넘겨 3단계와 기본요금 상승이 붙습니다. 본체값은 19,900~149,000원(7.5배)이고, 겨울 5개월/년·하루 2시간 기준 1년 차 총유지비는 81,750원~288,100원입니다.
-  </div>
-
-  <div class="q30">
-    <div class="row yes"><span class="k">결론 1</span><span class="tx"><b>3만 원 이하·책상/발밑 1인용·켜자마자 복사열</b>이면 <b>신일 SEH-W800S 19,900원</b> — 석영관 2단(강 800W·약 400W)·1.0kg·하루 2시간 월 12,370원. 대신 타이머·온도조절·리모컨이 없고 방 전체는 약합니다.</span></div>
-    <div class="row no"><span class="k">결론 2</span><span class="tx"><b>세라믹 온풍·1,000W 이하·높이 조절·2시간 타이머</b>면 <b>에어보나 AB-1014SSH 30,900원</b> — 정격 1,000W(공단 측정 958W)·400~1,000W·690~850mm·하루 2시간 월 15,460원. 신제품이라 후기 313건뿐이고 넘어짐 차단 표기는 확인되지 않습니다.</span></div>
-    <div class="row yes"><span class="k">결론 3</span><span class="tx"><b>20㎡(6평) 방 하나를 무풍·무소음으로, 5~50℃·24시간 타이머·리모컨·IPX4</b>면 <b>홈플래닛 NDFL1709R 49,990원</b> — 2,000W(800/1,200/2,000W 3단)·하루 2시간 월 30,920원·8시간 164,560원. 대류식이라 데워지는 데 시간이 걸립니다.</span></div>
-    <div class="row no"><span class="k">결론 4</span><span class="tx"><b>33㎡(10평)·디자인·9단계 화력·온도 자동조절·1~24시간 타이머</b>면 <b>엄공 UG-3LHR 149,000원</b> — 1,800W(200~1,800W)·하루 2시간 월 27,820원·8시간 147,180원. 홈플래닛보다 월 3,100원(2시간)·17,380원(8시간) 적지만 본체가 99,010원 비싸 하루 2시간이면 31.9개월 걸려 회수됩니다.</span></div>
-  </div>
-
-  <section class="sec">
-    <h2>핵심 질문 6개 — 숫자로 바로 답</h2>
-    <p class="cap">2026-12-24 확인 · 이 페이지의 비교표와 공식 출처에서 계산한 값만 적었습니다 · 자세한 근거는 아래 「HH-FUN 비교 분석 데이터 카드」</p>
-    <div class="tbl-wrap qa-table">
-      <table>
-        <thead><tr><th>소비자 질문</th><th>수치 결론</th></tr></thead>
-        <tbody>
-          <tr><td>하루 2시간 월 전기요금은?</td><td><b>신일 12,370원 · 에어보나 15,460원 · 엄공 27,820원 · 홈플래닛 30,920원</b>(2단계 257.6원/kWh, 월 250kWh 가정, 30일) — 800W 48kWh, 1,000W 60kWh, 1,800W 108kWh, 2,000W 120kWh를 더해 총 298~370kWh로 2단계 안에 머뭅니다. 가장 비싼 홈플래닛과 가장 싼 신일은 월 <b>18,550원(2.5배)</b> 차이입니다.</td></tr>
-          <tr><td>하루 8시간 월 전기요금은?</td><td><b>신일 60,280원 · 에어보나 77,660원 · 엄공 147,180원 · 홈플래닛 164,560원</b> — 총 442~730kWh로 400kWh를 넘어 초과분은 3단계 362.1원/kWh, 기본요금도 1,600→7,300원(세금·기금 포함 6,424원)이 붙습니다. 최대·최소 차이 <b>104,280원</b>입니다.</td></tr>
-          <tr><td>1년·2년·3년 총유지비는?</td><td><b>겨울 5개월/년</b>(150일) 기준. 하루 2시간 1년 차 <b>신일 81,750원 · 에어보나 108,200원 · 홈플래닛 204,590원 · 엄공 288,100원</b> · 2년 143,600원·185,500원·359,190원·427,200원 · 3년 205,450원·262,800원·513,790원·566,300원. 하루 8시간 1년 차 321,300원·419,200원·872,790원·884,900원 · 2년 622,700원·807,500원·1,695,590원·1,620,800원 · 3년 924,100원·1,195,800원·2,518,390원·2,356,700원.</td></tr>
-          <tr><td>석영관·세라믹·컨벡션·하이라이트 차이는?</td><td><b>석영관</b>(신일)은 열선 복사열로 켜자마자 앞쪽이 따뜻하지만 방 전체는 약합니다. <b>세라믹 온풍</b>(에어보나)은 세라믹 발열+팬 바람, <b>컨벡션</b>(홈플래닛)은 발열판 자연대류로 무풍·무소음이지만 늦게 데워집니다. <b>하이라이트</b>(엄공)는 원형 반사판 360도 복사열로 무풍·9단계입니다.</td></tr>
-          <tr><td>본체값 차이는 전기요금으로 회수되나?</td><td>엄공(149,000원·1,800W)이 홈플래닛(49,990원·2,000W)보다 본체 <b>99,010원</b>이 비싸지만 월 <b>3,100원</b>(2시간)·<b>17,380원</b>(8시간)을 적게 내 <b>31.9개월(2년 8개월)</b>·<b>5.7개월</b>에 회수됩니다. 신일·에어보나는 본체도 싸고 소비전력도 낮습니다.</td></tr>
-          <tr><td>어떤 제품을 골라야 하나?</td><td><b>1인용·최저가</b> 신일 SEH-W800S(19,900원·800W) · <b>세라믹 온풍·저전력</b> 에어보나 AB-1014SSH(30,900원·1,000W) · <b>6평 방 전체 무풍</b> 홈플래닛 NDFL1709R(49,990원·2,000W) · <b>33㎡·9단계 복사열</b> 엄공 UG-3LHR(149,000원·1,800W).</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="sec">
-    <h2>전기히터 4종 모델별 핵심 숫자</h2>
-    <p class="cap">2026-12-24 확인 쿠팡 판매가 · 전기요금은 2026년 4분기 주택용 저압(월 250kWh 가정, 누진 반영, 하루 2시간·8시간 × 30일) · 소비전력은 한국에너지공단 신고값(정격·측정) 기준</p>
+  <section class="sec" id="compare">
+    <h2>전기히터 4종 대표 비교표 — 모델별 핵심 숫자</h2>
+    <p class="cap">2026-12-24 확인 쿠팡 판매가 · 전기요금은 2026년 4분기 주택용 저압(월 250kWh 가정, 누진 반영, 하루 2시간·8시간 × 30일) · 소비전력은 한국에너지공단 신고값(정격·측정) 기준 · 본체값은 19,900~149,000원(7.5배)</p>
     <div class="mcards">
       <div class="mcard">
         <h3><a href="shinil-seh-w800s-heater.html">신일 SEH-W800S</a></h3>
@@ -384,45 +391,128 @@ ul.facts{font-size:15.5px;line-height:1.75}
         <p class="note">겨울 5개월·2시간 1년 차 총유지비 <b>288,100원</b> · 5~60℃·1~24시간 타이머·리모컨·3.9kg · KC HU073455-25008 · 쿠팡 324건·4.5 / 네이버 33,897건·4.7</p>
       </div>
     </div>
+    <details class="fold">
+      <summary>전체 스펙 19항목 — 모델별 카드로 보기 (가격·소비전력·요금·기능·인증)</summary>
+      <p class="cap">가격 2026-12-24 확인 쿠팡 판매가 · 전기는 2026년 4분기 주택용 저압(월 250kWh 가정, 누진 반영, 하루 2시간·8시간 × 30일) · 소비전력·인증은 한국에너지공단 효율관리제도·제품안전정보센터·국립전파연구원·제조사·판매 표기</p>
+      <div class="spec-cards">
+          <div class="spec-card">
+            <h3><a href="shinil-seh-w800s-heater.html">신일 SEH-W800S</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>19,900원<br><span class="s2">정가 25,000원 · 약 20%</span></td></tr>
+            <tr><th scope="row">발열 방식</th><td>석영관 2단 복사열<br><span class="s2">스토브형 · 강 800W·약 400W</span></td></tr>
+            <tr><th scope="row">소비전력 (정격)</th><td>800W</td></tr>
+            <tr><th scope="row">공단 신고 측정 소비전력</th><td>771W <sup class="fnref"><a href="#fn4">4)</a></sup><br><span class="s2">신고번호 134130081</span></td></tr>
+            <tr><th scope="row">크기·무게</th><td>310×375×145mm · 1.0kg</td></tr>
+            <tr><th scope="row">난방면적 (판매처 표기)</th><td>표기 없음</td></tr>
+            <tr><th scope="row">하루 2시간 월 전기요금</th><td>12,370원<br><span class="s2">48kWh · 2단계</span></td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>60,280원<br><span class="s2">192kWh · 3단계 42kWh</span></td></tr>
+            <tr><th scope="row">겨울 5개월 전기요금<br>(하루 2시간)</th><td>61,850원</td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(겨울 5개월·2시간)</th><td>81,750원<br><span class="s2">하루 8시간 321,300원</span></td></tr>
+            <tr><th scope="row">2년·3년 총유지비<br>(겨울 5개월·2시간)</th><td>2년 143,600원<br>3년 205,450원</td></tr>
+            <tr><th scope="row">조절·편의</th><td>2단 스위치 (강 800W·약 400W)<br><span class="s2">타이머·리모컨 없음 · 이동손잡이</span></td></tr>
+            <tr><th scope="row">안전 기능</th><td>전도안전스위치 · 안전망<br><span class="s2">2중 안전장치</span></td></tr>
+            <tr><th scope="row">방수</th><td>표기 없음</td></tr>
+            <tr><th scope="row">KC 안전인증</th><td>SU071184-11003 <sup class="fnref"><a href="#fn5">5)</a></sup><br><span class="s2">기본 모델 SEH-G800 · 적합 2011-09-29</span></td></tr>
+            <tr><th scope="row">전파 적합성평가</th><td>R-R-nJe-JEH-G800 <sup class="fnref"><a href="#fn6">6)</a></sup></td></tr>
+            <tr><th scope="row">리콜 이력</th><td>없음</td></tr>
+            <tr><th scope="row">후기</th><td>쿠팡 10,452건 · 4.5</td></tr>
+            <tr><th scope="row">출시·제조</th><td>2013년<br><span class="s2">CIXI ZHILIAN · 수입 신일전자</span></td></tr>
+            </tbody></table>
+          </div>
+          <div class="spec-card">
+            <h3><a href="airbona-ab-1014ssh-heater.html">에어보나 AB-1014SSH</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>30,900원<br><span class="s2">정가 49,800원 · 약 38%</span></td></tr>
+            <tr><th scope="row">발열 방식</th><td>세라믹 온풍<br><span class="s2">세라믹 발열 + 팬 · 400~1,000W</span></td></tr>
+            <tr><th scope="row">소비전력 (정격)</th><td>1,000W</td></tr>
+            <tr><th scope="row">공단 신고 측정 소비전력</th><td>958W <sup class="fnref"><a href="#fn7">7)</a></sup><br><span class="s2">신고번호 134260182 · 대기 0.2W</span></td></tr>
+            <tr><th scope="row">크기·무게</th><td>400×350×690~850mm<br><span class="s2">무게 미확인</span></td></tr>
+            <tr><th scope="row">난방면적 (판매처 표기)</th><td>표기 없음</td></tr>
+            <tr><th scope="row">하루 2시간 월 전기요금</th><td>15,460원<br><span class="s2">60kWh · 2단계</span></td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>77,660원<br><span class="s2">240kWh · 3단계 90kWh</span></td></tr>
+            <tr><th scope="row">겨울 5개월 전기요금<br>(하루 2시간)</th><td>77,300원</td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(겨울 5개월·2시간)</th><td>108,200원<br><span class="s2">하루 8시간 419,200원</span></td></tr>
+            <tr><th scope="row">2년·3년 총유지비<br>(겨울 5개월·2시간)</th><td>2년 185,500원<br>3년 262,800원</td></tr>
+            <tr><th scope="row">조절·편의</th><td>400~1,000W · 높이 690~850mm<br><span class="s2">최대 2시간 타이머 · 리모컨 없음</span></td></tr>
+            <tr><th scope="row">안전 기능</th><td>전도안전·과열방지 표기 미확인<br><span class="s2">판매 화면 필수 표기 기준</span></td></tr>
+            <tr><th scope="row">방수</th><td>표기 없음</td></tr>
+            <tr><th scope="row">KC 안전인증</th><td>SU072508-20001I <sup class="fnref"><a href="#fn8">8)</a></sup><br><span class="s2">기본 모델 SKSH-1 · 적합 2026-09-14</span></td></tr>
+            <tr><th scope="row">전파 적합성평가</th><td>R-R-HdB-SKSH-1 <sup class="fnref"><a href="#fn9">9)</a></sup></td></tr>
+            <tr><th scope="row">리콜 이력</th><td>없음</td></tr>
+            <tr><th scope="row">후기</th><td>쿠팡 313건 · 5.0(12-04 기준)</td></tr>
+            <tr><th scope="row">출시·제조</th><td>2026년 9월<br><span class="s2">Cixi Haidebao · 수입 태양코퍼레이션</span></td></tr>
+            </tbody></table>
+          </div>
+          <div class="spec-card">
+            <h3><a href="homeplanet-ndfl1709r-convection.html">홈플래닛 NDFL1709R</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>49,990원<br><span class="s2">정가 150,000원 · 약 67%</span></td></tr>
+            <tr><th scope="row">발열 방식</th><td>컨벡션 (자연대류·무풍)<br><span class="s2">800/1,200/2,000W 3단</span></td></tr>
+            <tr><th scope="row">소비전력 (정격)</th><td>2,000W</td></tr>
+            <tr><th scope="row">공단 신고 측정 소비전력</th><td>1,881W <sup class="fnref"><a href="#fn10">10)</a></sup><br><span class="s2">신고번호 134210101</span></td></tr>
+            <tr><th scope="row">크기·무게</th><td>700×70×400mm · 5kg<br><span class="s2">스탠드·벽걸이 겸용</span></td></tr>
+            <tr><th scope="row">난방면적 (판매처 표기)</th><td>약 20㎡ (6평)</td></tr>
+            <tr><th scope="row">하루 2시간 월 전기요금</th><td>30,920원<br><span class="s2">120kWh · 2단계</span></td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>164,560원<br><span class="s2">480kWh · 3단계 330kWh</span></td></tr>
+            <tr><th scope="row">겨울 5개월 전기요금<br>(하루 2시간)</th><td>154,600원</td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(겨울 5개월·2시간)</th><td>204,590원<br><span class="s2">하루 8시간 872,790원</span></td></tr>
+            <tr><th scope="row">2년·3년 총유지비<br>(겨울 5개월·2시간)</th><td>2년 359,190원<br>3년 513,790원</td></tr>
+            <tr><th scope="row">조절·편의</th><td>3단 · 5~50℃ 미세 온도조절<br><span class="s2">24시간 타이머 · LED 리모컨 · 이동바퀴</span></td></tr>
+            <tr><th scope="row">안전 기능</th><td>전도방지·과열방지 센서<br><span class="s2">안전망 · 안전스위치</span></td></tr>
+            <tr><th scope="row">방수</th><td>IPX4 생활방수</td></tr>
+            <tr><th scope="row">KC 안전인증</th><td>HU07640-17013A <sup class="fnref"><a href="#fn11">11)</a></sup><br><span class="s2">NDFL1709R · 적합 2017-10-23</span></td></tr>
+            <tr><th scope="row">전파 적합성평가</th><td>MSIP-REM-Nne-NDFL1709R <sup class="fnref"><a href="#fn12">12)</a></sup></td></tr>
+            <tr><th scope="row">리콜 이력</th><td>없음</td></tr>
+            <tr><th scope="row">후기</th><td>쿠팡 7,744건 · 4.5</td></tr>
+            <tr><th scope="row">출시·제조</th><td>2021년 9월<br><span class="s2">Ningbo Ningda · 씨피엘비</span></td></tr>
+            </tbody></table>
+          </div>
+          <div class="spec-card">
+            <h3><a href="eomgong-ug-3lhr-highlight-heater.html">엄공 UG-3LHR</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>149,000원<br><span class="s2">정가 218,000원 · 약 32%</span></td></tr>
+            <tr><th scope="row">발열 방식</th><td>하이라이트 (360도 복사열)<br><span class="s2">원형 반사판 · 200~1,800W 9단계</span></td></tr>
+            <tr><th scope="row">소비전력 (정격)</th><td>1,800W</td></tr>
+            <tr><th scope="row">공단 신고 측정 소비전력</th><td>1,826W <sup class="fnref"><a href="#fn13">13)</a></sup><br><span class="s2">신고번호 134250231 · 대기 1.1W</span></td></tr>
+            <tr><th scope="row">크기·무게</th><td>269×269×690mm · 3.9kg</td></tr>
+            <tr><th scope="row">난방면적 (판매처 표기)</th><td>33㎡ (10평)</td></tr>
+            <tr><th scope="row">하루 2시간 월 전기요금</th><td>27,820원<br><span class="s2">108kWh · 2단계</span></td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>147,180원<br><span class="s2">432kWh · 3단계 282kWh</span></td></tr>
+            <tr><th scope="row">겨울 5개월 전기요금<br>(하루 2시간)</th><td>139,100원</td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(겨울 5개월·2시간)</th><td>288,100원<br><span class="s2">하루 8시간 884,900원</span></td></tr>
+            <tr><th scope="row">2년·3년 총유지비<br>(겨울 5개월·2시간)</th><td>2년 427,200원<br>3년 566,300원</td></tr>
+            <tr><th scope="row">조절·편의</th><td>9단계 · 5~60℃ 자동 온도조절<br><span class="s2">1~24시간 타이머 · 리모컨 · 무드등 · 차일드락</span></td></tr>
+            <tr><th scope="row">안전 기능</th><td>전도안전 · 과열방지 · 안전가드<br><span class="s2">버튼잠금(차일드락)</span></td></tr>
+            <tr><th scope="row">방수</th><td>표기 없음</td></tr>
+            <tr><th scope="row">KC 안전인증</th><td>HU073455-25008 <sup class="fnref"><a href="#fn14">14)</a></sup><br><span class="s2">기본 모델 WMH-SCA101RW · 적합 2025-10-13</span></td></tr>
+            <tr><th scope="row">전파 적합성평가</th><td>미확인</td></tr>
+            <tr><th scope="row">리콜 이력</th><td>없음</td></tr>
+            <tr><th scope="row">후기</th><td>쿠팡 324건 · 4.5<br><span class="s2">네이버 33,897건 · 4.7</span></td></tr>
+            <tr><th scope="row">출시·제조</th><td>2026년 10월<br><span class="s2">엄공(중국 자체협력사)</span></td></tr>
+            </tbody></table>
+          </div>
+      </div>
+      <p class="cap">KC 인증은 판매 모델명이 아니라 인증받은 기본 모델명으로 등록될 수 있습니다 — 신일은 SEH-G800, 에어보나는 SKSH-1, 엄공은 WMH-SCA101RW가 기본 모델이고, 홈플래닛은 NDFL1709R이 그대로 등록돼 있습니다. 엄공은 판매 페이지·오늘의집 고시에 KC HU073455-25008로 적혀 있으나 인증 기록 화면에 UG-3LHR 파생모델명 표기는 확인되지 않았고, 전파 적합성평가 번호는 미확인입니다. 4종 모두 제품안전정보센터 리콜 현황은 '-'로 확인됐습니다(확인 2026-12-24).</p>
+    </details>
   </section>
 
   <section class="sec">
-    <h2>전기히터 4종 실생활 비교표 — 신일 · 에어보나 · 홈플래닛 · 엄공</h2>
-    <p class="cap">가격 2026-12-24 확인 쿠팡 판매가 · 전기는 2026년 4분기 주택용 저압(월 250kWh 가정, 누진 반영, 하루 2시간·8시간 × 30일) · 소비전력·인증은 한국에너지공단 효율관리제도·제품안전정보센터·국립전파연구원·제조사·판매 표기</p>
-    <details class="fold">
-      <summary>전체 비교표 보기 — 4종 19항목 (가격·소비전력·요금·기능·인증)</summary>
-      <div class="tbl-wrap">
-        <table>
-          <thead><tr><th>항목</th><th class="num">신일 SEH-W800S</th><th class="num">에어보나 AB-1014SSH</th><th class="num">홈플래닛 NDFL1709R</th><th class="num">엄공 UG-3LHR</th></tr></thead>
-          <tbody>
-            <tr class="hi"><td>쿠팡 판매가</td><td class="num">19,900원<br><span style="font-weight:400">정가 25,000원 · 약 20%</span></td><td class="num">30,900원<br><span style="font-weight:400">정가 49,800원 · 약 38%</span></td><td class="num">49,990원<br><span style="font-weight:400">정가 150,000원 · 약 67%</span></td><td class="num">149,000원<br><span style="font-weight:400">정가 218,000원 · 약 32%</span></td></tr>
-            <tr><td>발열 방식</td><td class="num">석영관 2단 복사열<br><span style="font-weight:400">스토브형 · 강 800W·약 400W</span></td><td class="num">세라믹 온풍<br><span style="font-weight:400">세라믹 발열 + 팬 · 400~1,000W</span></td><td class="num">컨벡션 (자연대류·무풍)<br><span style="font-weight:400">800/1,200/2,000W 3단</span></td><td class="num">하이라이트 (360도 복사열)<br><span style="font-weight:400">원형 반사판 · 200~1,800W 9단계</span></td></tr>
-            <tr class="hi"><td>소비전력 (정격)</td><td class="num">800W</td><td class="num">1,000W</td><td class="num">2,000W</td><td class="num">1,800W</td></tr>
-            <tr><td>공단 신고 측정 소비전력</td><td class="num">771W <sup class="fnref"><a href="#fn4">4)</a></sup><br><span style="font-weight:400">신고번호 134130081</span></td><td class="num">958W <sup class="fnref"><a href="#fn7">7)</a></sup><br><span style="font-weight:400">신고번호 134260182 · 대기 0.2W</span></td><td class="num">1,881W <sup class="fnref"><a href="#fn10">10)</a></sup><br><span style="font-weight:400">신고번호 134210101</span></td><td class="num">1,826W <sup class="fnref"><a href="#fn13">13)</a></sup><br><span style="font-weight:400">신고번호 134250231 · 대기 1.1W</span></td></tr>
-            <tr class="hi"><td>크기·무게</td><td class="num">310×375×145mm · 1.0kg</td><td class="num">400×350×690~850mm<br><span style="font-weight:400">무게 미확인</span></td><td class="num">700×70×400mm · 5kg<br><span style="font-weight:400">스탠드·벽걸이 겸용</span></td><td class="num">269×269×690mm · 3.9kg</td></tr>
-            <tr><td>난방면적 (판매처 표기)</td><td class="num">표기 없음</td><td class="num">표기 없음</td><td class="num">약 20㎡ (6평)</td><td class="num">33㎡ (10평)</td></tr>
-            <tr class="hi"><td>하루 2시간 월 전기요금</td><td class="num">12,370원<br><span style="font-weight:400">48kWh · 2단계</span></td><td class="num">15,460원<br><span style="font-weight:400">60kWh · 2단계</span></td><td class="num">30,920원<br><span style="font-weight:400">120kWh · 2단계</span></td><td class="num">27,820원<br><span style="font-weight:400">108kWh · 2단계</span></td></tr>
-            <tr><td>하루 8시간 월 전기요금</td><td class="num">60,280원<br><span style="font-weight:400">192kWh · 3단계 42kWh</span></td><td class="num">77,660원<br><span style="font-weight:400">240kWh · 3단계 90kWh</span></td><td class="num">164,560원<br><span style="font-weight:400">480kWh · 3단계 330kWh</span></td><td class="num">147,180원<br><span style="font-weight:400">432kWh · 3단계 282kWh</span></td></tr>
-            <tr class="hi"><td>겨울 5개월 전기요금<br>(하루 2시간)</td><td class="num">61,850원</td><td class="num">77,300원</td><td class="num">154,600원</td><td class="num">139,100원</td></tr>
-            <tr><td>1년 차 총유지비<br>(겨울 5개월·2시간)</td><td class="num">81,750원<br><span style="font-weight:400">하루 8시간 321,300원</span></td><td class="num">108,200원<br><span style="font-weight:400">하루 8시간 419,200원</span></td><td class="num">204,590원<br><span style="font-weight:400">하루 8시간 872,790원</span></td><td class="num">288,100원<br><span style="font-weight:400">하루 8시간 884,900원</span></td></tr>
-            <tr class="hi"><td>2년·3년 총유지비<br>(겨울 5개월·2시간)</td><td class="num">2년 143,600원<br>3년 205,450원</td><td class="num">2년 185,500원<br>3년 262,800원</td><td class="num">2년 359,190원<br>3년 513,790원</td><td class="num">2년 427,200원<br>3년 566,300원</td></tr>
-            <tr><td>조절·편의</td><td class="num">2단 스위치 (강 800W·약 400W)<br><span style="font-weight:400">타이머·리모컨 없음 · 이동손잡이</span></td><td class="num">400~1,000W · 높이 690~850mm<br><span style="font-weight:400">최대 2시간 타이머 · 리모컨 없음</span></td><td class="num">3단 · 5~50℃ 미세 온도조절<br><span style="font-weight:400">24시간 타이머 · LED 리모컨 · 이동바퀴</span></td><td class="num">9단계 · 5~60℃ 자동 온도조절<br><span style="font-weight:400">1~24시간 타이머 · 리모컨 · 무드등 · 차일드락</span></td></tr>
-            <tr class="hi"><td>안전 기능</td><td class="num">전도안전스위치 · 안전망<br><span style="font-weight:400">2중 안전장치</span></td><td class="num">전도안전·과열방지 표기 미확인<br><span style="font-weight:400">판매 화면 필수 표기 기준</span></td><td class="num">전도방지·과열방지 센서<br><span style="font-weight:400">안전망 · 안전스위치</span></td><td class="num">전도안전 · 과열방지 · 안전가드<br><span style="font-weight:400">버튼잠금(차일드락)</span></td></tr>
-            <tr><td>방수</td><td class="num">표기 없음</td><td class="num">표기 없음</td><td class="num">IPX4 생활방수</td><td class="num">표기 없음</td></tr>
-            <tr class="hi"><td>KC 안전인증</td><td class="num">SU071184-11003 <sup class="fnref"><a href="#fn5">5)</a></sup><br><span style="font-weight:400">기본 모델 SEH-G800 · 적합 2011-09-29</span></td><td class="num">SU072508-20001I <sup class="fnref"><a href="#fn8">8)</a></sup><br><span style="font-weight:400">기본 모델 SKSH-1 · 적합 2026-09-14</span></td><td class="num">HU07640-17013A <sup class="fnref"><a href="#fn11">11)</a></sup><br><span style="font-weight:400">NDFL1709R · 적합 2017-10-23</span></td><td class="num">HU073455-25008 <sup class="fnref"><a href="#fn14">14)</a></sup><br><span style="font-weight:400">기본 모델 WMH-SCA101RW · 적합 2025-10-13</span></td></tr>
-            <tr><td>전파 적합성평가</td><td class="num">R-R-nJe-JEH-G800 <sup class="fnref"><a href="#fn6">6)</a></sup></td><td class="num">R-R-HdB-SKSH-1 <sup class="fnref"><a href="#fn9">9)</a></sup></td><td class="num">MSIP-REM-Nne-NDFL1709R <sup class="fnref"><a href="#fn12">12)</a></sup></td><td class="num">미확인</td></tr>
-            <tr class="hi"><td>리콜 이력</td><td class="num">없음</td><td class="num">없음</td><td class="num">없음</td><td class="num">없음</td></tr>
-            <tr><td>후기</td><td class="num">쿠팡 10,452건 · 4.5</td><td class="num">쿠팡 313건 · 5.0(12-04 기준)</td><td class="num">쿠팡 7,744건 · 4.5</td><td class="num">쿠팡 324건 · 4.5<br><span style="font-weight:400">네이버 33,897건 · 4.7</span></td></tr>
-            <tr class="hi"><td>출시·제조</td><td class="num">2013년<br><span style="font-weight:400">CIXI ZHILIAN · 수입 신일전자</span></td><td class="num">2026년 9월<br><span style="font-weight:400">Cixi Haidebao · 수입 태양코퍼레이션</span></td><td class="num">2021년 9월<br><span style="font-weight:400">Ningbo Ningda · 씨피엘비</span></td><td class="num">2026년 10월<br><span style="font-weight:400">엄공(중국 자체협력사)</span></td></tr>
-          </tbody>
-        </table>
-      </div>
-    </details>
-    <p class="cap">하루 2시간 기준으로 신일은 정격 800W 48kWh(월 12,370원), 에어보나 1,000W 60kWh(월 15,460원), 엄공 1,800W 108kWh(월 27,820원), 홈플래닛 2,000W 120kWh(월 30,920원)입니다. 하루 8시간은 192~480kWh를 더해 400kWh를 넘고 초과분이 3단계 362.1원/kWh, 기본요금도 오릅니다. 에너지공단 신고 측정 소비전력(771·958·1,881·1,826W)으로 하루 2시간 쓰면 월 11,920원·14,810원·29,080원·28,230원으로 정격 기준보다 약 4~5% 낮습니다.</p>
-    <p class="cap">KC 인증은 판매 모델명이 아니라 인증받은 기본 모델명으로 등록될 수 있습니다 — 신일은 SEH-G800, 에어보나는 SKSH-1, 엄공은 WMH-SCA101RW가 기본 모델이고, 홈플래닛은 NDFL1709R이 그대로 등록돼 있습니다. 엄공은 판매 페이지·오늘의집 고시에 KC HU073455-25008로 적혀 있으나 인증 기록 화면에 UG-3LHR 파생모델명 표기는 확인되지 않았고, 전파 적합성평가 번호는 미확인입니다. 4종 모두 제품안전정보센터 리콜 현황은 '-'로 확인됐습니다(확인 2026-12-24).</p>
-  </section>
-
-  <section class="sec datacard">
+    <h2>핵심 질문 6개 — 숫자로 바로 답</h2>
+    <p class="cap">2026-12-24 확인 · 이 페이지의 비교표와 공식 출처에서 계산한 값만 적었습니다 · 자세한 근거는 아래 「HH-FUN 비교 분석 데이터 카드」</p>
+    <div class="tbl-wrap qa-table">
+      <table>
+        <thead><tr><th>소비자 질문</th><th>수치 결론</th></tr></thead>
+        <tbody>
+          <tr><td>하루 2시간 월 전기요금은?</td><td><b>신일 12,370원 · 에어보나 15,460원 · 엄공 27,820원 · 홈플래닛 30,920원</b>(2단계 257.6원/kWh, 월 250kWh 가정, 30일) — 800W 48kWh, 1,000W 60kWh, 1,800W 108kWh, 2,000W 120kWh를 더해 총 298~370kWh로 2단계 안에 머뭅니다. 가장 비싼 홈플래닛과 가장 싼 신일은 월 <b>18,550원(2.5배)</b> 차이입니다.</td></tr>
+          <tr><td>하루 8시간 월 전기요금은?</td><td><b>신일 60,280원 · 에어보나 77,660원 · 엄공 147,180원 · 홈플래닛 164,560원</b> — 총 442~730kWh로 400kWh를 넘어 초과분은 3단계 362.1원/kWh, 기본요금도 1,600→7,300원(세금·기금 포함 6,424원)이 붙습니다. 최대·최소 차이 <b>104,280원</b>입니다.</td></tr>
+          <tr><td>1년·2년·3년 총유지비는?</td><td><b>겨울 5개월/년</b>(150일) 기준. 하루 2시간 1년 차 <b>신일 81,750원 · 에어보나 108,200원 · 홈플래닛 204,590원 · 엄공 288,100원</b> · 2년 143,600원·185,500원·359,190원·427,200원 · 3년 205,450원·262,800원·513,790원·566,300원. 하루 8시간 1년 차 321,300원·419,200원·872,790원·884,900원 · 2년 622,700원·807,500원·1,695,590원·1,620,800원 · 3년 924,100원·1,195,800원·2,518,390원·2,356,700원.</td></tr>
+          <tr><td>석영관·세라믹·컨벡션·하이라이트 차이는?</td><td><b>석영관</b>(신일)은 열선 복사열로 켜자마자 앞쪽이 따뜻하지만 방 전체는 약합니다. <b>세라믹 온풍</b>(에어보나)은 세라믹 발열+팬 바람, <b>컨벡션</b>(홈플래닛)은 발열판 자연대류로 무풍·무소음이지만 늦게 데워집니다. <b>하이라이트</b>(엄공)는 원형 반사판 360도 복사열로 무풍·9단계입니다.</td></tr>
+          <tr><td>본체값 차이는 전기요금으로 회수되나?</td><td>엄공(149,000원·1,800W)이 홈플래닛(49,990원·2,000W)보다 본체 <b>99,010원</b>이 비싸지만 월 <b>3,100원</b>(2시간)·<b>17,380원</b>(8시간)을 적게 내 <b>31.9개월(2년 8개월)</b>·<b>5.7개월</b>에 회수됩니다. 신일·에어보나는 본체도 싸고 소비전력도 낮습니다.</td></tr>
+          <tr><td>어떤 제품을 골라야 하나?</td><td><b>1인용·최저가</b> 신일 SEH-W800S(19,900원·800W) · <b>세라믹 온풍·저전력</b> 에어보나 AB-1014SSH(30,900원·1,000W) · <b>6평 방 전체 무풍</b> 홈플래닛 NDFL1709R(49,990원·2,000W) · <b>33㎡·9단계 복사열</b> 엄공 UG-3LHR(149,000원·1,800W).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>  <section class="sec datacard">
     <h2>HH-FUN 비교 분석 데이터 카드</h2>
     <p class="cap">2026-12-24 확인 · 이 페이지 수치의 출처와 계산 방식을 8줄로 정리했습니다</p>
     <div class="tbl-wrap datacard">
@@ -440,8 +530,6 @@ ul.facts{font-size:15.5px;line-height:1.75}
         </tbody>
       </table>
     </div>
-    <p class="srcs"><b>각주 · 공식 출처</b> (확인일 2026-12-24) — 아래 번호는 본문·표의 각주와 같습니다.</p>
-    <ol class="fnlist"><li id="fn1">한국전력 사이버지점 한글 전기요금표(주택용 저압) — 2026년 4분기 <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn2">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh) <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn3">신일전자 공식 제품 페이지 석영관 히터 SEH-G800(자매모델 SEH-W800S·강 800W·약 400W·2단·2중 안전장치) <a href="https://www.shinil.co.kr/product/157" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn4">한국에너지공단 효율관리제도 SEH-W800S(신고 134130081·정격 800W·측정 771W·대기 0W·구모델 SEH-G800) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134130081" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn5">제품안전정보센터 안전인증 SU071184-11003(기본 모델 SEH-G800·적합 2011-09-29·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=SU071184-11003" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn6">국립전파연구원 적합성평가 R-R-nJe-JEH-G800 <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-nJe-JEH-G800" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn7">한국에너지공단 효율관리제도 AB-1014SSH(신고 134260182·정격 1,000W·측정 958W·대기 0.2W·완료 2026-10-08) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134260182" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn8">제품안전정보센터 안전확인 SU072508-20001I(기본 모델 SKSH-1·적합 2026-09-14·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=SU072508-20001I" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn9">국립전파연구원 적합성평가 R-R-HdB-SKSH-1 <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-HdB-SKSH-1" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn10">한국에너지공단 효율관리제도 NDFL1709R(신고 134210101·정격 2,000W·측정 1,881W·완료 2021-07-06) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134210101" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn11">제품안전정보센터 안전인증 HU07640-17013A(NDFL1709R·적합 2017-10-23·변경 2018-08-08·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU07640-17013a" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn12">국립전파연구원 적합등록 MSIP-REM-Nne-NDFL1709R <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=MSIP-REM-Nne-NDFL1709R" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn13">한국에너지공단 효율관리제도 UG-3LHR(신고 134250231·위브메이드·정격 1,800W·측정 1,826W·대기 1.1W·완료 2025-10-15) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134250231" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn14">제품안전정보센터 안전인증 HU073455-25008(기본 모델 WMH-SCA101RW·적합 2025-10-13·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU073455-25008" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li></ol>
   </section>
 
   <section class="sec">
@@ -626,6 +714,10 @@ ul.facts{font-size:15.5px;line-height:1.75}
       <details><summary>1인용·작은방·거실 각각 어떤 제품이 맞나요?</summary><p>책상·발밑 1인용은 신일 SEH-W800S(19,900원·800W·2단·1.0kg), 1,000W 세라믹 온풍에 높이 조절·2시간 타이머가 필요하면 에어보나 AB-1014SSH(30,900원), 20㎡(6평) 방 하나를 무풍·5~50℃·24시간 타이머·리모컨·IPX4로 쓰려면 홈플래닛 NDFL1709R(49,990원), 33㎡(10평) 넓은 공간을 9단계 화력·5~60℃·1~24시간 타이머·리모컨으로 쓰려면 엄공 UG-3LHR(149,000원)이 맞습니다.</p></details>
     </div>
     <p style="margin-top:12px;font-size:15px;font-weight:800"><a href="electric-heater-questions.html" style="color:#1D4ED8;text-decoration:underline;text-underline-offset:2px">전기히터 질문 더 보기 →</a></p>
+  </section>  <section class="sec" id="sources">
+    <h2>공식 출처 — 각주</h2>
+    <p class="srcs"><b>각주 · 공식 출처</b> (확인일 2026-12-24) — 번호는 본문·표의 각주와 같습니다.</p>
+    <ol class="fnlist"><li id="fn1">한국전력 사이버지점 한글 전기요금표(주택용 저압) — 2026년 4분기 <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn2">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh) <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn3">신일전자 공식 제품 페이지 석영관 히터 SEH-G800(자매모델 SEH-W800S·강 800W·약 400W·2단·2중 안전장치) <a href="https://www.shinil.co.kr/product/157" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn4">한국에너지공단 효율관리제도 SEH-W800S(신고 134130081·정격 800W·측정 771W·대기 0W·구모델 SEH-G800) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134130081" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn5">제품안전정보센터 안전인증 SU071184-11003(기본 모델 SEH-G800·적합 2011-09-29·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=SU071184-11003" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn6">국립전파연구원 적합성평가 R-R-nJe-JEH-G800 <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-nJe-JEH-G800" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn7">한국에너지공단 효율관리제도 AB-1014SSH(신고 134260182·정격 1,000W·측정 958W·대기 0.2W·완료 2026-10-08) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134260182" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn8">제품안전정보센터 안전확인 SU072508-20001I(기본 모델 SKSH-1·적합 2026-09-14·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=SU072508-20001I" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn9">국립전파연구원 적합성평가 R-R-HdB-SKSH-1 <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-HdB-SKSH-1" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn10">한국에너지공단 효율관리제도 NDFL1709R(신고 134210101·정격 2,000W·측정 1,881W·완료 2021-07-06) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134210101" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn11">제품안전정보센터 안전인증 HU07640-17013A(NDFL1709R·적합 2017-10-23·변경 2018-08-08·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU07640-17013a" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn12">국립전파연구원 적합등록 MSIP-REM-Nne-NDFL1709R <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=MSIP-REM-Nne-NDFL1709R" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn13">한국에너지공단 효율관리제도 UG-3LHR(신고 134250231·위브메이드·정격 1,800W·측정 1,826W·대기 1.1W·완료 2025-10-15) <a href="https://eep.energy.or.kr/certification/certi_view_134.aspx?no=134250231" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li><li id="fn14">제품안전정보센터 안전인증 HU073455-25008(기본 모델 WMH-SCA101RW·적합 2025-10-13·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU073455-25008" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-24)</span></li></ol>
   </section>
 
   <p class="srcnote">
