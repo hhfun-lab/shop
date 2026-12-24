@@ -5,7 +5,56 @@
     <link>https://shop.hh-fun.com/</link>
     <description>전기요금과 스펙을 비교해 정리한 생활 살림용품 상점</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:55:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:15:00 +0900</lastBuildDate>
+    <item>
+      <title>자주 묻는 질문 모음 — 가습기·전기히터·욕실 온풍기·공기청정기·뽁뽁이·보조배터리 질문 38개</title>
+      <link>https://shop.hh-fun.com/p/questions.html</link>
+      <guid isPermaLink="true">https://shop.hh-fun.com/p/questions.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:15:00 +0900</pubDate>
+      <description>6개 품목(가습기·전기히터·욕실 온풍기·공기청정기·창문 단열 뽁뽁이·기내 반입 보조배터리)의 자주 묻는 질문 38개를 품목별로 모았습니다. 하루 전기세·1년 유지비·필터 교체·방수등급 같은 질문에 품목별 4종 비교표의 검증된 숫자로 답하고, 품목별 질문 페이지와 비교표로 연결합니다.</description>
+    </item>
+    <item>
+      <title>가습기 자주 묻는 질문 6개 — 하루 8시간 전기요금·필터·세척</title>
+      <link>https://shop.hh-fun.com/p/humidifier-questions.html</link>
+      <guid isPermaLink="true">https://shop.hh-fun.com/p/humidifier-questions.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:11:00 +0900</pubDate>
+      <description>가습기 하루 8시간 월 전기요금 조지루시 42,040원·에어메이드 10,417원·LG 퓨리케어 866원·샤오미 1,731원(2단계 257.6원/kWh). 1년 차 총유지비 89,286~508,632원, 물통 용량, LG 수분디스크 89,300원, 가열식·복합식·기화식·초음파식 차이, 소음·화상 안전까지 가습기 4종 비교표의 검증된 수치로 답한 질문 6개.</description>
+    </item>
+    <item>
+      <title>전기히터 자주 묻는 질문 7개 — 8시간 전기세·1년 유지비·회수 기간</title>
+      <link>https://shop.hh-fun.com/p/electric-heater-questions.html</link>
+      <guid isPermaLink="true">https://shop.hh-fun.com/p/electric-heater-questions.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:10:00 +0900</pubDate>
+      <description>전기히터 하루 8시간 월 전기요금 신일 60,280원·에어보나 77,660원·엄공 147,180원·홈플래닛 164,560원, 하루 2시간 12,370~30,920원. 겨울 5개월 1년 차 총유지비 81,750~288,100원, 난방 방식 차이, 엄공 본체값 99,010원 회수 31.9개월·5.7개월, 멀티탭 16A까지 질문 7개로 답했습니다.</description>
+    </item>
+    <item>
+      <title>욕실 온풍기 자주 묻는 질문 6개 — 하루 30분 전기요금·IPX4 방수</title>
+      <link>https://shop.hh-fun.com/p/bath-heater-questions.html</link>
+      <guid isPermaLink="true">https://shop.hh-fun.com/p/bath-heater-questions.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:09:00 +0900</pubDate>
+      <description>욕실 온풍기 하루 30분 월 전기요금 1,500W 5,800원·1,800W 6,960원·2,000W 7,730원, 하루 8시간 121,110~164,570원. IPX4 방수등급은 샤워기 물줄기를 직접 맞힐 수 없다는 뜻, 르젠 생활방수 IPX 미확인, 3년 총비용 파세코 276,140원, 멀티탭 16A까지 질문 6개로 답했습니다.</description>
+    </item>
+    <item>
+      <title>공기청정기 자주 묻는 질문 6개 — 필터 교체 주기·1년 유지비</title>
+      <link>https://shop.hh-fun.com/p/air-purifier-questions.html</link>
+      <guid isPermaLink="true">https://shop.hh-fun.com/p/air-purifier-questions.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:08:00 +0900</pubDate>
+      <description>정품 필터 샤오미 49,900원·위닉스 57,000원(6~12개월)·삼성 49,000원·LG 89,000원(12개월). 1년 총액 281,261~469,970원, 3년은 삼성 블루스카이 3100 519,871원, 전기요금 삼성 26W 월 4,830원, 냄새 센서·앱, 본체값·평수까지 공기청정기 4종 비교표 숫자로 답한 질문 6개.</description>
+    </item>
+    <item>
+      <title>창문 단열 뽁뽁이 자주 묻는 질문 6개 — 단열 효과·결로·1㎡당 가격</title>
+      <link>https://shop.hh-fun.com/p/window-insulation-questions.html</link>
+      <guid isPermaLink="true">https://shop.hh-fun.com/p/window-insulation-questions.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:07:00 +0900</pubDate>
+      <description>부산대 2015년 실험 기준 단창 유리에만 15.3~17.2%·창틀까지 30.1~30.4% 열관류율 저감, 실내 20℃·습도 50% 이슬점 9.3℃, 1㎡당 968~2,958원, 6중 vs 3중 시험값 없음, 접착식 재사용·망입유리 주의, 빛차단 암막까지 질문 6개로 답했습니다.</description>
+    </item>
+    <item>
+      <title>보조배터리 기내 반입 자주 묻는 질문 7개 — 20000mAh·충전·포장</title>
+      <link>https://shop.hh-fun.com/p/powerbank-questions.html</link>
+      <guid isPermaLink="true">https://shop.hh-fun.com/p/powerbank-questions.html</guid>
+      <pubDate>Thu, 24 Dec 2026 12:06:00 +0900</pubDate>
+      <description>20000mAh 보조배터리는 74Wh로 100Wh 이하라 1인 2개까지 기내 반입. 160Wh 한도·100Wh 초과 항공사 승인, 기내 충전 금지, 단자 절연테이프·지퍼백 포장, 충전 속도 샤오미 67W·삼성·앤커 45W, KC 인증(아이리버 미확인), 2027년 규정까지 질문 7개로 답했습니다.</description>
+    </item>
     <item>
       <title>전기히터 4종 비교 — 신일 석영관·에어보나 세라믹·홈플래닛 컨벡션·엄공 하이라이트 (하루 2시간·8시간 월 전기요금)</title>
       <link>https://shop.hh-fun.com/p/electric-heater-compare.html</link>
