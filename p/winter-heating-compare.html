@@ -7,11 +7,86 @@
 <meta name="description" content="욕실 온풍기 4종 비교 — 르젠 27,290원(2,000W), 파세코 67,340원(1,500W·IPX4), 신일 129,000원(1,800W·IPX4), 한일 159,000원(1,500W·IPX4). 하루 30분 월 요금은 7,730·5,800·6,960·5,800원입니다.">
 <link rel="canonical" href="https://shop.hh-fun.com/p/winter-heating-compare.html">
 <link rel="stylesheet" href="../style.css?v=20261221c">
+<style>
+/* 욕실 온풍기 페이지 전용 — 6탄 전기히터·가습기 템플릿: 결론 목록·핵심 숫자·모델 카드·접이식 스펙·fit 표 */
+.knum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.knum>div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.knum b{display:block;font-size:18px;font-weight:800;letter-spacing:-.5px;line-height:1.25;color:#0F2544}
+.knum span{display:block;font-size:11.5px;color:var(--sub);line-height:1.4;margin-top:3px;word-break:keep-all}
+.summary{margin-top:14px}
+.concl{padding:10px 13px}
+.concl>b{font-size:12px;margin-bottom:6px}
+.concl ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+.concl li{font-size:15px;line-height:1.4;color:#334155;font-weight:700;letter-spacing:-.2px}
+.concl li .ar{color:var(--accent);font-weight:800;margin:0 2px}
+.concl li .pp{white-space:nowrap}
+.concl li a{color:#0F2544;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.concl li b{display:inline;font-size:15px;color:#0F2544;margin:0;font-weight:800}
+.picksec{margin-top:16px}
+.picks{gap:8px}
+.pick{padding:10px 12px 9px}
+.pick .pickb{margin-bottom:6px}
+.pick .pickwhy{line-height:1.5}
+.pick .pickcon{margin-top:5px;padding:5px 8px}
+.pick .pickgo{margin-top:8px;padding:7px 6px}
+.mcards{display:grid;grid-template-columns:1fr;gap:8px;margin-top:9px}
+@media(min-width:700px){.mcards{grid-template-columns:1fr 1fr}}
+.mcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 12px}
+.mcard h3{font-size:16px;font-weight:800;letter-spacing:-.3px;line-height:1.35}
+.mcard .tagline{font-size:13px;line-height:1.4;color:var(--sub);margin-top:2px}
+.mcard .grid4{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:7px}
+.mcard .grid4 div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 8px}
+.mcard .grid4 b{display:block;font-size:18px;font-weight:800;letter-spacing:-.4px;line-height:1.25;color:#0F2544}
+.mcard .grid4 span{display:block;font-size:12px;color:var(--sub);line-height:1.35;margin-top:1px}
+.mcard .note{font-size:13.5px;line-height:1.55;color:#334155;margin-top:6px}
+.mcard a{color:#1D4ED8;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.fold{margin-top:9px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.fold>summary{cursor:pointer;padding:10px 12px;font-size:15px;font-weight:800;color:var(--accent);letter-spacing:-.3px;line-height:1.45}
+.fold>*:not(summary){margin-left:8px;margin-right:8px}
+.fold>p.cap{margin-top:8px;margin-bottom:8px}
+.spec-cards{margin-bottom:10px}
+.spec-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:9px 12px;margin-top:8px}
+.spec-card h3{font-size:15px;font-weight:800;line-height:1.35}
+.spec-card h3 a{color:#1D4ED8;text-decoration:underline;text-underline-offset:2px}
+.spec-tbl{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:4px}
+.spec-tbl th{width:31%;text-align:left;vertical-align:top;background:transparent;color:#334155;font-size:12px;font-weight:700;padding:6px 6px 6px 0;border-bottom:1px solid var(--line);line-height:1.45}
+.spec-tbl td{padding:6px 0;vertical-align:top;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5;font-weight:600}
+.spec-tbl tr:last-child th,.spec-tbl tr:last-child td{border-bottom:0}
+.spec-tbl .s2{display:inline;font-weight:400;color:var(--sub)}
+.tbl-wrap.fit table{min-width:0;table-layout:fixed;width:100%}
+.tbl-wrap.fit .num{white-space:normal}
+.tbl-wrap.fit td,.tbl-wrap.fit th{padding:6px 5px}
+@media (max-width:700px){.tbl-wrap.fit+.cap::before{content:''}}
+/* 본문 글씨 — 문단·목록 15~15.5px 유지, 표·데이터 카드·보조문은 컴포넌트 기본 크기 */
+.sec{margin-top:14px}
+.sec h2{margin-bottom:2px}
+.sec p:not(.cap):not(.srcs){font-size:15.5px;line-height:1.7}
+.sec table td{font-size:13px;line-height:1.5}
+.sec table th{font-size:12px}
+.sec .qa-table table td{font-size:13px;line-height:1.55}
+.sec .qa-table table td:first-child,.sec .qa-table table th:first-child{width:30%}
+.sec .datacard table td{font-size:12.5px;line-height:1.55}
+.sec .datacard table td:first-child,.sec .datacard table th:first-child{width:24%}
+.sec p.cap{font-size:11.5px;line-height:1.55}
+.whybox{margin-top:10px;padding:11px 13px}
+.whybox li{font-size:15px;line-height:1.5}
+.whybox h2{font-size:15.5px}
+ul.facts{font-size:15px;line-height:1.5}
+ul.facts li{font-size:15px;line-height:1.5}
+.faq details{padding:8px 0}
+.faq summary{font-size:15px;line-height:1.45}
+.faq p{font-size:15px;line-height:1.55}
+@media (max-width:600px){
+  .knum b{font-size:16px}
+  .knum span{font-size:11px}
+  .mcard .grid4 b{font-size:17px}
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "dateModified": "2026-12-22",
+  "dateModified": "2026-12-24",
   "mainEntity": [
     {"@type":"Question","name":"욕실 온풍기 4종 중 전기요금이 가장 싼 제품은?","acceptedAnswer":{"@type":"Answer","text":"1,500W인 파세코 웜브릭 PHH-SW2000과 한일 IPX4 욕실 온풍기 HBH-1510R(리모컨 옵션 기준)입니다(하루 30분 월 5,800원, 8시간 121,110원). 1,800W 신일 SEH-BH18RIV는 6,960원·147,180원, 2,000W 르젠 LZH-B12S-P는 7,730원·164,570원입니다(2026년 4분기 주택용 저압·250kWh 가정)."}},
     {"@type":"Question","name":"르젠과 한일의 전기요금 차이는 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"르젠 2,000W, 한일 1,500W입니다. 하루 30분 기준 월 7,730원과 5,800원으로 1,930원 차이입니다. 본체 차액 131,710원은 이 차이로 68개월(5년 8개월)이 걸립니다(하루 8시간이면 3개월)."}},
@@ -75,9 +150,24 @@
 
   <p class="crumb"><a href="guides.html">비교표 모음</a> › 욕실 온풍기 4종 비교</p>
   <h1 class="pt">욕실 온풍기 4종 비교<br>전기요금·방수등급</h1>
-  <div class="pricerow"><span class="ref">수정 2026-12-22 · 가격 2026-12-20 확인 쿠팡 판매가(르젠·파세코·신일·한일 12-20 확인) · 전기요금 2026년 4분기 주택용 저압 기준 · 2026~27년 겨울, 2026년 12월 현행 기준<br><b style="display:inline">고른 기준</b>: 같은 품목(욕실 벽걸이 온풍기) 4종을 방수 등급(IP 숫자)·소비전력에 따른 하루 30분 월 요금·본체값으로 비교</span></div>
+  <div class="pricerow"><span class="ref">수정 2026-12-24 · 가격 2026-12-20 확인 쿠팡 판매가(르젠·파세코·신일·한일 12-20 확인) · 전기요금 2026년 4분기 주택용 저압 기준 · 2026~27년 겨울, 2026년 12월 현행 기준<br><b style="display:inline">고른 기준</b>: 같은 품목(욕실 벽걸이 온풍기) 4종을 방수 등급(IP 숫자)·소비전력에 따른 하루 30분 월 요금·본체값으로 비교</span></div>
 
   <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
+
+  <div class="summary concl" id="concl">
+    <b>결론 한 줄 — 상황별로 고르면</b>
+    <ul>
+      <li><span class="sit">가성비 1위</span><span class="ar">→</span><span class="pp"><a href="rgen-ptc-heater.html">르젠 PTC LZH-B12S-P</a> <b>27,290원</b></span></li>
+      <li><span class="sit">IPX4 최저가</span><span class="ar">→</span><span class="pp"><a href="paseco-phh-sw2000-bath-heater.html">파세코 PHH-SW2000</a> <b>67,340원</b></span></li>
+      <li><span class="sit">무타공·고출력</span><span class="ar">→</span><span class="pp"><a href="shinil-bh18riv-bath-heater.html">신일 SEH-BH18RIV</a> <b>129,000원</b></span></li>
+      <li><span class="sit">리모컨·온도조절</span><span class="ar">→</span><span class="pp"><a href="hanil-bath-heater.html">한일 HBH-1510R</a> <b>159,000원</b></span></li>
+    </ul>
+  </div>
+  <div class="knum" aria-label="핵심 숫자 3개">
+    <div><b>1,930원</b><span>하루 30분 월 요금 최대 차이<br>7,730원 vs 5,800원</span></div>
+    <div><b>27,290원</b><span>본체값 최저 르젠<br>최고 159,000원 한일</span></div>
+    <div><b>276,140원</b><span>3년 누적 총비용 최저 파세코<br>최고 379,560원 신일</span></div>
+  </div>
 
   <section class="picksec">
     <h2>상황별 최종 추천</h2>
@@ -139,19 +229,106 @@
     <p class="picknote">가격은 2026-12-20 확인 쿠팡 판매가(르젠·파세코·신일·한일 12-20 확인) · 전기요금은 2026년 4분기 한국전력 주택용(저압)에서 월 250kWh를 쓰는 가정에 더해지는 금액, 30일 기준 · 2026년 12월 현행 기준입니다.</p>
   </section>
 
-  <div class="q30">
-    <div class="row yes"><span class="k">추천</span><span class="tx"><b>샤워 전후 5~10분</b>만 쓰는 욕실 → 하루 30분 기준 1,500W 5,800원(파세코·한일), 1,800W 6,960원(신일), 2,000W 7,730원(르젠). 방수등급 미확인 모델(르젠)은 해당 모델 설명서와 욕실 설치 가능 조건(콘센트·거리 등)을 확인한 뒤 고르세요 — IPX4가 필요하면 <b>파세코 67,340원</b>부터입니다.</span></div>
-    <div class="row no"><span class="k">주의</span><span class="tx">4종 모두 <b>하루 8시간</b>씩 켜면 월 121,110~164,570원. 욕실 밖으로 옮겨 하루 종일 켜 두는 용도에는 맞지 않습니다.</span></div>
-  </div>
-
-  <a class="cta" href="https://link.coupang.com/a/jutSAP4x4e" rel="sponsored nofollow noopener" target="_blank">가장 싼 2,000W 온풍기(르젠 27,290원) 쿠팡에서 보기 →<small>쿠팡 파트너스 · 일정액 수수료를 받습니다</small></a>
-
-  <div class="summary">
-    <b>한 줄 정리</b>
-    욕실 온풍기 4종은 <b style="display:inline">1,500W·1,800W·2,000W</b>로 소비전력이 달라 하루 30분 기준 월 <b style="display:inline">5,800~7,730원</b>으로 벌어집니다. 하루 30분 쓰는 욕실에서 본체값 차이를 전기요금으로 회수하는 기간은 르젠(27,290원)에서 파세코(67,340원)로 올라가는 40,050원÷월 1,930원 <b style="display:inline">21개월(1년 9개월)</b>이 가장 짧고, 르젠→한일은 68개월(5년 8개월), 르젠→신일은 132개월(11년)입니다. 파세코보다 61,660원 비싼 신일(1,800W)은 전기요금도 하루 30분 기준 월 1,160원 더 나와 회수 기간이 없고, 파세코→한일(둘 다 1,500W)은 요금 차이가 0원입니다. 방수는 IPX4 3종(파세코·신일·한일)과 생활방수 1종(르젠)에서 갈리며, 방수등급 미확인 모델(르젠)은 해당 모델 설명서와 욕실 설치 가능 조건(콘센트·거리 등)을 확인해야 합니다.
-  </div>
-
-  <p class="cap">일반 실내 전기히터 비교는 <a href="electric-heater-compare.html">전기히터 4종 비교표</a>에 있습니다.</p>
+  <section class="sec" id="compare">
+    <h2>욕실 온풍기 4종 대표 비교표 — 모델별 핵심 숫자</h2>
+    <p class="cap">가격 2026-12-20 확인 쿠팡 판매가 · 전기요금은 250kWh 사용 가정에 더해지는 금액 · 30일 기준 · 방수등급은 판매 페이지·제조사 표기 · 2026-12-20 확인</p>
+    <div class="mcards">
+      <div class="mcard">
+        <h3><a href="rgen-ptc-heater.html">르젠 PTC LZH-B12S-P</a></h3>
+        <p class="tagline">생활방수 (IP 없음) · 벽걸이 · 무타공·수건걸이 · 다이얼 3단</p>
+        <div class="grid4"><div><b>27,290원</b><span>쿠팡 판매가 (4종 최저가)</span></div><div><b>2,000W</b><span>소비전력</span></div><div><b>7,730원</b><span>하루 30분 월 요금</span></div><div><b>164,570원</b><span>하루 8시간 월 요금</span></div></div>
+        <p class="note">220V 약 9A · 예열 없음·5분이면 훈훈 · 타이머 없음, 풍량이 미풍 수준 · 후기 360건·4.5</p>
+      </div>
+      <div class="mcard">
+        <h3><a href="paseco-phh-sw2000-bath-heater.html">파세코 웜브릭 PHH-SW2000</a></h3>
+        <p class="tagline">IPX4 · 1,500W · 3초 발열 · 1.8kg</p>
+        <div class="grid4"><div><b>67,340원</b><span>쿠팡 판매가 (정가 99,000원 · 약 32%)</span></div><div><b>1,500W</b><span>소비전력</span></div><div><b>5,800원</b><span>하루 30분 월 요금</span></div><div><b>121,110원</b><span>하루 8시간 월 요금</span></div></div>
+        <p class="note">IPX4 제품 3종 중 최저가 · 분리 세척 필터 · 220V 약 6.8A · 후기 45건·4.5</p>
+      </div>
+      <div class="mcard">
+        <h3><a href="shinil-bh18riv-bath-heater.html">신일 SEH-BH18RIV</a></h3>
+        <p class="tagline">IPX4 (벽걸이용) · 1,800W · BLDC 모터 · 무타공·다이얼</p>
+        <div class="grid4"><div><b>129,000원</b><span>쿠팡 판매가 (3주 129,000~139,000원)</span></div><div><b>1,800W</b><span>소비전력</span></div><div><b>6,960원</b><span>하루 30분 월 요금</span></div><div><b>147,180원</b><span>하루 8시간 월 요금</span></div></div>
+        <p class="note">220V 약 8.2A · 한국에너지공단 효율등록 1,759W · 타이머·리모컨 없음 · 후기 126건·4.88</p>
+      </div>
+      <div class="mcard">
+        <h3><a href="hanil-bath-heater.html">한일 IPX4 욕실 온풍기 HBH-1510R</a></h3>
+        <p class="tagline">IPX4 · 1,500W · 무타공·스탠드 겸용 · 리모컨·18~32℃ 온도조절</p>
+        <div class="grid4"><div><b>159,000원</b><span>쿠팡 판매가 (리모컨 옵션 HBH-1510R 기준)</span></div><div><b>1,500W</b><span>소비전력 (1단 900W·2단 1,500W)</span></div><div><b>5,800원</b><span>하루 30분 월 요금</span></div><div><b>121,110원</b><span>하루 8시간 월 요금</span></div></div>
+        <p class="note">220V 약 6.8A · 5분 만에 20→25℃ · 소음이 크다는 평 · 후기 66건·4.5 (옵션 기준)</p>
+      </div>
+    </div>
+    <details class="fold">
+      <summary>전체 스펙 — 모델별 카드로 보기 (가격·소비전력·요금·방수·인증·후기)</summary>
+      <div class="spec-cards">
+        <div class="spec-card">
+          <h3><a href="rgen-ptc-heater.html">르젠 PTC LZH-B12S-P</a></h3>
+          <table class="spec-tbl"><tbody>
+          <tr><th scope="row">쿠팡 판매가</th><td>27,290원<br><span class="s2">정가 표기 없음 · 12-16 39,470원 → 27,290원</span></td></tr>
+          <tr><th scope="row">소비전력</th><td>2,000W</td></tr>
+          <tr><th scope="row">하루 30분 월 요금</th><td>7,730원</td></tr>
+          <tr><th scope="row">하루 8시간 월 요금</th><td>164,570원</td></tr>
+          <tr><th scope="row">누진 1·2·3단계 (하루 30분)</th><td>4,530원 · 7,730원 · 10,860원</td></tr>
+          <tr><th scope="row">1·2·3년 누적 총비용 (하루 30분)</th><td>120,050원 · 212,810원 · 305,570원</td></tr>
+          <tr><th scope="row">방수 등급</th><td>생활방수 (IP 없음)<br><span class="s2">숫자 등급 미확인 — 설명서와 욕실 설치 조건 확인</span></td></tr>
+          <tr><th scope="row">전류 (220V)</th><td>약 9A</td></tr>
+          <tr><th scope="row">인증</th><td>KC HU071927-22014B<br><span class="s2">파생모델 LZH-B12S-P·W</span></td></tr>
+          <tr><th scope="row">후기</th><td>360건 · 평점 4.5<br><span class="s2">예열 없음·5분이면 훈훈 · 무타공 브라켓·수건걸이 · 다이얼 3단</span></td></tr>
+          <tr><th scope="row">아쉬운 점</th><td>타이머 없음 · 선 1.6m · 마감 · 풍량이 미풍 수준</td></tr>
+          </tbody></table>
+        </div>
+        <div class="spec-card">
+          <h3><a href="paseco-phh-sw2000-bath-heater.html">파세코 웜브릭 PHH-SW2000</a></h3>
+          <table class="spec-tbl"><tbody>
+          <tr><th scope="row">쿠팡 판매가</th><td>67,340원<br><span class="s2">정가 99,000원 · 약 32% · 공식몰 129,000원</span></td></tr>
+          <tr><th scope="row">소비전력</th><td>1,500W</td></tr>
+          <tr><th scope="row">하루 30분 월 요금</th><td>5,800원</td></tr>
+          <tr><th scope="row">하루 8시간 월 요금</th><td>121,110원</td></tr>
+          <tr><th scope="row">누진 1·2·3단계 (하루 30분)</th><td>3,400원 · 5,800원 · 8,150원</td></tr>
+          <tr><th scope="row">1·2·3년 누적 총비용 (하루 30분)</th><td>136,940원 · 206,540원 · 276,140원</td></tr>
+          <tr><th scope="row">방수 등급</th><td>IPX4<br><span class="s2">판매 페이지·보도자료 표기</span></td></tr>
+          <tr><th scope="row">전류 (220V)</th><td>약 6.8A</td></tr>
+          <tr><th scope="row">인증</th><td>KC SU072927-25002<br><span class="s2">모델 MNPT203RPB · R-R-NmE-MNPT203PX (파생모델 PHH-SW2000)</span></td></tr>
+          <tr><th scope="row">후기</th><td>45건 · 평점 4.5<br><span class="s2">3초 발열 · 1.8kg 얇은 몸체 · 분리 세척 필터</span></td></tr>
+          <tr><th scope="row">아쉬운 점</th><td>후기 수가 적은 편 · 전원코드 일자형이라 방우형 콘센트 커버를 닫기 어렵다는 평</td></tr>
+          </tbody></table>
+        </div>
+        <div class="spec-card">
+          <h3><a href="shinil-bh18riv-bath-heater.html">신일 SEH-BH18RIV</a></h3>
+          <table class="spec-tbl"><tbody>
+          <tr><th scope="row">쿠팡 판매가</th><td>129,000원<br><span class="s2">정가 표기 없음 · 3주 129,000~139,000원(평균 132,333원)</span></td></tr>
+          <tr><th scope="row">소비전력</th><td>1,800W<br><span class="s2">한국에너지공단 효율등록 1,759W 적용 시 약 2% 낮음</span></td></tr>
+          <tr><th scope="row">하루 30분 월 요금</th><td>6,960원</td></tr>
+          <tr><th scope="row">하루 8시간 월 요금</th><td>147,180원</td></tr>
+          <tr><th scope="row">누진 1·2·3단계 (하루 30분)</th><td>4,080원 · 6,960원 · 9,780원</td></tr>
+          <tr><th scope="row">1·2·3년 누적 총비용 (하루 30분)</th><td>212,520원 · 296,040원 · 379,560원</td></tr>
+          <tr><th scope="row">방수 등급</th><td>IPX4<br><span class="s2">공식 사용설명서 · 벽걸이용</span></td></tr>
+          <tr><th scope="row">전류 (220V)</th><td>약 8.2A</td></tr>
+          <tr><th scope="row">인증</th><td>KC HU071760-26059 · R-R-3sh-SEH-BH18RIV<br><span class="s2">KC 대표 모델 SEH-BH18EIV 명의 · 기계식 SEH-BH18RIV와 동일 안전인증 공유</span></td></tr>
+          <tr><th scope="row">후기</th><td>126건 · 평점 4.88<br><span class="s2">무타공 설치 간편 · 켜자마자 따뜻한 바람 · BLDC 모터라 조용한 편 · 다이얼 단순</span></td></tr>
+          <tr><th scope="row">아쉬운 점</th><td>타이머·리모컨 없음 · 전선 짧음 · 첫 사용 냄새</td></tr>
+          </tbody></table>
+        </div>
+        <div class="spec-card">
+          <h3><a href="hanil-bath-heater.html">한일 IPX4 욕실 온풍기 HBH-1510R</a></h3>
+          <table class="spec-tbl"><tbody>
+          <tr><th scope="row">쿠팡 판매가</th><td>159,000원<br><span class="s2">리모컨 포함 옵션 HBH-1510R 기준 · 정가 표기 확인 안 됨</span></td></tr>
+          <tr><th scope="row">소비전력</th><td>1,500W<br><span class="s2">1단 900W · 2단 1,500W</span></td></tr>
+          <tr><th scope="row">하루 30분 월 요금</th><td>5,800원</td></tr>
+          <tr><th scope="row">하루 8시간 월 요금</th><td>121,110원</td></tr>
+          <tr><th scope="row">누진 1·2·3단계 (하루 30분)</th><td>3,400원 · 5,800원 · 8,150원</td></tr>
+          <tr><th scope="row">1·2·3년 누적 총비용 (하루 30분)</th><td>228,600원 · 298,200원 · 367,800원</td></tr>
+          <tr><th scope="row">방수 등급</th><td>IPX4<br><span class="s2">상품명·판매 페이지 표기</span></td></tr>
+          <tr><th scope="row">전류 (220V)</th><td>약 6.8A</td></tr>
+          <tr><th scope="row">인증</th><td>KC HU072209-24007<br><span class="s2">한일 HBH-1510R</span></td></tr>
+          <tr><th scope="row">후기</th><td>66건 · 평점 4.5 (옵션 기준)<br><span class="s2">5분 만에 20→25℃ · 디자인·가벼움</span></td></tr>
+          <tr><th scope="row">아쉬운 점</th><td>소음이 크다는 평(환풍기 소음 수준) · 초기 냄새 · 벽걸이 고정이 약하고 1m 밖은 온기가 옅음</td></tr>
+          </tbody></table>
+        </div>
+      </div>
+    <p class="cap">요금이 같은 1,500W 두 제품(파세코·한일)은 같은 시간 쓰면 전기요금이 같습니다. 방수 표기는 <a href="paseco-phh-sw2000-bath-heater.html">파세코</a>·<a href="shinil-bh18riv-bath-heater.html">신일</a>·<a href="hanil-bath-heater.html">한일</a>이 IPX4, <a href="rgen-ptc-heater.html">르젠</a>은 '생활방수'만 적혀 IP 숫자가 없습니다. 2026-12-18 이전 버전에서 한일을 2,000W로 적었던 것을 12-19에 1,500W로 바로잡았습니다.</p>
+    </details>
+  </section>
 
   <section class="sec">
     <h2>핵심 질문 4개 — 숫자로 바로 답</h2>
@@ -169,26 +346,10 @@
     </div>
   </section>
 
-  <section class="sec">
-    <h2>욕실 온풍기 4종 비교 분석표</h2>
-    <p class="cap">전기요금은 250kWh 사용 가정에 더해지는 금액 · 30일 기준 · 방수등급은 판매 페이지·제조사 표기 · 2026-12-20 확인</p>
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>제품</th><th class="num">소비전력</th><th class="num">하루 30분 월 요금</th><th class="num">8시간 월 요금</th><th>방수</th><th class="num">가격</th></tr></thead>
-        <tbody>
-          <tr><td><a href="rgen-ptc-heater.html">르젠 PTC LZH-B12S-P</a></td><td class="num">2,000W</td><td class="num">7,730원</td><td class="num">164,570원</td><td>생활방수<br>IP 없음</td><td class="num">27,290원</td></tr>
-          <tr class="hi"><td><a href="paseco-phh-sw2000-bath-heater.html">파세코 웜브릭 PHH-SW2000</a></td><td class="num">1,500W</td><td class="num">5,800원</td><td class="num">121,110원</td><td>IPX4</td><td class="num">67,340원<br>정가 99,000원</td></tr>
-          <tr><td><a href="shinil-bh18riv-bath-heater.html">신일 SEH-BH18RIV</a></td><td class="num">1,800W</td><td class="num">6,960원</td><td class="num">147,180원</td><td>IPX4</td><td class="num">129,000원</td></tr>
-          <tr><td><a href="hanil-bath-heater.html">한일 IPX4 욕실 온풍기 HBH-1510R</a></td><td class="num">1,500W</td><td class="num">5,800원</td><td class="num">121,110원</td><td>IPX4</td><td class="num">159,000원</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="cap">요금이 같은 1,500W 두 제품(파세코·한일)은 같은 시간 쓰면 전기요금이 같습니다. 방수 표기는 <a href="paseco-phh-sw2000-bath-heater.html">파세코</a>·<a href="shinil-bh18riv-bath-heater.html">신일</a>·<a href="hanil-bath-heater.html">한일</a>이 IPX4, <a href="rgen-ptc-heater.html">르젠</a>은 '생활방수'만 적혀 IP 숫자가 없습니다. 2026-12-18 이전 버전에서 한일을 2,000W로 적었던 것을 12-19에 1,500W로 바로잡았습니다.</p>
-    <p class="srcs"><b>공식 출처 · 확인일 2026-12-19</b> — <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압, 2023-11-09 시행)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a> · <a href="https://standard.go.kr/KSCI/standardIntro/getStandardSearchView.do?ksNo=KSCIEC60529" target="_blank" rel="noopener">e나라표준인증 KS C IEC 60529(외함의 밀폐 보호등급 구분·IP 코드)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU071927-22014B&amp;certUid=5858006" target="_blank" rel="noopener">제품안전정보센터 KC HU071927-22014B(르젠 파생모델 LZH-B12S-P·W)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU072209-24007&amp;certUid=5860450" target="_blank" rel="noopener">제품안전정보센터 KC HU072209-24007(한일 HBH-1510R)</a> · <a href="https://hanilelec.co.kr/Manual/?bmode=view&amp;idx=169338110" target="_blank" rel="noopener">한일전기 공식 사용설명서 HBH-1510R</a> · <a href="https://www.paseco.co.kr/goods/goods_view.php?goodsNo=1000000822" target="_blank" rel="noopener">파세코 공식 판매 페이지 PHH-SW2000(129,000원·KC SU072927-25002)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=SU072927-25002" target="_blank" rel="noopener">제품안전정보센터 KC SU072927-25002(적합·모델 MNPT203RPB)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-NmE-MNPT203PX" target="_blank" rel="noopener">국립전파연구원 적합성 인증 R-R-NmE-MNPT203PX(파생모델 PHH-SW2000)</a> · <a href="https://shinil.co.kr/files/uploads/2026/11/c7603529-42c6-4856-82d6-c3e4a1ded5b9/SEH-BH18RIV.pdf" target="_blank" rel="noopener">신일전자 공식 사용설명서 SEH-BH18RIV PDF(1,800W·IPX4 벽걸이용)</a> · <a href="https://eep.energy.or.kr/certification/certi_view_293.aspx?no=293260313" target="_blank" rel="noopener">한국에너지공단 효율관리제도 SEH-BH18RIV(정격 1,800W·소비전력 1,759W)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-3sh-SEH-BH18RIV" target="_blank" rel="noopener">국립전파연구원 적합성 인증 R-R-3sh-SEH-BH18RIV(SEH-BH18RIV)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU071760-26059" target="_blank" rel="noopener">제품안전정보센터 KC HU071760-26059(대표 모델 SEH-BH18EIV 명의 · 기계식 SEH-BH18RIV와 동일 안전인증 공유)</a><br>르젠 제조사 공식 사양 페이지와 파세코 IPX4 표기 원문은 공식 원문 링크 확인 중(판매 페이지·보도자료 표기 기준). 쿠팡 상세페이지는 자동 접근 차단으로 직접 열람하지 못했습니다. — <span class="vtag ok">공식 확인</span> 요금표·IP 기준·KC·적합성 인증·설명서 / <span class="vtag calc">계산값</span> 월 요금·회수 기간 / <span class="vtag unk">미확인</span> 르젠·파세코 제조사 상세 페이지</p>
-  </section>
-
-  <section class="sec datacard">
+  <section class="sec datacard" id="datacard">
     <h2>HH-FUN 비교 분석 데이터 카드</h2>
+    <details class="fold">
+      <summary>데이터 카드 8줄 — 출처·계산 방식 보기 (공식 확인·계산값·미확인)</summary>
     <p class="cap">2026-12-20 확인 · 이 페이지 수치의 출처와 계산 방식을 8줄로 정리했습니다</p>
     <div class="tbl-wrap datacard">
       <table>
@@ -205,11 +366,14 @@
         </tbody>
       </table>
     </div>
+    </details>
   </section>
 
   <section class="whybox">
     <h2><span class="ico">📋</span>선정 기준 · 탈락한 제품과 이유</h2>
-    <ul>
+    <details class="fold">
+      <summary>선정 기준과 탈락한 제품 7종 · 제외 2종의 이유 보기</summary>
+      <ul>
       <li><b>기준</b> — 같은 품목(욕실 벽걸이 온풍기) 가운데 ① 방수 등급 숫자(IPX4) ② 소비전력에 따른 하루 30분 월 요금 ③ 본체값으로 4종을 골랐습니다. 인기 브랜드의 현재 판매 중인 모델만 넣었습니다.</li>
       <li><b>탈락 — 한경희 HAAN-4000</b>(69,900원·2,000W·후기 2,475건) — '생활방수' 표기만 있고 IPX4 등급 숫자의 근거를 확인하지 못했습니다.</li>
       <li><b>탈락 — 바툼 BTF-2000</b>(126,300원·2,000W·후기 336건·4.6) — IP 등급 숫자 표기가 확인되지 않아(생활방수) 같은 값대면 IPX4 표기 신일이 우선입니다.</li>
@@ -220,7 +384,8 @@
       <li><b>탈락 — 신일 SEH-HJ900</b>(98,000원·1,800W) — IPX2(기울어진 상태에서 떨어지는 물방울)라 욕실 권장 등급 IPX4에 못 미칩니다.</li>
       <li><b>제외</b> — 미니 온풍기(툴콘 TP-500V 489W)·카본 발난로(신일 SPT-SON15 145W)·라디에이터는 욕실 벽걸이 온풍기가 아니라 이 비교표 범위 밖입니다.</li>
       <li><b>제외</b> — 샤워기 물줄기를 직접 맞히는 설치, 물이 고이는 바닥 근처 설치는 IPX4 제품이라도 추천하지 않습니다.</li>
-    </ul>
+      </ul>
+    </details>
   </section>
 
   <section class="whybox">
@@ -230,24 +395,24 @@
       <li><b>샤워실 옆처럼 물이 튀는 자리, 예산은 아끼고 싶다</b> — <a href="paseco-phh-sw2000-bath-heater.html">파세코 웜브릭 67,340원</a>. IPX4 중 최저가, 1,500W·하루 30분 5,800원.</li>
       <li><b>넓은 욕실·외풍, 물이 튀는 자리에서 화력까지</b> — <a href="shinil-bh18riv-bath-heater.html">신일 SEH-BH18RIV 129,000원</a>. 1,800W·IPX4·BLDC·무타공.</li>
       <li><b>욕실 밖에서 리모컨으로 미리 켜고 18~32℃로 맞추고 싶다</b> — <a href="hanil-bath-heater.html">한일 HBH-1510R 159,000원</a>(리모컨 옵션). 하루 30분 5,800원.</li>
-      <li><b>하루 종일 켜 두는 사무실·책상(8시간)</b> — 4종 모두 맞지 않습니다. 2,000W 164,570원·1,800W 147,180원·1,500W 121,110원입니다.</li>
-      <li><b>물이 고이는 바닥 근처</b> — 4종 모두 피합니다.</li>
+      <li><b>하루 종일 켜 두는 사무실·책상(8시간)</b> — 4종 모두 맞지 않습니다. 2,000W 164,570원·1,800W 147,180원·1,500W 121,110원입니다. 욕실에서 잘 쓰던 온풍기를 책상 옆에 옮겨 두고 종일 켜 두는 것이 가장 흔한 실수입니다.</li>
+      <li><b>물이 고이는 바닥 근처</b> — 4종 모두 피하고, 물이 튀지 않는 세면대 옆이나 문 뒤 벽면에 설치합니다.</li>
     </ul>
   </section>
 
   <section class="sec">
     <h2>하루 몇 분 쓰느냐가 요금을 정합니다 — 15분~8시간 월 추가요금</h2>
     <p class="cap">정격 소비전력 × 사용시간 × 30일로 늘어난 전력량을 250kWh에 더해 계산 · 2026년 4분기 주택용 저압</p>
-    <div class="tbl-wrap">
+    <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>하루 사용</th><th class="num">2,000W<br>르젠</th><th class="num">1,800W<br>신일</th><th class="num">1,500W<br>파세코·한일</th><th>이럴 때</th></tr></thead>
+        <thead><tr><th>하루 사용 · 이럴 때</th><th class="num">월 추가요금 — 2,000W 르젠 · 1,800W 신일 · 1,500W 파세코·한일</th></tr></thead>
         <tbody>
-          <tr><td>15분</td><td class="num">3,860원</td><td class="num">3,480원</td><td class="num">2,900원</td><td>세수·양치만</td></tr>
-          <tr class="hi"><td>30분</td><td class="num">7,730원</td><td class="num">6,960원</td><td class="num">5,800원</td><td>샤워 전후 욕실 데우기</td></tr>
-          <tr><td>1시간</td><td class="num">15,460원</td><td class="num">13,910원</td><td class="num">11,590원</td><td>아침·저녁 두 번</td></tr>
-          <tr><td>2시간</td><td class="num">30,920원</td><td class="num">27,820원</td><td class="num">23,190원</td><td>출근 전·퇴근 후</td></tr>
-          <tr><td>4시간</td><td class="num">77,660원</td><td class="num">68,970원</td><td class="num">55,930원</td><td>재택근무 오전·오후</td></tr>
-          <tr><td>8시간</td><td class="num">164,570원</td><td class="num">147,180원</td><td class="num">121,110원</td><td>하루 종일 켜 두는 사무실·책상</td></tr>
+          <tr><td>15분 · 세수·양치만</td><td class="num">3,860원 · 3,480원 · 2,900원</td></tr>
+          <tr class="hi"><td>30분 · 샤워 전후 욕실 데우기</td><td class="num"><b>7,730원 · 6,960원 · 5,800원</b></td></tr>
+          <tr><td>1시간 · 아침·저녁 두 번</td><td class="num">15,460원 · 13,910원 · 11,590원</td></tr>
+          <tr><td>2시간 · 출근 전·퇴근 후</td><td class="num">30,920원 · 27,820원 · 23,190원</td></tr>
+          <tr><td>4시간 · 재택근무 오전·오후</td><td class="num">77,660원 · 68,970원 · 55,930원</td></tr>
+          <tr><td>8시간 · 하루 종일 켜 두는 사무실·책상</td><td class="num">164,570원 · 147,180원 · 121,110원</td></tr>
         </tbody>
       </table>
     </div>
@@ -257,48 +422,54 @@
 
   <section class="sec">
     <h2>누진 1·2·3단계별 하루 30분 월 요금</h2>
+    <details class="fold">
+      <summary>누진 1·2·3단계 상세 보기 — 1kWh 실부담 151.0원·257.6원·362.1원, 3단계 2,000W 10,860원</summary>
     <p class="cap">한국전력 주택용 전력(저압) 2026년 4분기 · 월 30일 기준 · 1kWh 실부담에 기후환경 9.0원·연료비조정 5.0원·부가세 10%·기금 2.7% 포함</p>
-    <div class="tbl-wrap">
+    <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>구간</th><th class="num">1kWh 실부담</th><th class="num">2,000W (30kWh)</th><th class="num">1,800W (27kWh)</th><th class="num">1,500W (22.5kWh)</th><th>이미 그 구간을 쓰는 집</th></tr></thead>
+        <thead><tr><th>누진 구간 · 1kWh 실부담 (이미 그 구간을 쓰는 집)</th><th class="num">하루 30분 월 요금 — 2,000W (30kWh) · 1,800W (27kWh) · 1,500W (22.5kWh)</th></tr></thead>
         <tbody>
-          <tr><td>1단계</td><td class="num">151.0원</td><td class="num">4,530원</td><td class="num">4,080원</td><td class="num">3,400원</td><td>월 200kWh 이하</td></tr>
-          <tr class="hi"><td>2단계</td><td class="num">257.6원</td><td class="num">7,730원</td><td class="num">6,960원</td><td class="num">5,800원</td><td>월 200~400kWh</td></tr>
-          <tr><td>3단계</td><td class="num">362.1원</td><td class="num">10,860원</td><td class="num">9,780원</td><td class="num">8,150원</td><td>월 400kWh 초과</td></tr>
+          <tr><td>1단계 · 151.0원 (월 200kWh 이하)</td><td class="num">4,530원 · 4,080원 · 3,400원</td></tr>
+          <tr class="hi"><td>2단계 · 257.6원 (월 200~400kWh)</td><td class="num"><b>7,730원 · 6,960원 · 5,800원</b></td></tr>
+          <tr><td>3단계 · 362.1원 (월 400kWh 초과)</td><td class="num">10,860원 · 9,780원 · 8,150원</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">400kWh를 넘기는 달에는 기본요금이 1,600원에서 7,300원으로 올라 세금·기금 포함 6,424원이 함께 붙습니다. 겨울(12~2월)에 한 달 1,000kWh를 넘기면 초과분은 736.2원/kWh입니다. 이미 3단계인 집은 같은 30분이어도 2단계 집보다 1,500W는 2,350원, 2,000W는 3,130원 더 나옵니다.</p>
+    </details>
   </section>
 
   <section class="sec">
     <h2>본체값 차이, 전기요금으로 회수되나</h2>
+    <details class="fold">
+      <summary>회수 기간 표 보기 — 르젠→파세코 21개월, 르젠→신일 132개월, 파세코→신일·한일 회수 없음</summary>
     <p class="cap">한 달 250kWh를 쓰는 가정(2단계) 기준 · 2026년 4분기 주택용 저압 · 30일 기준 · 2026-12-20 확인 가격</p>
-    <div class="tbl-wrap">
+    <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>비교</th><th class="num">본체값 차이</th><th class="num">하루 30분 월 요금 차이</th><th>30분 사용 회수 기간</th><th>하루 8시간이면</th></tr></thead>
+        <thead><tr><th>비교 · 본체값 차이</th><th class="num">하루 30분 월 요금 차이 · 회수 기간 / 하루 8시간이면</th></tr></thead>
         <tbody>
-          <tr class="hi"><td>르젠(27,290) → 파세코(67,340)</td><td class="num">40,050원</td><td>파세코가 월 1,930원 저렴</td><td>21개월</td><td>0.9개월</td></tr>
-          <tr><td>르젠(27,290) → 신일(129,000)</td><td class="num">101,710원</td><td>신일이 월 770원 저렴</td><td>132개월 (11년)</td><td>5.8개월</td></tr>
-          <tr><td>파세코(67,340) → 신일(129,000)</td><td class="num">61,660원</td><td>신일이 월 1,160원 더 비쌈</td><td>회수 없음 (신일이 1,800W로 전력도 높음)</td><td>회수 없음 (월 26,070원 더)</td></tr>
-          <tr><td>파세코(67,340) → 한일(159,000)</td><td class="num">91,660원</td><td>0원 (둘 다 1,500W)</td><td>회수 없음</td><td>회수 없음</td></tr>
+          <tr class="hi"><td>르젠(27,290) → 파세코(67,340) · 40,050원</td><td class="num">파세코가 월 1,930원 저렴 · 21개월<br><b>하루 8시간이면 0.9개월</b></td></tr>
+          <tr><td>르젠(27,290) → 신일(129,000) · 101,710원</td><td class="num">신일이 월 770원 저렴 · 132개월 (11년)<br>하루 8시간이면 5.8개월</td></tr>
+          <tr><td>파세코(67,340) → 신일(129,000) · 61,660원</td><td class="num">신일이 월 1,160원 더 비쌈 · 회수 없음 (신일이 1,800W로 전력도 높음)<br>하루 8시간이면 회수 없음 (월 26,070원 더)</td></tr>
+          <tr><td>파세코(67,340) → 한일(159,000) · 91,660원</td><td class="num">0원 (둘 다 1,500W) · 회수 없음<br>하루 8시간이면 회수 없음</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">하루 30분 쓰는 욕실에서는 가장 짧은 조합인 르젠→파세코가 40,050원÷월 1,930원=21개월(1년 9개월)이고, 131,710원(르젠↔한일)은 68개월(5년 8개월), 101,710원(르젠↔신일)은 132개월(11년)이 걸립니다. 파세코(67,340원·1,500W)보다 신일(129,000원·1,800W)은 본체값이 61,660원 더 비싸고 소비전력도 높아 하루 30분 기준 월 1,160원(8시간 기준 26,070원)을 더 쓰므로 회수 기간이 없고, 파세코와 한일(둘 다 1,500W)은 요금 차이가 0원입니다. 차액은 출력·방수 등급·리모컨·설치 방식에 붙는 값으로 보고 고르셔야 합니다. 르젠·한일 계산은 <a href="rgen-vs-hanil-bath-heater.html">르젠 vs 한일 1:1 대결</a>에 더 자세히 정리했습니다.</p>
+    </details>
   </section>
 
   <section class="sec">
     <h2>1·2·3년 누적 총비용 — 본체값 + 추가 전기요금</h2>
     <p class="cap">계산 전제: 월 250kWh를 쓰는 가정에 더해지는 추가 전기요금(2026년 4분기 한전 주택용 저압) × 12개월 × 연수 + 본체값(2026-12-20 확인 쿠팡 판매가) · 하루 30분·30일 사용 기준</p>
-    <div class="tbl-wrap">
+    <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>제품</th><th class="num">본체값</th><th class="num">1년</th><th class="num">2년</th><th class="num">3년</th></tr></thead>
+        <thead><tr><th>제품 · 본체값</th><th class="num">누적 총비용 — 1년 · 2년 · 3년</th></tr></thead>
         <tbody>
-          <tr><td>르젠 LZH-B12S-P</td><td class="num">27,290원</td><td class="num"><b>120,050원</b></td><td class="num">212,810원</td><td class="num">305,570원</td></tr>
-          <tr><td>파세코 웜브릭 PHH-SW2000</td><td class="num">67,340원</td><td class="num">136,940원</td><td class="num"><b>206,540원</b></td><td class="num"><b>276,140원</b></td></tr>
-          <tr><td>신일 SEH-BH18RIV</td><td class="num">129,000원</td><td class="num">212,520원</td><td class="num">296,040원</td><td class="num">379,560원</td></tr>
-          <tr><td>한일 IPX4 욕실 온풍기 HBH-1510R</td><td class="num">159,000원</td><td class="num">228,600원</td><td class="num">298,200원</td><td class="num">367,800원</td></tr>
+          <tr><td>르젠 LZH-B12S-P · 27,290원</td><td class="num">1년 <b>120,050원</b> · 2년 212,810원 · 3년 305,570원</td></tr>
+          <tr class="hi"><td>파세코 웜브릭 PHH-SW2000 · 67,340원</td><td class="num">1년 136,940원 · 2년 <b>206,540원</b> · 3년 <b>276,140원</b></td></tr>
+          <tr><td>신일 SEH-BH18RIV · 129,000원</td><td class="num">1년 212,520원 · 2년 296,040원 · 3년 379,560원</td></tr>
+          <tr><td>한일 IPX4 욕실 온풍기 HBH-1510R · 159,000원</td><td class="num">1년 228,600원 · 2년 298,200원 · 3년 367,800원</td></tr>
         </tbody>
       </table>
     </div>
@@ -309,14 +480,14 @@
   <section class="sec">
     <h2>방수등급 — 4종 중 IPX4가 3종, 생활방수가 1종</h2>
     <p class="cap">KS C IEC 60529 IP 등급 기준 · 파세코·신일·한일은 IPX4, 르젠은 '생활방수(숫자 없음)'입니다</p>
-    <div class="tbl-wrap">
+    <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>표기</th><th>이 4종 해당</th><th>견디는 범위</th><th>욕실 적합</th></tr></thead>
+        <thead><tr><th>표기 · 이 4종 해당</th><th>견디는 범위 · 욕실 적합</th></tr></thead>
         <tbody>
-          <tr class="hi"><td>IPX4</td><td>파세코·신일·한일</td><td>사방에서 튀는 물까지 (방진 등급은 표기하지 않음)</td><td>샤워실 옆 벽면</td></tr>
-          <tr><td>IP24</td><td>없음</td><td>손가락 굵기(12.5mm) 이상 고체 차단 + 사방에서 튀는 물</td><td>욕실·세탁실</td></tr>
-          <tr><td>IPX2</td><td>없음 (탈락한 신일 SEH-HJ900이 IPX2)</td><td>기울어진 상태에서 위로 떨어지는 물방울</td><td>부족함</td></tr>
-          <tr><td>생활방수 (숫자 없음)</td><td>르젠</td><td>법정 등급이 아니라 판매자 표현 — 비교할 근거 없음</td><td>판단 불가</td></tr>
+          <tr class="hi"><td>IPX4 · 파세코·신일·한일</td><td>사방에서 튀는 물까지 (방진 등급은 표기하지 않음) · <b>샤워실 옆 벽면</b></td></tr>
+          <tr><td>IP24 · 없음</td><td>손가락 굵기(12.5mm) 이상 고체 차단 + 사방에서 튀는 물 · 욕실·세탁실</td></tr>
+          <tr><td>IPX2 · 없음 (탈락한 신일 SEH-HJ900이 IPX2)</td><td>기울어진 상태에서 위로 떨어지는 물방울 · 부족함</td></tr>
+          <tr><td>생활방수 (숫자 없음) · 르젠</td><td>법정 등급이 아니라 판매자 표현 — 비교할 근거 없음 · 판단 불가</td></tr>
         </tbody>
       </table>
     </div>
@@ -325,22 +496,27 @@
 
   <section class="sec">
     <h2>가격·정가·가격 이력 — 2026-12-20 확인</h2>
-    <div class="tbl-wrap">
+    <details class="fold">
+      <summary>제품별 판매가·정가·최근 가격 흐름 표 보기 (르젠 12-16 39,470원 → 27,290원)</summary>
+    <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>제품</th><th class="num">쿠팡 판매가</th><th>정가·할인</th><th>최근 가격 흐름</th></tr></thead>
+        <thead><tr><th>제품</th><th class="num">쿠팡 판매가 · 정가·할인 / 최근 가격 흐름</th></tr></thead>
         <tbody>
-          <tr><td>르젠 LZH-B12S-P</td><td class="num">27,290원</td><td>정가 표기 없음</td><td>12-16 39,470원 → 27,290원(12,180원 인하 · 가격 추적 집계, 12-18 사이트 기록 정정)</td></tr>
-          <tr class="hi"><td>파세코 웜브릭 PHH-SW2000</td><td class="num">67,340원</td><td>정가 99,000원 · 약 32%</td><td>3주 66,430~84,000원, 12-13 67,340원 · 공식몰 129,000원</td></tr>
-          <tr><td>신일 SEH-BH18RIV</td><td class="num">129,000원</td><td>정가 표기 없음</td><td>3주 129,000~139,000원(평균 132,333원)</td></tr>
-          <tr><td>한일 IPX4 욕실 온풍기 HBH-1510R</td><td class="num">159,000원</td><td>정가 표기 확인 안 됨</td><td>3주 평균 159,000원(최저 129,000원)</td></tr>
+          <tr><td>르젠 LZH-B12S-P</td><td class="num">27,290원 · 정가 표기 없음<br>12-16 39,470원 → 27,290원(12,180원 인하 · 가격 추적 집계, 12-18 사이트 기록 정정)</td></tr>
+          <tr class="hi"><td>파세코 웜브릭 PHH-SW2000</td><td class="num">67,340원 · 정가 99,000원 · 약 32%<br>3주 66,430~84,000원, 12-13 67,340원 · 공식몰 129,000원</td></tr>
+          <tr><td>신일 SEH-BH18RIV</td><td class="num">129,000원 · 정가 표기 없음<br>3주 129,000~139,000원(평균 132,333원)</td></tr>
+          <tr><td>한일 IPX4 욕실 온풍기 HBH-1510R</td><td class="num">159,000원 · 정가 표기 확인 안 됨<br>3주 평균 159,000원(최저 129,000원)</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">가격은 쿠팡 판매가(로켓배송 포함)이며 추적 사이트 집계와 쿠팡 판매 페이지 표기를 대조한 값입니다. 쿠팡 판매가는 수시로 바뀝니다.</p>
+    </details>
   </section>
 
   <section class="sec">
     <h2>쿠팡 구매자 후기에서 갈리는 점</h2>
+    <details class="fold">
+      <summary>제품별 좋은 점·아쉬운 점 자세히 보기 (쿠팡·에누리 후기)</summary>
     <p class="cap">쿠팡·에누리 구매평 요약(2026-12-18~19 집계) · 직접 써 본 후기가 아닙니다 · 한일은 리모컨 옵션(HBH-1510R) 기준 66건</p>
     <ul class="facts">
       <li class="good"><b>르젠(360건·4.5)</b> — 예열 없음·5분이면 훈훈, 무타공 브라켓·수건걸이, 다이얼 3단. 아쉬운 점은 타이머 없음, 선 1.6m·마감, 풍량이 미풍 수준</li>
@@ -348,25 +524,16 @@
       <li class="good"><b>신일(126건·4.88)</b> — 무타공 설치 간편·켜자마자 따뜻한 바람·BLDC 모터라 조용한 편·다이얼 단순. 아쉬운 점은 타이머·리모컨 없음, 전선 짧음, 첫 사용 냄새</li>
       <li class="good"><b>한일(66건·4.5·옵션 기준)</b> — 5분 만에 20→25℃, 디자인·가벼움. 아쉬운 점은 소음이 크다는 평(환풍기 소음 수준), 초기 냄새, 벽걸이 고정이 약하고 1m 밖은 온기가 옅음</li>
     </ul>
-  </section>
-
-  <section class="sec">
-    <h2>상황별로 이렇게 고르면 됩니다</h2>
-    <ul class="facts">
-      <li class="good"><b>샤워할 때만 5~10분, 욕실 외풍이 적고 물이 적게 튀는 자리</b> — <a href="rgen-ptc-heater.html">르젠 PTC 27,290원</a>(방수등급 미확인 — 해당 모델 설명서와 욕실 설치 가능 조건(콘센트·거리 등) 확인 후). 요금은 하루 30분 7,730원</li>
-      <li class="good"><b>샤워실 옆처럼 물이 튀는 자리</b> — IPX4인 <a href="paseco-phh-sw2000-bath-heater.html">파세코 67,340원</a>(1,500W) → <a href="shinil-bh18riv-bath-heater.html">신일 129,000원</a>(1,800W) → <a href="hanil-bath-heater.html">한일 HBH-1510R 159,000원</a>(1,500W·리모컨 옵션) 순으로 고릅니다</li>
-      <li class="good"><b>물이 고이는 바닥 근처</b> — 4종 모두 피하고, 물이 튀지 않는 세면대 옆이나 문 뒤 벽면에 설치합니다</li>
-      <li><b>가장 흔한 실수</b> — 욕실에서 잘 쓰던 온풍기를 책상 옆에 옮겨 두고 종일 켜 두는 것. 같은 제품인데 1,500W도 월 121,110원, 2,000W는 164,570원이 됩니다</li>
-    </ul>
+    </details>
   </section>
 
   <section class="sec" id="price-history">
     <h2>최근 가격 변동 기록</h2>
-    <div class="tbl-wrap">
+    <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>날짜</th><th>제품</th><th class="num">이전 가격</th><th class="num">새 가격</th><th>비고</th></tr></thead>
+        <thead><tr><th>날짜 · 제품</th><th class="num">이전 가격 → 새 가격 · 비고</th></tr></thead>
         <tbody>
-          <tr><td>2026-12-16</td><td>르젠 LZH-B12S-P</td><td class="num">39,470원</td><td class="num">27,290원</td><td>−12,180원 · 가격 추적 집계 기준 12-16 인하(12-18 사이트 기록 정정)</td></tr>
+          <tr><td>2026-12-16 · 르젠 LZH-B12S-P</td><td class="num">39,470원 → 27,290원 · −12,180원 (가격 추적 집계 기준 12-16 인하, 12-18 사이트 기록 정정)</td></tr>
         </tbody>
       </table>
     </div>
@@ -391,7 +558,13 @@
     <p style="margin-top:12px;font-size:15px;font-weight:800"><a href="bath-heater-questions.html" style="color:#1D4ED8;text-decoration:underline;text-underline-offset:2px">욕실 온풍기 질문 더 보기 →</a></p>
   </section>
 
+  <section class="sec" id="sources">
+    <h2>공식 출처 — 각주</h2>
+    <p class="srcs"><b>공식 출처 · 확인일 2026-12-19</b> — <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압, 2023-11-09 시행)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a> · <a href="https://standard.go.kr/KSCI/standardIntro/getStandardSearchView.do?ksNo=KSCIEC60529" target="_blank" rel="noopener">e나라표준인증 KS C IEC 60529(외함의 밀폐 보호등급 구분·IP 코드)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU071927-22014B&amp;certUid=5858006" target="_blank" rel="noopener">제품안전정보센터 KC HU071927-22014B(르젠 파생모델 LZH-B12S-P·W)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU072209-24007&amp;certUid=5860450" target="_blank" rel="noopener">제품안전정보센터 KC HU072209-24007(한일 HBH-1510R)</a> · <a href="https://hanilelec.co.kr/Manual/?bmode=view&amp;idx=169338110" target="_blank" rel="noopener">한일전기 공식 사용설명서 HBH-1510R</a> · <a href="https://www.paseco.co.kr/goods/goods_view.php?goodsNo=1000000822" target="_blank" rel="noopener">파세코 공식 판매 페이지 PHH-SW2000(129,000원·KC SU072927-25002)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=SU072927-25002" target="_blank" rel="noopener">제품안전정보센터 KC SU072927-25002(적합·모델 MNPT203RPB)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-NmE-MNPT203PX" target="_blank" rel="noopener">국립전파연구원 적합성 인증 R-R-NmE-MNPT203PX(파생모델 PHH-SW2000)</a> · <a href="https://shinil.co.kr/files/uploads/2026/11/c7603529-42c6-4856-82d6-c3e4a1ded5b9/SEH-BH18RIV.pdf" target="_blank" rel="noopener">신일전자 공식 사용설명서 SEH-BH18RIV PDF(1,800W·IPX4 벽걸이용)</a> · <a href="https://eep.energy.or.kr/certification/certi_view_293.aspx?no=293260313" target="_blank" rel="noopener">한국에너지공단 효율관리제도 SEH-BH18RIV(정격 1,800W·소비전력 1,759W)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-3sh-SEH-BH18RIV" target="_blank" rel="noopener">국립전파연구원 적합성 인증 R-R-3sh-SEH-BH18RIV(SEH-BH18RIV)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU071760-26059" target="_blank" rel="noopener">제품안전정보센터 KC HU071760-26059(대표 모델 SEH-BH18EIV 명의 · 기계식 SEH-BH18RIV와 동일 안전인증 공유)</a><br>르젠 제조사 공식 사양 페이지와 파세코 IPX4 표기 원문은 공식 원문 링크 확인 중(판매 페이지·보도자료 표기 기준). 쿠팡 상세페이지는 자동 접근 차단으로 직접 열람하지 못했습니다. — <span class="vtag ok">공식 확인</span> 요금표·IP 기준·KC·적합성 인증·설명서 / <span class="vtag calc">계산값</span> 월 요금·회수 기간 / <span class="vtag unk">미확인</span> 르젠·파세코 제조사 상세 페이지</p>
+  </section>
+
   <p class="srcnote">
+    일반 실내 전기히터 비교는 <a href="electric-heater-compare.html">전기히터 4종 비교표</a>에 있습니다.<br>
     <b>1:1 대결</b> — <a href="rgen-vs-hanil-bath-heater.html">르젠 vs 한일 욕실 온풍기 1:1 대결(1달 전기세·131,710원 회수 계산)</a> · <a href="versus.html">1:1 대결 모음</a><br>
     <b>다른 비교표</b> — <a href="2027-flight-carryon-rules.html">2탄: 기내 반입 20000mAh 보조배터리 4종 비교</a> · <a href="appliance-running-cost-compare.html">3탄: 공기청정기 4종 1년 유지비 비교</a> · <a href="winter-condensation-freeze-compare.html">4탄: 창문 단열 뽁뽁이 4종 비교</a> · <a href="humidifier-compare.html">5탄: 가습기 4종 비교</a> · <a href="guides.html">비교표 모음 전체 보기</a><br>
     2,000W 온풍기·히터를 멀티탭에 꽂을 때는 <a href="high-power-strip-16a.html">에너자이저 16A·4000W 고용량 멀티탭</a>, 실제 전기요금 측정은 <a href="smart-plug-power-meter.html">티피링크 Tapo P110M 전력측정 스마트플러그</a>에서 확인하세요.<br>
