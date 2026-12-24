@@ -8,6 +8,83 @@
 <link rel="canonical" href="https://shop.hh-fun.com/p/humidifier-compare.html">
 <link rel="alternate" type="application/rss+xml" title="실속살림 상점 RSS" href="https://shop.hh-fun.com/rss.xml" />
 <link rel="stylesheet" href="../style.css?v=20261221c">
+<style>
+/* 가습기 페이지 전용 — 6탄 전기히터 템플릿: 결론 목록·핵심 숫자·모델 카드·접이식 스펙·fit 표 */
+.knum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.knum>div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.knum b{display:block;font-size:18px;font-weight:800;letter-spacing:-.5px;line-height:1.25;color:#0F2544}
+.knum span{display:block;font-size:11.5px;color:var(--sub);line-height:1.4;margin-top:3px;word-break:keep-all}
+.summary{margin-top:14px}
+.concl{padding:10px 13px}
+.concl>b{font-size:12px;margin-bottom:6px}
+.concl ul{list-style:none;display:flex;flex-direction:column;gap:4px}
+.concl li{font-size:15px;line-height:1.4;color:#334155;font-weight:700;letter-spacing:-.2px}
+.concl li .ar{color:var(--accent);font-weight:800;margin:0 2px}
+.concl li .pp{white-space:nowrap}
+.concl li a{color:#0F2544;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.concl li b{display:inline;font-size:15px;color:#0F2544;margin:0;font-weight:800}
+.picksec{margin-top:16px}
+.picks{gap:8px}
+.pick{padding:10px 12px 9px}
+.pick .pickb{margin-bottom:6px}
+.pick .pickwhy{line-height:1.5}
+.pick .pickcon{margin-top:5px;padding:5px 8px}
+.pick .pickgo{margin-top:8px;padding:7px 6px}
+.mcards{display:grid;grid-template-columns:1fr;gap:8px;margin-top:9px}
+@media(min-width:700px){.mcards{grid-template-columns:1fr 1fr}}
+.mcard{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:10px 12px}
+.mcard h3{font-size:16px;font-weight:800;letter-spacing:-.3px;line-height:1.35}
+.mcard .tagline{font-size:13px;line-height:1.4;color:var(--sub);margin-top:2px}
+.mcard .grid4{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:7px}
+.mcard .grid4 div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 8px}
+.mcard .grid4 b{display:block;font-size:18px;font-weight:800;letter-spacing:-.4px;line-height:1.25;color:#0F2544}
+.mcard .grid4 span{display:block;font-size:12px;color:var(--sub);line-height:1.35;margin-top:1px}
+.mcard .note{font-size:13.5px;line-height:1.55;color:#334155;margin-top:6px}
+.mcard a{color:#1D4ED8;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.fold{margin-top:9px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.fold>summary{cursor:pointer;padding:10px 12px;font-size:15px;font-weight:800;color:var(--accent);letter-spacing:-.3px;line-height:1.45}
+.fold>*:not(summary){margin-left:8px;margin-right:8px}
+.fold>p.cap{margin-top:8px;margin-bottom:8px}
+.spec-cards{margin-bottom:10px}
+.spec-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:9px 12px;margin-top:8px}
+.spec-card h3{font-size:15px;font-weight:800;line-height:1.35}
+.spec-card h3 a{color:#1D4ED8;text-decoration:underline;text-underline-offset:2px}
+.spec-tbl{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:4px}
+.spec-tbl th{width:31%;text-align:left;vertical-align:top;background:transparent;color:#334155;font-size:12px;font-weight:700;padding:6px 6px 6px 0;border-bottom:1px solid var(--line);line-height:1.45}
+.spec-tbl td{padding:6px 0;vertical-align:top;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5;font-weight:600}
+.spec-tbl tr:last-child th,.spec-tbl tr:last-child td{border-bottom:0}
+.spec-tbl .s2{display:inline;font-weight:400;color:var(--sub)}
+.fnlist{margin:8px 0 0;padding-left:20px;font-size:12px;line-height:1.6;color:var(--sub)}
+.fnlist li{font-size:12px;line-height:1.6;margin-bottom:2px;word-break:keep-all;overflow-wrap:break-word}
+.tbl-wrap.fit table{min-width:0;table-layout:fixed;width:100%}
+.tbl-wrap.fit .num{white-space:normal}
+.tbl-wrap.fit td,.tbl-wrap.fit th{padding:6px 5px}
+@media (max-width:700px){.tbl-wrap.fit+.cap::before{content:''}}
+/* 본문 글씨 — 문단·목록 15~15.5px 유지, 표·데이터 카드·보조문은 컴포넌트 기본 크기 */
+.sec{margin-top:14px}
+.sec h2{margin-bottom:2px}
+.sec p:not(.cap):not(.srcs){font-size:15.5px;line-height:1.7}
+.sec table td{font-size:13px;line-height:1.5}
+.sec table th{font-size:12px}
+.sec .qa-table table td{font-size:13px;line-height:1.55}
+.sec .qa-table table td:first-child,.sec .qa-table table th:first-child{width:30%}
+.sec .datacard table td{font-size:12.5px;line-height:1.55}
+.sec .datacard table td:first-child,.sec .datacard table th:first-child{width:24%}
+.sec p.cap{font-size:11.5px;line-height:1.55}
+.whybox{margin-top:10px;padding:11px 13px}
+.whybox li{font-size:15px;line-height:1.5}
+.whybox h2{font-size:15.5px}
+ul.facts{font-size:15px;line-height:1.5}
+ul.facts li{font-size:15px;line-height:1.5}
+.faq details{padding:8px 0}
+.faq summary{font-size:15px;line-height:1.45}
+.faq p{font-size:15px;line-height:1.55}
+@media (max-width:600px){
+  .knum b{font-size:16px}
+  .knum span{font-size:11px}
+  .mcard .grid4 b{font-size:17px}
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -194,6 +271,21 @@
 
   <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
 
+  <div class="summary concl" id="concl">
+    <b>결론 한 줄 — 상황별로 고르면</b>
+    <ul>
+      <li><span class="sit">위생·가열식</span><span class="ar">→</span><span class="pp"><a href="zojirushi-ee-dch35k.html">조지루시 EE-DCH35K</a> <b>256,390원</b></span></li>
+      <li><span class="sit">대용량·복합식</span><span class="ar">→</span><span class="pp"><a href="airmade-amh-9002.html">에어메이드 AMH-9002</a> <b>149,000원</b></span></li>
+      <li><span class="sit">저전력·기화식</span><span class="ar">→</span><span class="pp"><a href="lg-puricare-hw500das.html">LG 퓨리케어 HW500DAS</a> <b>299,000원</b></span></li>
+      <li><span class="sit">가성비·초음파</span><span class="ar">→</span><span class="pp"><a href="xiaomi-smart-humidifier-2.html">샤오미 스마트 가습기 2</a> <b>77,900원</b></span></li>
+    </ul>
+  </div>
+  <div class="knum" aria-label="핵심 숫자 3개">
+    <div><b>48.5배</b><span>하루 8시간 월 전기요금 최대 차이<br>42,040원 vs 866원</span></div>
+    <div><b>77,900원</b><span>본체값 최저 샤오미<br>최고 299,000원 LG 퓨리케어</span></div>
+    <div><b>89,286원</b><span>1년 차 총유지비 최저 샤오미<br>조지루시 508,632원</span></div>
+  </div>
+
   <section class="picksec">
     <h2>상황별 최종 추천</h2>
     <div class="picks">
@@ -252,18 +344,146 @@
     </div>
     <p class="picknote">가격은 2026-12-22~24 확인 쿠팡 판매가 · 스펙·시험값은 제조사 공식 페이지·LG 공식몰 소모품가와 한국소비자원 2025년 가습기 13종 품질비교 시험(2025-10-30) 기준입니다. 가습기 비교표를 2종에서 가열식·복합식·기화식·초음파식 4종으로 확장했습니다.</p>
   </section>
-
-  <div class="summary">
-    <b>한 줄 정리</b>
-    가습기는 브랜드보다 <b style="display:inline">방식</b>이 먼저입니다. 하루 8시간 사용(2단계 257.6원/kWh) 기준 월 전기요금은 가열식 조지루시 EE-DCH35K 42,040원(680W 정격), 복합식 에어메이드 AMH-9002 10,417원(소비자원 실측), 기화식 LG 퓨리케어 HW500DAS 866원(14W), 초음파식 샤오미 스마트 가습기 2 1,731원(28W)으로 최대 <b style="display:inline">48.5배</b> 차이입니다. 본체값은 77,900원(샤오미)~299,000원(LG 퓨리케어)이고, 겨울 6개월/년 기준 1년 차 총유지비는 샤오미 89,286원, 에어메이드 211,504원, LG 퓨리케어 304,193원, 조지루시 508,632원 순입니다. LG 퓨리케어는 물세척 수분디스크를 매년 새로 사면 1년 차 393,493원으로 올라갑니다.
-  </div>
-
-  <div class="q30">
-    <div class="row yes"><span class="k">결론 1</span><span class="tx">물을 끓여 살균하고 필터·세척 부담을 줄이려면 <b>조지루시 가열식 EE-DCH35K</b> — 99℃ 수증기·필터 없음·구연산 자동 세척. 대신 하루 8시간 월 42,040원(680W 정격)과 3.1L·17㎡·화상 주의를 감수합니다.</span></div>
-    <div class="row no"><span class="k">결론 2</span><span class="tx">거실·넓은 방을 오래 켜 두고 물을 자주 채우지 않으려면 <b>에어메이드 복합식 AMH-9002</b> — 9L·457~500ml/h·38dB·월 10,417원. 본체 149,000원으로 네 제품 중 두 번째로 싸고 대용량입니다.</span></div>
-    <div class="row yes"><span class="k">결론 3</span><span class="tx">전기요금을 최소로 아끼며 35㎡를 가습하려면 <b>LG 퓨리케어 자연기화 HW500DAS</b> — 14W·월 866원·5L·505cc/h·35㎡, 뜨거운 증기 없음. 대신 본체 299,000원이 가장 비싸고 수분디스크를 주 1회 씻어야 합니다.</span></div>
-    <div class="row no"><span class="k">결론 4</span><span class="tx">10만 원 이하 최저가와 앱·UV-C를 원하면 <b>샤오미 스마트 가습기 2</b> — 77,900원·월 1,731원·1년 차 89,286원. 초음파식이라 물통을 매일 갈고 자주 씻어야 합니다.</span></div>
-  </div>
+  <section class="sec" id="compare">
+    <h2>가습기 4종 대표 비교표 — 모델별 핵심 숫자</h2>
+    <p class="cap">가격 2026-12-22~24 확인 쿠팡 판매가 · 전기는 2026년 4분기 주택용 저압(월 250kWh 가정, 2단계 257.6원/kWh, 하루 8시간 × 30일) · 시험값은 한국소비자원 가습기 13종 품질비교(2025-10-30) · 소비전력·용량은 제조사 공식 페이지(LG전자·Xiaomi·조지루시코리아·에어메이드) 표기</p>
+    <div class="mcards">
+      <div class="mcard">
+        <h3><a href="zojirushi-ee-dch35k.html">조지루시 EE-DCH35K</a></h3>
+        <p class="tagline">가열식 (99℃ 수증기) · 3.1L (일체형 수조) · 17㎡ (5평)</p>
+        <div class="grid4"><div><b>256,390원</b><span>쿠팡 판매가 (정가 289,000원 · 11%)</span></div><div><b>680W</b><span>소비전력 (정격)</span></div><div><b>42,040원</b><span>하루 8시간 월 요금</span></div><div><b>508,632원</b><span>1년 차 총유지비</span></div></div>
+        <p class="note">370cc/h · 약 8시간(약 모드 최대 24시간) · 증기 99℃ · 필터 없음 · 소음 시험값 없음(가열식 3종 39~43dB, 끓을 때 52~55dB) · 후기 575건·5.0</p>
+      </div>
+      <div class="mcard">
+        <h3><a href="airmade-amh-9002.html">에어메이드 AMH-9002</a></h3>
+        <p class="tagline">복합식 (80℃ 가열 살균 + 초음파) · 9.0L · 제조사 60㎡ (18평), 소비자원 환산 32.3~35.2㎡ (10~11평)</p>
+        <div class="grid4"><div><b>149,000원</b><span>쿠팡 판매가 (소비자가 279,000원 · 약 47%)</span></div><div><b>20~35W</b><span>일반 소비전력 · 가열·터보 110~180W</span></div><div><b>10,417원</b><span>하루 8시간 월 요금 (소비자원 실측)</span></div><div><b>211,504원</b><span>1년 차 총유지비</span></div></div>
+        <p class="note">457~500ml/h · 약 18시간(최소 모드 최대 52시간) · 소음 38dB · 증기 49℃(소비자원), 최대 55℃ · 필터 없음 · 후기 692건·4.8</p>
+      </div>
+      <div class="mcard">
+        <h3><a href="lg-puricare-hw500das.html">LG 퓨리케어 HW500DAS</a></h3>
+        <p class="tagline">자연기화식 (미세수분) · 5.0L · 35㎡ (10.6평)</p>
+        <div class="grid4"><div><b>299,000원</b><span>쿠팡 판매가 (정가 399,000원 · 약 25%)</span></div><div><b>14W</b><span>소비전력 (7~14W)</span></div><div><b>866원</b><span>하루 8시간 월 요금 (14W)</span></div><div><b>304,193원</b><span>1년 차 총유지비 (교체 없이)</span></div></div>
+        <p class="note">505cc/h · 약 10시간(5L ÷ 505cc/h = 9.9시간) · 수분디스크 89,300원(물세척) · 큰먼지필터 6,900원 · 오토브러시 자동청소 20분 · 후기 다나와 2,586건·4.8, LG 공식몰 4.9(1,921건)</p>
+      </div>
+      <div class="mcard">
+        <h3><a href="xiaomi-smart-humidifier-2.html">샤오미 스마트 가습기 2</a></h3>
+        <p class="tagline">초음파식 (UV-C 살균) · 4.5L · 제조사 면적 표기 없음(최대 350mL/h)</p>
+        <div class="grid4"><div><b>77,900원</b><span>쿠팡 판매가 (정가 82,000원 · 약 5%)</span></div><div><b>28W</b><span>소비전력</span></div><div><b>1,731원</b><span>하루 8시간 월 요금 (28W)</span></div><div><b>89,286원</b><span>1년 차 총유지비</span></div></div>
+        <p class="note">350mL/h · 약 13시간(1단계 최대 32시간) · 소음 32dB(1단계), 최대 ≤38dB(A) · UV-C 99.9% · 필터 없음 · 후기 약 3,030건·4.9</p>
+      </div>
+    </div>
+    <details class="fold">
+      <summary>전체 스펙 21항목 — 모델별 카드로 보기 (가격·방식·물통·요금·기능·인증)</summary>
+      <p class="cap">하루 8시간 기준으로 조지루시는 680W 정격 163.2kWh(월 42,040원), 에어메이드는 소비자원 실측 1,348Wh(월 10,417원), LG 퓨리케어는 14W 3.36kWh(월 866원), 샤오미는 28W 6.72kWh(월 1,731원)입니다. 겨울 6개월/년 기준 1년 차 총유지비는 샤오미 89,286원, 에어메이드 211,504원, LG 퓨리케어 304,193원, 조지루시 508,632원입니다. 에어메이드 60㎡는 제조사 표기이고 소비자원 환산은 32.3~35.2㎡이며, 샤오미는 제조사 사용면적 표기가 없어 최대 가습량(350mL/h)만 적었습니다. LG 퓨리케어의 수분디스크(89,300원)와 큰먼지필터(6,900원)는 물로 씻어 쓰는 부품이고 교체 주기가 공식 표기돼 있지 않아, 교체 없이 물세척만 하는 기준으로 총유지비를 계산했습니다(매년 수분디스크 교체 시 1년 차 393,493원).</p>
+      <div class="spec-cards">
+          <div class="spec-card">
+            <h3><a href="zojirushi-ee-dch35k.html">조지루시 EE-DCH35K</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>256,390원<br><span class="s2">정가 289,000원 · 11%</span></td></tr>
+            <tr><th scope="row">가습 방식</th><td>가열식 (99℃ 수증기)</td></tr>
+            <tr><th scope="row">물통 용량</th><td>3.1L (일체형 수조)</td></tr>
+            <tr><th scope="row">최대 가습량</th><td>370cc/h</td></tr>
+            <tr><th scope="row">연속 가습시간 (계산)</th><td>약 8시간 (최대 출력)<br><span class="s2">약 모드 최대 24시간</span></td></tr>
+            <tr><th scope="row">사용 면적</th><td>17㎡ (5평)</td></tr>
+            <tr><th scope="row">소비전력</th><td>680W</td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>42,040원 (680W 정격)<br><span class="s2">163.2kWh · 2단계 257.6원/kWh</span></td></tr>
+            <tr><th scope="row">겨울 6개월 전기요금<br>(하루 8시간)</th><td>252,242원<br><span class="s2">소비자원 기준 156,672원</span></td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(본체+1겨울)</th><td>508,632원<br><span class="s2">소비자원 기준 413,062원</span></td></tr>
+            <tr><th scope="row">2년 총유지비<br>(본체+2겨울)</th><td>760,874원</td></tr>
+            <tr><th scope="row">3년 총유지비<br>(본체+3겨울)</th><td>1,013,116원</td></tr>
+            <tr><th scope="row">필터 유지비</th><td>없음 (필터 없음)</td></tr>
+            <tr><th scope="row">세척·건조</th><td>구연산 30g 자동 세척 (1시간 30분)<br><span class="s2">내솥 분리 안 됨 · 뚜껑 분리</span></td></tr>
+            <tr><th scope="row">소음</th><td>소비자원 시험값 없음<br><span class="s2">가열식 3종 시험: 39~43dB, 끓을 때 52~55dB</span></td></tr>
+            <tr><th scope="row">증기·분무 온도</th><td>99℃ (가열식 기준)</td></tr>
+            <tr><th scope="row">위생 (세균 방출)</th><td>100℃ 이상 끓여 방출 가능성 현저히 낮음</td></tr>
+            <tr><th scope="row">편의 기능</th><td>타이머(1·2·4·6·8h) · 버튼 잠금 · 상부 급수<br><span class="s2">습도 조절·표시 · 분무량 6단계</span></td></tr>
+            <tr><th scope="row">안전</th><td>이중 잠금 뚜껑 · 전도 시 전원 차단 · 어린이 잠금</td></tr>
+            <tr><th scope="row">인증</th><td>JU071608-21001<br>R-R-ZJR-EE-DCH35K</td></tr>
+            <tr><th scope="row">후기</th><td>575건 · 평점 5.0<br><span class="s2">에누리 397건 · 4.9</span></td></tr>
+            </tbody></table>
+          </div>
+          <div class="spec-card">
+            <h3><a href="airmade-amh-9002.html">에어메이드 AMH-9002</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>149,000원<br><span class="s2">소비자가 279,000원 · 약 47%</span></td></tr>
+            <tr><th scope="row">가습 방식</th><td>복합식 (80℃ 가열 살균 + 초음파)</td></tr>
+            <tr><th scope="row">물통 용량</th><td>9.0L</td></tr>
+            <tr><th scope="row">최대 가습량</th><td>457~500ml/h<br><span class="s2">소비자원 실측 · 제조사 최대 500~580cc/h</span></td></tr>
+            <tr><th scope="row">연속 가습시간 (계산)</th><td>약 18시간 (500ml/h 기준)<br><span class="s2">최소 모드 최대 52시간</span></td></tr>
+            <tr><th scope="row">사용 면적</th><td>제조사 60㎡ (18평)<br><span class="s2">소비자원 환산 32.3~35.2㎡ (10~11평)</span></td></tr>
+            <tr><th scope="row">소비전력</th><td>일반 20~35W<br><span class="s2">가열·터보 110~180W</span></td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>10,417원 (소비자원 실측 1,348Wh)<br><span class="s2">가열·터보 180W 11,128원 · 일반 35W 2,164원</span></td></tr>
+            <tr><th scope="row">겨울 6개월 전기요금<br>(하루 8시간)</th><td>62,504원<br><span class="s2">소비자원 기준 38,820원</span></td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(본체+1겨울)</th><td>211,504원<br><span class="s2">소비자원 기준 187,820원</span></td></tr>
+            <tr><th scope="row">2년 총유지비<br>(본체+2겨울)</th><td>274,008원</td></tr>
+            <tr><th scope="row">3년 총유지비<br>(본체+3겨울)</th><td>336,512원</td></tr>
+            <tr><th scope="row">필터 유지비</th><td>없음 (필터 없음)</td></tr>
+            <tr><th scope="row">세척·건조</th><td>3단계 분리 세척 · 전용 솔<br><span class="s2">열풍 자동 건조 (약 90분)</span></td></tr>
+            <tr><th scope="row">소음</th><td>38dB (소비자원)</td></tr>
+            <tr><th scope="row">증기·분무 온도</th><td>49℃ (소비자원) · 최대 55℃</td></tr>
+            <tr><th scope="row">위생 (세균 방출)</th><td>80℃ 가열 살균 모드 · 저온(60℃ 미만)·초음파만 쓸 땐 가능성 있음</td></tr>
+            <tr><th scope="row">편의 기능</th><td>리모컨(습도센서) · 습도 5% 설정 · AI 자동<br><span class="s2">Wi-Fi 앱 · 무드등 · 물 부족 감지</span></td></tr>
+            <tr><th scope="row">안전</th><td>전도 잠금 표기 미확인</td></tr>
+            <tr><th scope="row">인증</th><td>SU072082-24002<br>R-R-Tw7-AMH-9902UV</td></tr>
+            <tr><th scope="row">후기</th><td>692건 · 4.8</td></tr>
+            </tbody></table>
+          </div>
+          <div class="spec-card">
+            <h3><a href="lg-puricare-hw500das.html">LG 퓨리케어 HW500DAS</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>299,000원<br><span class="s2">정가 399,000원 · 약 25%</span></td></tr>
+            <tr><th scope="row">가습 방식</th><td>자연기화식 (미세수분)</td></tr>
+            <tr><th scope="row">물통 용량</th><td>5.0L</td></tr>
+            <tr><th scope="row">최대 가습량</th><td>505cc/h</td></tr>
+            <tr><th scope="row">연속 가습시간 (계산)</th><td>약 10시간 (505cc/h 기준)<br><span class="s2">5L ÷ 505cc/h = 9.9시간</span></td></tr>
+            <tr><th scope="row">사용 면적</th><td>35㎡ (10.6평)</td></tr>
+            <tr><th scope="row">소비전력</th><td>14W (7~14W)</td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>866원 (14W)<br><span class="s2">3.36kWh · 공식 안내 약 700원(214.6원/kWh)</span></td></tr>
+            <tr><th scope="row">겨울 6개월 전기요금<br>(하루 8시간)</th><td>5,193원<br><span class="s2">소비자원 기준 3,226원</span></td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(본체+1겨울)</th><td>304,193원<br><span class="s2">수분디스크 교체 없이 · 매년 교체 시 393,493원</span></td></tr>
+            <tr><th scope="row">2년 총유지비<br>(본체+2겨울)</th><td>309,386원<br><span class="s2">수분디스크 매년 교체 시 487,986원</span></td></tr>
+            <tr><th scope="row">3년 총유지비<br>(본체+3겨울)</th><td>314,580원<br><span class="s2">수분디스크 매년 교체 시 582,479원</span></td></tr>
+            <tr><th scope="row">필터 유지비</th><td>수분디스크 ADQ73794001 89,300원<br><span class="s2">물세척 가능 · 교체 주기 미표기 · 큰먼지필터 MDJ63687601 6,900원</span></td></tr>
+            <tr><th scope="row">세척·건조</th><td>오토브러시 자동청소 (20분)<br><span class="s2">주 1회 수조·수분디스크 청소 · 월 1회 분해 청소 · 큰먼지필터 주 1회 청소</span></td></tr>
+            <tr><th scope="row">소음</th><td>제조사 dB 표기 없음<br><span class="s2">소비자원 기화식 3종 시험: 46~62dB</span></td></tr>
+            <tr><th scope="row">증기·분무 온도</th><td>증기 없음 (미세수분)<br><span class="s2">소비자원 기화식 3종 23~26℃</span></td></tr>
+            <tr><th scope="row">위생 (세균 방출)</th><td>LG 설명: 미세수분 입자가 세균보다 작아 세균이 올라탈 수 없는 구조 · 물세척 디스크 관리 필요</td></tr>
+            <tr><th scope="row">편의 기능</th><td>자동/강/중/약/취침 · 자동 습도 조절 · 습도 표시<br><span class="s2">꺼짐 예약 2/4/8h · 차일드락 · 무드 라이트 · 앱 없음</span></td></tr>
+            <tr><th scope="row">안전</th><td>차일드락 · 물없음 표시<br><span class="s2">뜨거운 증기 없음</span></td></tr>
+            <tr><th scope="row">인증</th><td>안전확인 SM07044-13001<br>적합등록 MSIP-REM-LGE-LAW-A049SV</td></tr>
+            <tr><th scope="row">후기</th><td>다나와 2,586건 · 4.8<br><span class="s2">LG 공식몰 4.9(1,921건) · 쿠팡 후기 수 미확인</span></td></tr>
+            </tbody></table>
+          </div>
+          <div class="spec-card">
+            <h3><a href="xiaomi-smart-humidifier-2.html">샤오미 스마트 가습기 2</a></h3>
+            <table class="spec-tbl"><tbody>
+            <tr><th scope="row">쿠팡 판매가</th><td>77,900원<br><span class="s2">정가 82,000원 · 약 5%</span></td></tr>
+            <tr><th scope="row">가습 방식</th><td>초음파식 (UV-C 살균)</td></tr>
+            <tr><th scope="row">물통 용량</th><td>4.5L</td></tr>
+            <tr><th scope="row">최대 가습량</th><td>350mL/h</td></tr>
+            <tr><th scope="row">연속 가습시간 (계산)</th><td>약 13시간 (350mL/h 기준)<br><span class="s2">1단계 최대 32시간</span></td></tr>
+            <tr><th scope="row">사용 면적</th><td>제조사 면적 표기 없음<br><span class="s2">최대 350mL/h</span></td></tr>
+            <tr><th scope="row">소비전력</th><td>28W</td></tr>
+            <tr><th scope="row">하루 8시간 월 전기요금</th><td>1,731원 (28W)<br><span class="s2">6.72kWh · 최대 출력 기준</span></td></tr>
+            <tr><th scope="row">겨울 6개월 전기요금<br>(하루 8시간)</th><td>10,386원<br><span class="s2">소비자원 기준 6,451원</span></td></tr>
+            <tr><th scope="row">1년 차 총유지비<br>(본체+1겨울)</th><td>89,286원<br><span class="s2">소비자원 기준 84,351원</span></td></tr>
+            <tr><th scope="row">2년 총유지비<br>(본체+2겨울)</th><td>98,673원</td></tr>
+            <tr><th scope="row">3년 총유지비<br>(본체+3겨울)</th><td>109,059원</td></tr>
+            <tr><th scope="row">필터 유지비</th><td>없음 (필터 없음)<br><span class="s2">UV-C 램프 교체 주기 미확인</span></td></tr>
+            <tr><th scope="row">세척·건조</th><td>물통·수조 분리 세척 · 상부 급수<br><span class="s2">전원 코드 일체형이라 본체 세척은 불편(후기)</span></td></tr>
+            <tr><th scope="row">소음</th><td>32dB (1단계, 제조사)<br><span class="s2">최대 ≤38dB(A)</span></td></tr>
+            <tr><th scope="row">증기·분무 온도</th><td>상온 안개 (초음파)<br><span class="s2">소비자원 초음파 4종 24~25℃</span></td></tr>
+            <tr><th scope="row">위생 (세균 방출)</th><td>UV-C 99.9% (제조사 시험) · 물통 세균 관리 필요(소비자원)</td></tr>
+            <tr><th scope="row">편의 기능</th><td>Mi Home 앱(예약·습도 설정·1~3단계) · 자동 모드<br><span class="s2">상부 급수 · 수위 표시창 · 360° 듀얼 미스트 · 아로마</span></td></tr>
+            <tr><th scope="row">안전</th><td>물 부족·분리 시 자동 꺼짐 · 과습 보호<br><span class="s2">습도 85% 이상 시 자동 전환·30분 지속 시 꺼짐(앱 자동 모드)</span></td></tr>
+            <tr><th scope="row">인증</th><td>안전확인 HU072278-22020C<br>적합등록 R-R-Dee-MJJSQ05DY</td></tr>
+            <tr><th scope="row">후기</th><td>약 3,030건 · 4.9<br><span class="s2">로우차트 12-15 기준</span></td></tr>
+            </tbody></table>
+          </div>
+      </div>
+    </details>
+  </section>
 
   <section class="sec">
     <h2>핵심 질문 6개 — 숫자로 바로 답</h2>
@@ -282,44 +502,10 @@
       </table>
     </div>
   </section>
-
-  <section class="sec">
-    <h2>가습기 4종 실생활 비교표 — 조지루시 · 에어메이드 · LG 퓨리케어 · 샤오미</h2>
-    <p class="cap">가격 2026-12-22~24 확인 쿠팡 판매가 · 전기는 2026년 4분기 주택용 저압(월 250kWh 가정, 2단계 257.6원/kWh, 하루 8시간 × 30일) · 시험값은 한국소비자원 가습기 13종 품질비교(2025-10-30) · 소비전력·용량은 제조사 공식 페이지(LG전자·Xiaomi·조지루시코리아·에어메이드) 표기</p>
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>항목</th><th class="num">조지루시 EE-DCH35K 3.1L</th><th class="num">에어메이드 AMH-9002</th><th class="num">LG 퓨리케어 HW500DAS</th><th class="num">샤오미 스마트 가습기 2</th></tr></thead>
-        <tbody>
-          <tr class="hi"><td>쿠팡 판매가</td><td class="num">256,390원<br><span style="font-weight:400">정가 289,000원 · 11%</span></td><td class="num">149,000원<br><span style="font-weight:400">소비자가 279,000원 · 약 47%</span></td><td class="num">299,000원<br><span style="font-weight:400">정가 399,000원 · 약 25%</span></td><td class="num">77,900원<br><span style="font-weight:400">정가 82,000원 · 약 5%</span></td></tr>
-          <tr><td>가습 방식</td><td class="num">가열식 (99℃ 수증기)</td><td class="num">복합식 (80℃ 가열 살균 + 초음파)</td><td class="num">자연기화식 (미세수분)</td><td class="num">초음파식 (UV-C 살균)</td></tr>
-          <tr class="hi"><td>물통 용량</td><td class="num">3.1L (일체형 수조)</td><td class="num">9.0L</td><td class="num">5.0L</td><td class="num">4.5L</td></tr>
-          <tr><td>최대 가습량</td><td class="num">370cc/h</td><td class="num">457~500ml/h<br><span style="font-weight:400">소비자원 실측 · 제조사 최대 500~580cc/h</span></td><td class="num">505cc/h</td><td class="num">350mL/h</td></tr>
-          <tr class="hi"><td>연속 가습시간 (계산)</td><td class="num">약 8시간 (최대 출력)<br><span style="font-weight:400">약 모드 최대 24시간</span></td><td class="num">약 18시간 (500ml/h 기준)<br><span style="font-weight:400">최소 모드 최대 52시간</span></td><td class="num">약 10시간 (505cc/h 기준)<br><span style="font-weight:400">5L ÷ 505cc/h = 9.9시간</span></td><td class="num">약 13시간 (350mL/h 기준)<br><span style="font-weight:400">1단계 최대 32시간</span></td></tr>
-          <tr><td>사용 면적</td><td class="num">17㎡ (5평)</td><td class="num">제조사 60㎡ (18평)<br><span style="font-weight:400">소비자원 환산 32.3~35.2㎡ (10~11평)</span></td><td class="num">35㎡ (10.6평)</td><td class="num">제조사 면적 표기 없음<br><span style="font-weight:400">최대 350mL/h</span></td></tr>
-          <tr class="hi"><td>소비전력</td><td class="num">680W</td><td class="num">일반 20~35W<br><span style="font-weight:400">가열·터보 110~180W</span></td><td class="num">14W (7~14W)</td><td class="num">28W</td></tr>
-          <tr><td>하루 8시간 월 전기요금</td><td class="num">42,040원 (680W 정격)<br><span style="font-weight:400">163.2kWh · 2단계 257.6원/kWh</span></td><td class="num">10,417원 (소비자원 실측 1,348Wh)<br><span style="font-weight:400">가열·터보 180W 11,128원 · 일반 35W 2,164원</span></td><td class="num">866원 (14W)<br><span style="font-weight:400">3.36kWh · 공식 안내 약 700원(214.6원/kWh)</span></td><td class="num">1,731원 (28W)<br><span style="font-weight:400">6.72kWh · 최대 출력 기준</span></td></tr>
-          <tr class="hi"><td>겨울 6개월 전기요금<br>(하루 8시간)</td><td class="num">252,242원<br><span style="font-weight:400">소비자원 기준 156,672원</span></td><td class="num">62,504원<br><span style="font-weight:400">소비자원 기준 38,820원</span></td><td class="num">5,193원<br><span style="font-weight:400">소비자원 기준 3,226원</span></td><td class="num">10,386원<br><span style="font-weight:400">소비자원 기준 6,451원</span></td></tr>
-          <tr><td>1년 차 총유지비<br>(본체+1겨울)</td><td class="num">508,632원<br><span style="font-weight:400">소비자원 기준 413,062원</span></td><td class="num">211,504원<br><span style="font-weight:400">소비자원 기준 187,820원</span></td><td class="num">304,193원<br><span style="font-weight:400">수분디스크 교체 없이 · 매년 교체 시 393,493원</span></td><td class="num">89,286원<br><span style="font-weight:400">소비자원 기준 84,351원</span></td></tr>
-          <tr class="hi"><td>2년 총유지비<br>(본체+2겨울)</td><td class="num">760,874원</td><td class="num">274,008원</td><td class="num">309,386원<br><span style="font-weight:400">수분디스크 매년 교체 시 487,986원</span></td><td class="num">98,673원</td></tr>
-          <tr><td>3년 총유지비<br>(본체+3겨울)</td><td class="num">1,013,116원</td><td class="num">336,512원</td><td class="num">314,580원<br><span style="font-weight:400">수분디스크 매년 교체 시 582,479원</span></td><td class="num">109,059원</td></tr>
-          <tr class="hi"><td>필터 유지비</td><td class="num">없음 (필터 없음)</td><td class="num">없음 (필터 없음)</td><td class="num">수분디스크 ADQ73794001 89,300원<br><span style="font-weight:400">물세척 가능 · 교체 주기 미표기 · 큰먼지필터 MDJ63687601 6,900원</span></td><td class="num">없음 (필터 없음)<br><span style="font-weight:400">UV-C 램프 교체 주기 미확인</span></td></tr>
-          <tr><td>세척·건조</td><td class="num">구연산 30g 자동 세척 (1시간 30분)<br><span style="font-weight:400">내솥 분리 안 됨 · 뚜껑 분리</span></td><td class="num">3단계 분리 세척 · 전용 솔<br><span style="font-weight:400">열풍 자동 건조 (약 90분)</span></td><td class="num">오토브러시 자동청소 (20분)<br><span style="font-weight:400">주 1회 수조·수분디스크 청소 · 월 1회 분해 청소 · 큰먼지필터 주 1회 청소</span></td><td class="num">물통·수조 분리 세척 · 상부 급수<br><span style="font-weight:400">전원 코드 일체형이라 본체 세척은 불편(후기)</span></td></tr>
-          <tr class="hi"><td>소음</td><td class="num">소비자원 시험값 없음<br><span style="font-weight:400">가열식 3종 시험: 39~43dB, 끓을 때 52~55dB</span></td><td class="num">38dB (소비자원)</td><td class="num">제조사 dB 표기 없음<br><span style="font-weight:400">소비자원 기화식 3종 시험: 46~62dB</span></td><td class="num">32dB (1단계, 제조사)<br><span style="font-weight:400">최대 ≤38dB(A)</span></td></tr>
-          <tr><td>증기·분무 온도</td><td class="num">99℃ (가열식 기준)</td><td class="num">49℃ (소비자원) · 최대 55℃</td><td class="num">증기 없음 (미세수분)<br><span style="font-weight:400">소비자원 기화식 3종 23~26℃</span></td><td class="num">상온 안개 (초음파)<br><span style="font-weight:400">소비자원 초음파 4종 24~25℃</span></td></tr>
-          <tr class="hi"><td>위생 (세균 방출)</td><td class="num">100℃ 이상 끓여 방출 가능성 현저히 낮음</td><td class="num">80℃ 가열 살균 모드 · 저온(60℃ 미만)·초음파만 쓸 땐 가능성 있음</td><td class="num">LG 설명: 미세수분 입자가 세균보다 작아 세균이 올라탈 수 없는 구조 · 물세척 디스크 관리 필요</td><td class="num">UV-C 99.9% (제조사 시험) · 물통 세균 관리 필요(소비자원)</td></tr>
-          <tr><td>편의 기능</td><td class="num">타이머(1·2·4·6·8h) · 버튼 잠금 · 상부 급수<br><span style="font-weight:400">습도 조절·표시 · 분무량 6단계</span></td><td class="num">리모컨(습도센서) · 습도 5% 설정 · AI 자동<br><span style="font-weight:400">Wi-Fi 앱 · 무드등 · 물 부족 감지</span></td><td class="num">자동/강/중/약/취침 · 자동 습도 조절 · 습도 표시<br><span style="font-weight:400">꺼짐 예약 2/4/8h · 차일드락 · 무드 라이트 · 앱 없음</span></td><td class="num">Mi Home 앱(예약·습도 설정·1~3단계) · 자동 모드<br><span style="font-weight:400">상부 급수 · 수위 표시창 · 360° 듀얼 미스트 · 아로마</span></td></tr>
-          <tr class="hi"><td>안전</td><td class="num">이중 잠금 뚜껑 · 전도 시 전원 차단 · 어린이 잠금</td><td class="num">전도 잠금 표기 미확인</td><td class="num">차일드락 · 물없음 표시<br><span style="font-weight:400">뜨거운 증기 없음</span></td><td class="num">물 부족·분리 시 자동 꺼짐 · 과습 보호<br><span style="font-weight:400">습도 85% 이상 시 자동 전환·30분 지속 시 꺼짐(앱 자동 모드)</span></td></tr>
-          <tr><td>인증</td><td class="num">JU071608-21001<br>R-R-ZJR-EE-DCH35K</td><td class="num">SU072082-24002<br>R-R-Tw7-AMH-9902UV</td><td class="num">안전확인 SM07044-13001<br>적합등록 MSIP-REM-LGE-LAW-A049SV</td><td class="num">안전확인 HU072278-22020C<br>적합등록 R-R-Dee-MJJSQ05DY</td></tr>
-          <tr class="hi"><td>후기</td><td class="num">575건 · 평점 5.0<br><span style="font-weight:400">에누리 397건 · 4.9</span></td><td class="num">692건 · 4.8</td><td class="num">다나와 2,586건 · 4.8<br><span style="font-weight:400">LG 공식몰 4.9(1,921건) · 쿠팡 후기 수 미확인</span></td><td class="num">약 3,030건 · 4.9<br><span style="font-weight:400">로우차트 12-15 기준</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="cap">하루 8시간 기준으로 조지루시는 680W 정격 163.2kWh(월 42,040원), 에어메이드는 소비자원 실측 1,348Wh(월 10,417원), LG 퓨리케어는 14W 3.36kWh(월 866원), 샤오미는 28W 6.72kWh(월 1,731원)입니다. 겨울 6개월/년 기준 1년 차 총유지비는 샤오미 89,286원, 에어메이드 211,504원, LG 퓨리케어 304,193원, 조지루시 508,632원입니다. 에어메이드 60㎡는 제조사 표기이고 소비자원 환산은 32.3~35.2㎡이며, 샤오미는 제조사 사용면적 표기가 없어 최대 가습량(350mL/h)만 적었습니다. LG 퓨리케어의 수분디스크(89,300원)와 큰먼지필터(6,900원)는 물로 씻어 쓰는 부품이고 교체 주기가 공식 표기돼 있지 않아, 교체 없이 물세척만 하는 기준으로 총유지비를 계산했습니다(매년 수분디스크 교체 시 1년 차 393,493원).</p>
-    <p class="srcs"><b>공식 출처 · 확인일 2026-12-24</b> — <a href="https://www.kca.go.kr/home/sub.do?menukey=4002&amp;mode=view&amp;no=1003943880" target="_blank" rel="noopener">한국소비자원 보도자료 「가습기 13개 제품 비교정보 제공」(2025-10-30)</a> · <a href="https://zojirushi.co.kr/product/%EC%A1%B0%EC%A7%80%EB%A3%A8%EC%8B%9C-%EA%B0%80%EC%97%B4%EC%8B%9D-%EA%B0%80%EC%8A%B5%EA%B8%B0-31l-eedch35k/105/" target="_blank" rel="noopener">조지루시코리아 공식 제품 페이지 EE-DCH35K(소비자가 289,000원)</a> · <a href="https://airmade.co.kr/product/999%EC%82%B4%EA%B7%A0%EA%B0%80%EC%8A%B5-%EC%9E%90%EB%8F%99-%EC%97%B4%ED%92%8D-%EA%B1%B4%EC%A1%B0-%EC%97%90%EC%96%B4%EB%A9%94%EC%9D%B4%EB%93%9C-%EA%B0%80%EC%97%B4-%EC%82%B4%EA%B7%A0-9l-%EB%B3%B5%ED%95%A9%EC%8B%9D-%EA%B0%80%EC%8A%B5%EA%B8%B0-%EC%95%84%EC%BF%A0%EC%95%84%EB%A7%88%EB%A6%B0-9002/237/category/1/display/2/" target="_blank" rel="noopener">에어메이드 공식몰 아쿠아마린 9002</a> · <a href="https://www.lge.co.kr/product/humidifiers/hw500das-akor1" target="_blank" rel="noopener">LG전자 공식 제품 페이지 HW500DAS(자연기화식·5L·505cc·14W·35㎡·KC SM07044-13001·MSIP-REM-LGE-LAW-A049SV)</a> · <a href="https://www.lge.co.kr/product/care-accessories/humidifier-airwasher/ADQ73794001" target="_blank" rel="noopener">LG전자 공식 소모품 가습기 수분디스크 ADQ73794001(89,300원·할인 전 94,100원)</a> · <a href="https://www.lge.co.kr/product/care-accessories/humidifier-airwasher/MDJ63687601" target="_blank" rel="noopener">LG전자 공식 소모품 가습기 큰먼지필터 MDJ63687601(6,900원·쿠폰가 6,500원)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-humidifier-2/" target="_blank" rel="noopener">Xiaomi 대한민국 공식 제품 페이지 스마트 가습기 2(UV-C 99.9%·4.5L·350mL/h·32dB·32시간)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-humidifier-2/specs/" target="_blank" rel="noopener">Xiaomi 공식 사양 페이지 MJJSQ05DY(28W·4.5L·1.57kg·Φ190×335mm·KC R-R-Dee-MJJSQ05DY·HU072278-22020C)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU072278-22020C" target="_blank" rel="noopener">제품안전정보센터 안전확인 HU072278-22020C(MJJSQ05DY·적합)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=SM07044-13001" target="_blank" rel="noopener">제품안전정보센터 안전확인 SM07044-13001(LG 가습기·적합)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-Dee-MJJSQ05DY" target="_blank" rel="noopener">국립전파연구원 적합성평가 R-R-Dee-MJJSQ05DY</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=MSIP-REM-LGE-LAW-A049SV" target="_blank" rel="noopener">국립전파연구원 적합등록 MSIP-REM-LGE-LAW-A049SV</a> · <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a></p>
-  </section>
-
-  <section class="sec datacard">
+  <section class="sec datacard" id="datacard">
     <h2>HH-FUN 비교 분석 데이터 카드</h2>
+    <details class="fold">
+      <summary>데이터 카드 8줄 — 출처·계산 방식 보기 (공식 확인·계산값·미확인)</summary>
     <p class="cap">2026-12-22~24 확인 · 이 페이지 수치의 출처와 계산 방식을 8줄로 정리했습니다</p>
     <div class="tbl-wrap datacard">
       <table>
@@ -336,86 +522,84 @@
         </tbody>
       </table>
     </div>
+    </details>
   </section>
-
   <section class="sec">
     <h2>하루 8시간 월 전기요금 — 방식별 정격과 소비자원 실측</h2>
     <p class="cap">정격 소비전력 × 사용시간 × 30일을 월 250kWh에 더해 한전 2026년 4분기 주택용 저압 2단계 257.6원/kWh 적용 · 에어메이드 실측은 한국소비자원 8시간 1,348Wh(약 168W) 기준 · 24시간 행은 조지루시가 400kWh를 넘어 실제로는 3단계가 섞입니다</p>
-    <div class="tbl-wrap">
+        <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>하루 사용</th><th class="num">조지루시 680W<br>(정격)</th><th class="num">에어메이드 실측<br>(1,348Wh/8h)</th><th class="num">LG 퓨리케어<br>(14W)</th><th class="num">샤오미<br>(28W)</th></tr></thead>
+        <thead><tr><th>하루 사용</th><th class="num">월 전기요금 — 조지루시 680W (정격) · 에어메이드 실측 (1,348Wh/8h) · LG 퓨리케어 (14W) · 샤오미 (28W)</th></tr></thead>
         <tbody>
-          <tr><td>4시간</td><td class="num">21,020원</td><td class="num">5,209원</td><td class="num">433원</td><td class="num">866원</td></tr>
-          <tr class="hi"><td>8시간</td><td class="num">42,040원</td><td class="num">10,417원</td><td class="num">866원</td><td class="num">1,731원</td></tr>
-          <tr><td>12시간</td><td class="num">63,060원</td><td class="num">15,626원</td><td class="num">1,298원</td><td class="num">2,597원</td></tr>
-          <tr><td>24시간</td><td class="num">126,121원</td><td class="num">31,252원</td><td class="num">2,597원</td><td class="num">5,193원</td></tr>
+          <tr><td>4시간</td><td class="num">21,020원 · 5,209원 · 433원 · 866원</td></tr>
+          <tr class="hi"><td>8시간</td><td class="num"><b>42,040원 · 10,417원 · 866원 · 1,731원</b></td></tr>
+          <tr><td>12시간</td><td class="num">63,060원 · 15,626원 · 1,298원 · 2,597원</td></tr>
+          <tr><td>24시간</td><td class="num">126,121원 · 31,252원 · 2,597원 · 5,193원</td></tr>
         </tbody>
       </table>
     </div>
+    <details class="fold">
+      <summary>전기요금 상세 — 가열·터보 180W, 일반 35W, 소비자원 실측, 누진 1·2·3단계 보기</summary>
     <p class="cap">에어메이드를 가열·터보 정격 180W로 8시간 쓰면 월 11,128원(4시간 5,564원·12시간 16,692원·24시간 33,385원), 일반 35W면 월 2,164원(4시간 1,082원·12시간 3,246원·24시간 6,492원)입니다. 조지루시 680W 정격은 상한입니다. 한국소비자원이 시험한 다른 가열식 3종(한일·르젠·스테나)의 8시간 실측은 2,526~3,162Wh로, 정격 680W로 8시간 쓴 5,440Wh의 46~58% 수준이었습니다(월 19,521~24,436원). 조지루시 EE-DCH35K는 소비자원 시험 대상이 아니어서 실측값은 없습니다. 월 250kWh 가정에 조지루시 8시간(163.2kWh)을 더하면 413.2kWh로 400kWh를 넘어, 초과분 13.2kWh는 3단계 362.1원이 적용돼 약 43,420원이 됩니다(400kWh 초과 달에는 기본요금도 1,600원→7,300원, 세금·기금 포함 6,424원 상승). LG 퓨리케어는 공식 페이지에서 14W·하루 8시간·2구간 214.6원/kWh 단순 추정으로 월 약 700원이라고 안내합니다.</p>
-    <div class="tbl-wrap">
+        <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>누진 구간</th><th class="num">1kWh 실부담</th><th class="num">조지루시<br>(163.2kWh)</th><th class="num">에어메이드 실측<br>(40.44kWh)</th><th class="num">LG 퓨리케어<br>(3.36kWh)</th><th class="num">샤오미<br>(6.72kWh)</th><th>이미 그 구간을 쓰는 집</th></tr></thead>
+        <thead><tr><th>누진 구간 · 1kWh 실부담 (이미 그 구간을 쓰는 집)</th><th class="num">하루 8시간 월 요금 — 조지루시 (163.2kWh) · 에어메이드 실측 (40.44kWh) · LG 퓨리케어 (3.36kWh) · 샤오미 (6.72kWh)</th></tr></thead>
         <tbody>
-          <tr><td>1단계</td><td class="num">151.0원</td><td class="num">24,643원</td><td class="num">6,106원</td><td class="num">507원</td><td class="num">1,015원</td><td>월 200kWh 이하</td></tr>
-          <tr class="hi"><td>2단계</td><td class="num">257.6원</td><td class="num">42,040원</td><td class="num">10,417원</td><td class="num">866원</td><td class="num">1,731원</td><td>월 200~400kWh</td></tr>
-          <tr><td>3단계</td><td class="num">362.1원</td><td class="num">59,095원</td><td class="num">14,643원</td><td class="num">1,217원</td><td class="num">2,433원</td><td>월 400kWh 초과</td></tr>
+          <tr><td>1단계 · 151.0원 (월 200kWh 이하)</td><td class="num">24,643원 · 6,106원 · 507원 · 1,015원</td></tr>
+          <tr class="hi"><td>2단계 · 257.6원 (월 200~400kWh)</td><td class="num"><b>42,040원 · 10,417원 · 866원 · 1,731원</b></td></tr>
+          <tr><td>3단계 · 362.1원 (월 400kWh 초과)</td><td class="num">59,095원 · 14,643원 · 1,217원 · 2,433원</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">한국전력 주택용 전력(저압) 2026년 4분기 · 1kWh 실부담에 기후환경 9.0원·연료비조정 5.0원·부가세 10%·기금 2.7% 포함 · 하루 8시간 × 30일 기준 · 에어메이드 가열·터보 180W는 1단계 6,523원·2단계 11,128원·3단계 15,643원</p>
+    </details>
   </section>
-
   <section class="sec">
     <h2>1년·2년·3년 총유지비 — 겨울 6개월/년 사용 기준</h2>
     <p class="cap">본체값 + 겨울 6개월(180일) 전기요금 × 연수 · 하루 8시간 · 한전 주택용 저압 2026년 4분기 2단계 257.6원/kWh · 조지루시 680W 정격, 에어메이드 소비자원 실측 1,348Wh/8h, LG 14W, 샤오미 28W 기준 · 괄호는 소비자원 기준(1kWh 160원) · 월 30일 × 6개월 = 180일/년 기준 · 필터 유지비: 조지루시·에어메이드·샤오미 0원, LG는 물세척 수분디스크 교체 없이(매년 교체 시 아래 표)</p>
-    <div class="tbl-wrap">
+        <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>제품</th><th class="num">본체값</th><th class="num">1년 차<br>(본체+1겨울)</th><th class="num">2년<br>(본체+2겨울)</th><th class="num">3년<br>(본체+3겨울)</th></tr></thead>
+        <thead><tr><th>제품 · 본체값</th><th class="num">1년 차 · 2년 · 3년 총유지비 (겨울 6개월·하루 8시간)</th></tr></thead>
         <tbody>
-          <tr><td>샤오미 스마트 가습기 2 (4.5L·28W)</td><td class="num">77,900원</td><td class="num">89,286원<br><span style="font-weight:400">(84,351원)</span></td><td class="num">98,673원<br><span style="font-weight:400">(90,802원)</span></td><td class="num">109,059원<br><span style="font-weight:400">(97,254원)</span></td></tr>
-          <tr class="hi"><td>에어메이드 AMH-9002 (9L·실측 1,348Wh)</td><td class="num">149,000원</td><td class="num">211,504원<br><span style="font-weight:400">(187,820원)</span></td><td class="num">274,008원<br><span style="font-weight:400">(226,640원)</span></td><td class="num">336,512원<br><span style="font-weight:400">(265,460원)</span></td></tr>
-          <tr><td>LG 퓨리케어 HW500DAS (5L·14W)</td><td class="num">299,000원</td><td class="num">304,193원<br><span style="font-weight:400">(302,226원)</span></td><td class="num">309,386원<br><span style="font-weight:400">(305,452원)</span></td><td class="num">314,580원<br><span style="font-weight:400">(308,677원)</span></td></tr>
-          <tr class="hi"><td>조지루시 EE-DCH35K (3.1L·680W)</td><td class="num">256,390원</td><td class="num">508,632원<br><span style="font-weight:400">(413,062원)</span></td><td class="num">760,874원<br><span style="font-weight:400">(569,734원)</span></td><td class="num">1,013,116원<br><span style="font-weight:400">(726,406원)</span></td></tr>
+          <tr><td>샤오미 스마트 가습기 2<br><span style="font-weight:400">4.5L·28W · 본체 77,900원</span></td><td class="num"><b>1년 차 89,286원 (84,351원)</b><br>2년 98,673원 (90,802원) · 3년 109,059원 (97,254원)</td></tr>
+          <tr class="hi"><td>에어메이드 AMH-9002<br><span style="font-weight:400">9L·실측 1,348Wh · 본체 149,000원</span></td><td class="num"><b>1년 차 211,504원 (187,820원)</b><br>2년 274,008원 (226,640원) · 3년 336,512원 (265,460원)</td></tr>
+          <tr><td>LG 퓨리케어 HW500DAS<br><span style="font-weight:400">5L·14W · 본체 299,000원</span></td><td class="num"><b>1년 차 304,193원 (302,226원)</b><br>2년 309,386원 (305,452원) · 3년 314,580원 (308,677원)</td></tr>
+          <tr class="hi"><td>조지루시 EE-DCH35K<br><span style="font-weight:400">3.1L·680W · 본체 256,390원</span></td><td class="num"><b>1년 차 508,632원 (413,062원)</b><br>2년 760,874원 (569,734원) · 3년 1,013,116원 (726,406원)</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">본체값이 가장 싼 샤오미(77,900원)는 전기요금도 월 1,731원으로 낮아 1년 차 89,286원, 2년 98,673원, 3년 109,059원으로 가장 저렴합니다. 에어메이드(149,000원)는 2년 274,008원·3년 336,512원, LG 퓨리케어(299,000원)는 전기요금이 월 866원에 불과해 3년 314,580원으로 에어메이드보다 3년 뒤 21,932원 싸지지만, 수분디스크를 매년 바꾸면 2년 487,986원·3년 582,479원으로 에어메이드보다 비싸집니다. 조지루시는 1년 차 508,632원·2년 760,874원·3년 1,013,116원입니다.</p>
-    <div class="tbl-wrap">
+    <details class="fold">
+      <summary>LG 퓨리케어 수분디스크 교체 시나리오별 총유지비 보기 (물세척·매년·2년마다)</summary>
+        <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>LG 퓨리케어 HW500DAS 필터 시나리오</th><th class="num">1년 차</th><th class="num">2년</th><th class="num">3년</th></tr></thead>
+        <thead><tr><th>LG 퓨리케어 HW500DAS 필터 시나리오</th><th class="num">1년 차 · 2년 · 3년</th></tr></thead>
         <tbody>
-          <tr><td>수분디스크 교체 없이 물세척만</td><td class="num">304,193원</td><td class="num">309,386원</td><td class="num">314,580원</td></tr>
-          <tr class="hi"><td>수분디스크를 매년 교체 (89,300원)</td><td class="num">393,493원</td><td class="num">487,986원</td><td class="num">582,479원</td></tr>
-          <tr><td>수분디스크를 2년마다 교체</td><td class="num">304,193원</td><td class="num">398,686원</td><td class="num">403,879원</td></tr>
+          <tr><td>수분디스크 교체 없이 물세척만</td><td class="num">1년 차 304,193원 · 2년 309,386원 · 3년 314,580원</td></tr>
+          <tr class="hi"><td>수분디스크를 매년 교체 (89,300원)</td><td class="num">1년 차 393,493원 · 2년 487,986원 · 3년 582,479원</td></tr>
+          <tr><td>수분디스크를 2년마다 교체</td><td class="num">1년 차 304,193원 · 2년 398,686원 · 3년 403,879원</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">수분디스크 ADQ73794001은 LG 공식몰 89,300원(할인 전 94,100원·쿠폰가 84,800원), 큰먼지필터 MDJ63687601은 6,900원(쿠폰가 6,500원)입니다. LG 공식 안내는 수조·수분디스크 주 1회 청소, 수분디스크 월 1회 분해 청소, 큰먼지필터 주 1회 청소이고 교체 주기(개월)는 표기돼 있지 않습니다. 공식몰 리뷰 수분디스크 24건·4.6, 큰먼지필터 40건·4.9입니다.</p>
-  </section>
-
-  <section class="sec">
-    <details>
-      <summary style="cursor:pointer;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:12px;padding:11px 14px;font-size:14px;font-weight:800;color:var(--accent);letter-spacing:-.3px;line-height:1.45">사계절 12개월 내내 쓰는 경우 총유지비 보기 (참고)</summary>
-      <div style="margin-top:10px">
-    <h2>사계절 12개월/년 사용 기준 1년·2년 총유지비 (참고)</h2>
-    <p class="cap">본체값 + 12개월(월 30일 × 12개월 = 360일) 전기요금 × 연수 · 하루 8시간 · 한전 주택용 저압 2026년 4분기 2단계 257.6원/kWh · 조지루시 680W 정격, 에어메이드 소비자원 실측 1,348Wh/8h, LG 14W, 샤오미 28W 기준 · 괄호는 소비자원 기준(1kWh 160원) · 필터 유지비는 조지루시·에어메이드·샤오미 0원, LG는 물세척(교체 없음) · 겨울 6개월/년 기준 2년(360일)과 사계절 12개월/년 기준 1년(360일)은 사용일이 같아 총액이 같습니다</p>
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>제품</th><th class="num">연 전기요금<br>(12개월·360일)</th><th class="num">1년 총액<br>(본체+12개월)</th><th class="num">2년 총액<br>(본체+24개월)</th></tr></thead>
-        <tbody>
-          <tr><td>샤오미 스마트 가습기 2 (4.5L·28W)</td><td class="num">20,773원<br><span style="font-weight:400">(12,902원)</span></td><td class="num">98,673원<br><span style="font-weight:400">(90,802원)</span></td><td class="num">119,446원<br><span style="font-weight:400">(103,705원)</span></td></tr>
-          <tr class="hi"><td>에어메이드 AMH-9002 (9L·실측 1,348Wh)</td><td class="num">125,008원<br><span style="font-weight:400">(77,640원)</span></td><td class="num">274,008원<br><span style="font-weight:400">(226,640원)</span></td><td class="num">399,016원<br><span style="font-weight:400">(304,280원)</span></td></tr>
-          <tr><td>LG 퓨리케어 HW500DAS (5L·14W)</td><td class="num">10,386원<br><span style="font-weight:400">(6,451원)</span></td><td class="num">309,386원<br><span style="font-weight:400">(305,451원)</span></td><td class="num">319,773원<br><span style="font-weight:400">(311,902원)</span></td></tr>
-          <tr class="hi"><td>조지루시 EE-DCH35K (3.1L·680W)</td><td class="num">504,484원<br><span style="font-weight:400">(313,344원)</span></td><td class="num">760,874원<br><span style="font-weight:400">(569,734원)</span></td><td class="num">1,265,358원<br><span style="font-weight:400">(883,078원)</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="cap">사계절 내내 하루 8시간 켜는 집은 1년 전기요금이 샤오미 20,773원, 에어메이드 125,008원, LG 퓨리케어 10,386원, 조지루시 504,484원입니다. 가장 비싼 조지루시와 가장 싼 LG 퓨리케어는 1년 전기요금만 494,098원 차이입니다. 매일 8시간 사용 기준이고, 실제 요금은 습도 조절로 가열이 켜졌다 꺼지는 시간에 따라 달라집니다(조지루시 정격 680W는 상한).</p>
+    </details>
+    <details class="fold">
+      <summary>사계절 12개월 내내 쓰는 경우 총유지비 보기 (참고)</summary>
+      <p class="cap">본체값 + 12개월(월 30일 × 12개월 = 360일) 전기요금 × 연수 · 하루 8시간 · 한전 주택용 저압 2026년 4분기 2단계 257.6원/kWh · 조지루시 680W 정격, 에어메이드 소비자원 실측 1,348Wh/8h, LG 14W, 샤오미 28W 기준 · 괄호는 소비자원 기준(1kWh 160원) · 필터 유지비는 조지루시·에어메이드·샤오미 0원, LG는 물세척(교체 없음) · 겨울 6개월/년 기준 2년(360일)과 사계절 12개월/년 기준 1년(360일)은 사용일이 같아 총액이 같습니다</p>
+      <div class="tbl-wrap fit">
+        <table>
+          <thead><tr><th>제품</th><th class="num">연 전기요금(12개월·360일) · 1년 총액(본체+12개월) · 2년 총액(본체+24개월)</th></tr></thead>
+          <tbody>
+          <tr><td>샤오미 스마트 가습기 2 (4.5L·28W)</td><td class="num">연 전기요금 20,773원 (12,902원)<br>1년 총액 98,673원 (90,802원) · 2년 총액 119,446원 (103,705원)</td></tr>
+          <tr class="hi"><td>에어메이드 AMH-9002 (9L·실측 1,348Wh)</td><td class="num">연 전기요금 125,008원 (77,640원)<br>1년 총액 274,008원 (226,640원) · 2년 총액 399,016원 (304,280원)</td></tr>
+          <tr><td>LG 퓨리케어 HW500DAS (5L·14W)</td><td class="num">연 전기요금 10,386원 (6,451원)<br>1년 총액 309,386원 (305,451원) · 2년 총액 319,773원 (311,902원)</td></tr>
+          <tr class="hi"><td>조지루시 EE-DCH35K (3.1L·680W)</td><td class="num">연 전기요금 504,484원 (313,344원)<br>1년 총액 760,874원 (569,734원) · 2년 총액 1,265,358원 (883,078원)</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p class="cap">사계절 내내 하루 8시간 켜는 집은 1년 전기요금이 샤오미 20,773원, 에어메이드 125,008원, LG 퓨리케어 10,386원, 조지루시 504,484원입니다. 가장 비싼 조지루시와 가장 싼 LG 퓨리케어는 1년 전기요금만 494,098원 차이입니다. 매일 8시간 사용 기준이고, 실제 요금은 습도 조절로 가열이 켜졌다 꺼지는 시간에 따라 달라집니다(조지루시 정격 680W는 상한).</p>
     </details>
   </section>
-
   <section class="whybox">
     <h2><span class="ico">📋</span>선정 기준 · 탈락한 제품과 이유</h2>
     <ul>
@@ -433,7 +617,6 @@
       <li><b>제외</b> — 정수 복합식(LG 하이드로에센셜 HY505RWLAH 70만 원대·하이드로타워 120만 원대)·공기청정 겸용(다이슨 PH05·PH2 85만~120만 원대)·발뮤다 레인(90만 원대)·벤타 LW45(80만 원대)는 가격대가 달라 뺐습니다.</li>
     </ul>
   </section>
-
   <section class="whybox">
     <h2><span class="ico">🧭</span>이럴 땐 이 제품</h2>
     <ul>
@@ -446,35 +629,38 @@
       <li><b>하루 24시간 계속 가습</b> — 조지루시 24시간은 489.6kWh로 월 126,121원(누진 반영 161,609원)까지 오릅니다. 계속 켤 방이라면 LG 퓨리케어(월 2,597원)·샤오미(월 5,193원)·에어메이드(월 31,252원)가 맞습니다.</li>
     </ul>
   </section>
-
   <section class="sec">
     <h2>한국소비자원 가습기 13종 시험 — 방식별 숫자</h2>
+    <details class="fold">
+      <summary>가습기 13개 제품 시험값 표 보기 (가습량·소음·증기 온도·8시간 전력·연 유지비)</summary>
     <p class="cap">한국소비자원 「가습기 13개 제품 비교정보 제공」 2025-10-30 · 가격은 2025년 4월 온라인 구입가 · 연 유지비는 하루 8시간·6개월·1kWh 160원 기준 · 음향파워레벨 · 이 4종 중에서는 에어메이드 AMH-9002만 시험 대상이고, 조지루시 EE-DCH35K·LG 퓨리케어 HW500DAS·샤오미 스마트 가습기 2(MJJSQ05DY)는 없습니다(샤오미는 기화식 구모델 CJSJSQ02XYKR이 시험 대상)</p>
-    <div class="tbl-wrap">
+        <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>방식</th><th>모델</th><th class="num">1시간 가습량</th><th class="num">소음</th><th class="num">증기 온도</th><th class="num">8시간 전력</th><th class="num">연 유지비</th></tr></thead>
+        <thead><tr><th>방식 · 모델 (물통 용량)</th><th class="num">1시간 가습량 · 소음 · 증기 온도 · 8시간 전력 · 연 유지비</th></tr></thead>
         <tbody>
-          <tr><td>가열</td><td>한일 GHSP-3300RR (3.5L)</td><td class="num">450ml</td><td class="num">43(55)dB</td><td class="num">99℃</td><td class="num">3,046Wh</td><td class="num">87,730원</td></tr>
-          <tr><td>가열</td><td>르젠 LZHD-H85 (4.0L)</td><td class="num">499ml</td><td class="num">39(52)dB</td><td class="num">99℃</td><td class="num">3,162Wh</td><td class="num">91,070원</td></tr>
-          <tr><td>가열</td><td>스테나 STN100A (5.0L)</td><td class="num">338~415ml</td><td class="num">40(55)dB</td><td class="num">99℃</td><td class="num">2,526Wh</td><td class="num">72,750원</td></tr>
-          <tr class="hi"><td>복합</td><td>에어메이드 AMH-9002 (9.0L)</td><td class="num">457~500ml</td><td class="num">38dB</td><td class="num">49℃</td><td class="num">1,348Wh</td><td class="num">38,820원</td></tr>
-          <tr><td>복합</td><td>한경희 HAAN-HD100A (6.0L)</td><td class="num">182ml</td><td class="num">38dB</td><td class="num">33℃</td><td class="num">548Wh</td><td class="num">15,780원</td></tr>
-          <tr><td>복합</td><td>LG HY704RWUAB (5.1L)</td><td class="num">606ml</td><td class="num">44(59)dB</td><td class="num">31℃</td><td class="num">3,076Wh</td><td class="num">88,590원 + 필터 100,700원</td></tr>
-          <tr><td>초음파</td><td>미로 MH7000 (4.4L)</td><td class="num">267ml</td><td class="num">39dB</td><td class="num">25℃</td><td class="num">223Wh</td><td class="num">6,420원</td></tr>
-          <tr><td>초음파</td><td>신일 SUH-CLR4L (4.0L)</td><td class="num">217ml</td><td class="num">37dB</td><td class="num">24℃</td><td class="num">181Wh</td><td class="num">5,210원</td></tr>
-          <tr><td>초음파</td><td>듀플렉스 DP-P590SH (4.0L)</td><td class="num">216ml</td><td class="num">39dB</td><td class="num">25℃</td><td class="num">198Wh</td><td class="num">5,700원</td></tr>
-          <tr><td>초음파</td><td>쿠쿠 CH-GS301FW (3.8L)</td><td class="num">198ml</td><td class="num">43dB</td><td class="num">25℃</td><td class="num">161Wh</td><td class="num">4,640원</td></tr>
-          <tr><td>기화</td><td>오아 OHM-077IV (4.0L)</td><td class="num">234ml</td><td class="num">46dB</td><td class="num">24℃</td><td class="num">185Wh</td><td class="num">5,330원</td></tr>
-          <tr><td>기화</td><td>샤오미 CJSJSQ02XYKR (4.0L)</td><td class="num">433ml</td><td class="num">48dB</td><td class="num">23℃</td><td class="num">51Wh</td><td class="num">1,470원 + 필터 25,800원</td></tr>
-          <tr><td>기화</td><td>다이슨 PH05 (5.0L)</td><td class="num">307ml</td><td class="num">62dB</td><td class="num">26℃</td><td class="num">324Wh</td><td class="num">9,330원 + 필터 99,000원</td></tr>
+          <tr><td>가열 · 한일 GHSP-3300RR (3.5L)</td><td class="num">450ml · 43(55)dB · 99℃ · 3,046Wh · 87,730원</td></tr>
+          <tr><td>가열 · 르젠 LZHD-H85 (4.0L)</td><td class="num">499ml · 39(52)dB · 99℃ · 3,162Wh · 91,070원</td></tr>
+          <tr><td>가열 · 스테나 STN100A (5.0L)</td><td class="num">338~415ml · 40(55)dB · 99℃ · 2,526Wh · 72,750원</td></tr>
+          <tr class="hi"><td>복합 · 에어메이드 AMH-9002 (9.0L)</td><td class="num">457~500ml · 38dB · 49℃ · 1,348Wh · 38,820원</td></tr>
+          <tr><td>복합 · 한경희 HAAN-HD100A (6.0L)</td><td class="num">182ml · 38dB · 33℃ · 548Wh · 15,780원</td></tr>
+          <tr><td>복합 · LG HY704RWUAB (5.1L)</td><td class="num">606ml · 44(59)dB · 31℃ · 3,076Wh · 88,590원 + 필터 100,700원</td></tr>
+          <tr><td>초음파 · 미로 MH7000 (4.4L)</td><td class="num">267ml · 39dB · 25℃ · 223Wh · 6,420원</td></tr>
+          <tr><td>초음파 · 신일 SUH-CLR4L (4.0L)</td><td class="num">217ml · 37dB · 24℃ · 181Wh · 5,210원</td></tr>
+          <tr><td>초음파 · 듀플렉스 DP-P590SH (4.0L)</td><td class="num">216ml · 39dB · 25℃ · 198Wh · 5,700원</td></tr>
+          <tr><td>초음파 · 쿠쿠 CH-GS301FW (3.8L)</td><td class="num">198ml · 43dB · 25℃ · 161Wh · 4,640원</td></tr>
+          <tr><td>기화 · 오아 OHM-077IV (4.0L)</td><td class="num">234ml · 46dB · 24℃ · 185Wh · 5,330원</td></tr>
+          <tr><td>기화 · 샤오미 CJSJSQ02XYKR (4.0L)</td><td class="num">433ml · 48dB · 23℃ · 51Wh · 1,470원 + 필터 25,800원</td></tr>
+          <tr><td>기화 · 다이슨 PH05 (5.0L)</td><td class="num">307ml · 62dB · 26℃ · 324Wh · 9,330원 + 필터 99,000원</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">괄호 안은 물이 처음 끓는 과정에서 잠시 나는 최대 소음입니다. 소비자원은 가열식 3종의 증기 온도가 99℃라 화상 주의를 당부했고, 최근 2년(2023~2024년) 접수된 가습기 화상 피해 193건 중 124건(64%)이 화상이었다고 밝혔습니다. 시험 대상 13종 모두 전기·구조 안전성과 표시사항은 기준에 적합했습니다.</p>
+    </details>
   </section>
-
   <section class="sec">
     <h2>구매자 후기가 갈리는 지점</h2>
+    <details class="fold">
+      <summary>제품별 좋은 점·아쉬운 점 자세히 보기 (쿠팡·LG 공식몰·다나와 후기)</summary>
     <p class="cap">쿠팡 구매자 후기·가격 추적 집계(2026-12-22~24 확인), LG 공식몰 리뷰, 다나와 리뷰와 공개 사용 후기 요약 · 직접 사용 후기가 아닙니다</p>
     <ul class="facts">
       <li class="good"><b>조지루시 EE-DCH35K (쿠팡 575건·평점 5.0)</b> — 물을 끓여 내보내니 세균·위생 걱정이 없다, 필터·전용 부품이 없어 구연산 세척 하나로 끝난다, 습도가 빨리 오르고 방이 훈훈해진다, 버튼이 단순하고 안전 잠금이 좋다는 후기가 반복됩니다.</li>
@@ -488,22 +674,21 @@
       <li><b>공통</b> — 네 제품 모두 필터 유지비가 0원이거나(LG는 물세척) 물통을 매일 비우고 주기적으로 씻어야 합니다. 소비자원은 가습기 세균·악취 예방을 위해 정기적인 세척이 필수라고 했습니다.</li>
       <li><b>주의</b> — 가열식은 99℃ 증기·뜨거운 물에 화상 위험이 있고, 복합식·초음파식은 물통에 세균이 많으면 방출 가능성이 있습니다. 환기와 습도 40~60% 유지도 함께 지키세요. 가습기에 살균제·세정제는 넣지 마세요.</li>
     </ul>
+    </details>
   </section>
-
   <section class="sec" id="price-history">
     <h2>최근 가격 변동 기록</h2>
-    <div class="tbl-wrap">
+        <div class="tbl-wrap fit">
       <table>
-        <thead><tr><th>날짜</th><th>제품</th><th class="num">이전 가격</th><th class="num">새 가격</th><th>비고</th></tr></thead>
+        <thead><tr><th>날짜 · 제품</th><th>이전 가격 → 새 가격 · 비고</th></tr></thead>
         <tbody>
-          <tr><td>2026-12-23</td><td>조지루시 EE-DCH35K · 에어메이드 AMH-9002</td><td class="num">첫 등록</td><td class="num">256,390원 · 149,000원</td><td>2026-12-22~23 확인가로 첫 반영</td></tr>
-          <tr class="hi"><td>2026-12-24</td><td>LG 퓨리케어 HW500DAS · 샤오미 스마트 가습기 2</td><td class="num">첫 등록</td><td class="num">299,000원 · 77,900원</td><td>LG 12-21~24 299,000원(최근 8일 변동 없음) · 샤오미 11-27~12-23 77,900원 유지</td></tr>
+          <tr><td>2026-12-23<br>조지루시 EE-DCH35K · 에어메이드 AMH-9002</td><td>첫 등록 → 256,390원 · 149,000원<br>2026-12-22~23 확인가로 첫 반영</td></tr>
+          <tr class="hi"><td>2026-12-24<br>LG 퓨리케어 HW500DAS · 샤오미 스마트 가습기 2</td><td>첫 등록 → 299,000원 · 77,900원<br>LG 12-21~24 299,000원(최근 8일 변동 없음) · 샤오미 11-27~12-23 77,900원 유지</td></tr>
         </tbody>
       </table>
     </div>
     <p class="cap">2026-12-22~24 확인 · 바뀐 값만 날짜와 함께 새 줄로 남깁니다 · 쿠팡 판매가는 수시로 바뀝니다(에어메이드 AMH-9002는 12-19 134,100원·12-22 138,570원·12-23 오전 149,000원, HW500DAS는 최근 17일 289,000~299,000원 사이 변동)</p>
   </section>
-
   <section class="sec">
     <h2>자주 묻는 질문</h2>
     <div class="faq">
@@ -521,6 +706,10 @@
       <details><summary>총비용은 어느 쪽이 가장 싼가요?</summary><p>본체값만 보면 샤오미 스마트 가습기 2가 77,900원으로 가장 싸고 조지루시가 256,390원으로 가장 비쌉니다. 하루 8시간 기준으로 겨울 6개월/년 사용하면 1년 차 총유지비는 샤오미 89,286원, 에어메이드 211,504원, LG 퓨리케어 304,193원, 조지루시 508,632원 순입니다. 3년까지 쓰면 LG 퓨리케어(314,580원)가 에어메이드(336,512원)보다 21,932원 싸져 순서가 바뀝니다(LG 수분디스크를 교체하지 않고 물세척만 할 경우).</p></details>
     </div>
     <p style="margin-top:12px;font-size:15px;font-weight:800"><a href="humidifier-questions.html" style="color:#1D4ED8;text-decoration:underline;text-underline-offset:2px">가습기 질문 더 보기 →</a></p>
+  </section>
+  <section class="sec" id="sources">
+    <h2>공식 출처 — 각주</h2>
+    <p class="srcs"><b>공식 출처 · 확인일 2026-12-24</b> — <a href="https://www.kca.go.kr/home/sub.do?menukey=4002&amp;mode=view&amp;no=1003943880" target="_blank" rel="noopener">한국소비자원 보도자료 「가습기 13개 제품 비교정보 제공」(2025-10-30)</a> · <a href="https://zojirushi.co.kr/product/%EC%A1%B0%EC%A7%80%EB%A3%A8%EC%8B%9C-%EA%B0%80%EC%97%B4%EC%8B%9D-%EA%B0%80%EC%8A%B5%EA%B8%B0-31l-eedch35k/105/" target="_blank" rel="noopener">조지루시코리아 공식 제품 페이지 EE-DCH35K(소비자가 289,000원)</a> · <a href="https://airmade.co.kr/product/999%EC%82%B4%EA%B7%A0%EA%B0%80%EC%8A%B5-%EC%9E%90%EB%8F%99-%EC%97%B4%ED%92%8D-%EA%B1%B4%EC%A1%B0-%EC%97%90%EC%96%B4%EB%A9%94%EC%9D%B4%EB%93%9C-%EA%B0%80%EC%97%B4-%EC%82%B4%EA%B7%A0-9l-%EB%B3%B5%ED%95%A9%EC%8B%9D-%EA%B0%80%EC%8A%B5%EA%B8%B0-%EC%95%84%EC%BF%A0%EC%95%84%EB%A7%88%EB%A6%B0-9002/237/category/1/display/2/" target="_blank" rel="noopener">에어메이드 공식몰 아쿠아마린 9002</a> · <a href="https://www.lge.co.kr/product/humidifiers/hw500das-akor1" target="_blank" rel="noopener">LG전자 공식 제품 페이지 HW500DAS(자연기화식·5L·505cc·14W·35㎡·KC SM07044-13001·MSIP-REM-LGE-LAW-A049SV)</a> · <a href="https://www.lge.co.kr/product/care-accessories/humidifier-airwasher/ADQ73794001" target="_blank" rel="noopener">LG전자 공식 소모품 가습기 수분디스크 ADQ73794001(89,300원·할인 전 94,100원)</a> · <a href="https://www.lge.co.kr/product/care-accessories/humidifier-airwasher/MDJ63687601" target="_blank" rel="noopener">LG전자 공식 소모품 가습기 큰먼지필터 MDJ63687601(6,900원·쿠폰가 6,500원)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-humidifier-2/" target="_blank" rel="noopener">Xiaomi 대한민국 공식 제품 페이지 스마트 가습기 2(UV-C 99.9%·4.5L·350mL/h·32dB·32시간)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-humidifier-2/specs/" target="_blank" rel="noopener">Xiaomi 공식 사양 페이지 MJJSQ05DY(28W·4.5L·1.57kg·Φ190×335mm·KC R-R-Dee-MJJSQ05DY·HU072278-22020C)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU072278-22020C" target="_blank" rel="noopener">제품안전정보센터 안전확인 HU072278-22020C(MJJSQ05DY·적합)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=SM07044-13001" target="_blank" rel="noopener">제품안전정보센터 안전확인 SM07044-13001(LG 가습기·적합)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-Dee-MJJSQ05DY" target="_blank" rel="noopener">국립전파연구원 적합성평가 R-R-Dee-MJJSQ05DY</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=MSIP-REM-LGE-LAW-A049SV" target="_blank" rel="noopener">국립전파연구원 적합등록 MSIP-REM-LGE-LAW-A049SV</a> · <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a></p>
   </section>
 
   <p class="srcnote">
