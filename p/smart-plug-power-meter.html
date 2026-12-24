@@ -7,11 +7,74 @@
 <meta name="description" content="티피링크 Tapo P110M 16A 스마트플러그(15,400원)로 욕실 온풍기·히터·USB 방석의 실제 소비전력과 누적 사용량을 재서 한 달 전기요금을 확인합니다. 16A·3,680W, 에너지 모니터링, Matter를 지원합니다.">
 <link rel="canonical" href="https://shop.hh-fun.com/p/smart-plug-power-meter.html">
 <link rel="stylesheet" href="../style.css?v=20261221c">
-<script type="application/ld+json">
+<style>
+/* 실속상점 상품 페이지 전용 — 결론·핵심 숫자·접이식·표 가독성 (배치 4) */
+.knum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.knum>div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.knum b{display:block;font-size:18px;font-weight:800;letter-spacing:-.5px;line-height:1.25;color:#0F2544}
+.knum span{display:block;font-size:11.5px;color:var(--sub);line-height:1.4;margin-top:3px;word-break:keep-all}
+.summary{margin-top:14px}
+.concl{padding:9px 13px}
+.concl>b{font-size:12px;margin-bottom:5px}
+.concl ul{list-style:none;display:flex;flex-direction:column;gap:3px}
+.concl li{font-size:15.5px;line-height:1.38;color:#334155;font-weight:700;letter-spacing:-.2px}
+.concl li .ar{color:var(--accent);font-weight:800;margin:0 2px}
+.concl li .pp{white-space:nowrap}
+.concl li a{color:#0F2544;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.concl li b{display:inline;font-size:15.5px;color:#0F2544;margin:0;font-weight:800}
+.fold{margin-top:9px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.fold>summary{cursor:pointer;padding:10px 12px;font-size:15px;font-weight:800;color:var(--accent);letter-spacing:-.3px;line-height:1.45}
+.fold>*:not(summary){margin-left:8px;margin-right:8px}
+.fold>p.cap{margin-top:8px;margin-bottom:8px}
+.fold .tbl-wrap{margin-bottom:10px}
+.fold ul.facts{padding-right:4px;padding-bottom:6px}
+.spec-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:9px 12px;margin-top:8px}
+.spec-card h3{font-size:15px;font-weight:800;line-height:1.35}
+.spec-tbl{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:4px}
+.spec-tbl th{width:31%;text-align:left;vertical-align:top;background:transparent;color:#334155;font-size:12px;font-weight:700;padding:6px 6px 6px 0;border-bottom:1px solid var(--line);line-height:1.45}
+.spec-tbl td{padding:6px 0;vertical-align:top;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5;font-weight:600}
+.spec-tbl tr:last-child th,.spec-tbl tr:last-child td{border-bottom:0}
+.fnref{font-size:11px;line-height:1;vertical-align:super;margin-left:1px}
+.fnref a{color:var(--accent);font-weight:800;text-decoration:none}
+.fnlist{margin:8px 0 0;padding-left:20px;font-size:12px;line-height:1.6;color:var(--sub)}
+.fnlist li{font-size:12px;line-height:1.6;margin-bottom:2px;word-break:keep-all;overflow-wrap:break-word}
+.fnlist a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.fndate{white-space:nowrap}
+.tbl-wrap.fit table{min-width:0;table-layout:fixed;width:100%}
+.tbl-wrap.fit .num{white-space:normal}
+.tbl-wrap.fit td,.tbl-wrap.fit th{padding:6px 5px}
+.tbl-wrap.fit .s2{display:block;font-weight:400;color:var(--sub);font-size:12px;margin-top:2px;line-height:1.45}
+.tbl-wrap.fit .ml{display:inline-block;font-size:11px;font-weight:800;color:var(--accent);margin-right:3px;line-height:1.35}
+.tbl-wrap.fit td .s2 .ml{margin-right:2px}
+.tbl-wrap.fit table th:first-child,.tbl-wrap.fit table td:first-child{min-width:0}
+@media (max-width:700px){.tbl-wrap.fit+.cap::before{content:''}}
+/* 본문 글씨 — 문단·목록·FAQ 15.5px, 표·각주는 사이트 기본 */
+.sec{margin-top:14px}
+.sec h2{margin-bottom:2px}
+.sec p:not(.cap):not(.srcs){font-size:15.5px;line-height:1.7}
+.sec table td{font-size:13px;line-height:1.5}
+.sec table th{font-size:12px}
+.sec p.cap{font-size:11.5px;line-height:1.55}
+.whybox{margin-top:10px;padding:11px 13px}
+.whybox li{font-size:15.5px;line-height:1.5}
+.whybox h2{font-size:15.5px}
+ul.facts{font-size:15.5px;line-height:1.6}
+ul.facts li{font-size:15.5px;line-height:1.6}
+.faq details{padding:8px 0}
+.faq summary{font-size:15.5px;line-height:1.45}
+.faq p{font-size:15.5px;line-height:1.55}
+@media (max-width:600px){
+  .knum b{font-size:16px}
+  .knum span{font-size:11px}
+  .fnlist{padding-left:18px;font-size:11.5px}
+  .fnlist li{font-size:11.5px}
+}
+
+</style><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Product",
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-24",
   "name": "타포 미니 스마트 Wi-Fi 에너지 모니터링 전원 플러그 16A, Tapo P110M, 1개",
   "image": "https://thumbnail.coupangcdn.com/thumbnails/remote/800x800ex/image/vendor_inventory/5ae4/8c4a9b73c46b2a392209fdf42a6bb957349476dec7e69b4ebbd86ce2d511.png",
   "description": "16A·3,680W까지 견디는 미니 스마트 Wi-Fi 플러그. 연결한 가전의 실시간 소비전력(W)과 누적 사용량(kWh)을 Tapo 앱에서 확인하고 예상 전기요금을 계산할 수 있습니다. Matter 지원.",
@@ -112,48 +175,44 @@
   <p class="crumb">겨울 난방 › 전력측정 스마트플러그</p>
   <h1 class="pt">타포 미니 스마트 Wi-Fi 에너지 모니터링 전원 플러그 16A, Tapo P110M, 1개</h1>
   <div class="pricerow"><span class="p">15,400원</span><span class="ref">쿠팡 판매가 · 1개 옵션 · 2026-12-20 확인</span></div>
-  <div class="tags"><span class="tag">16A · 3,680W</span><span class="tag">실시간 전력 · kWh</span><span class="tag">Matter</span><span class="tag">예약 · 자동 꺼짐</span></div>
+  <div class="summary concl" id="concl">
+    <b>결론 한 줄 — 이럴 때 타포 P110M</b>
+    <ul>
+      <li><span class="sit">겨울 가전 전력·kWh 확인</span><span class="ar">→</span><span class="pp">타포 P110M <b>15,400원</b></span></li>
+      <li><span class="sit">2,000W 온풍기·8시간</span><span class="ar">→</span><span class="pp">월 <b>480kWh</b> · 164,570원</span></li>
+      <li><span class="sit">2,000W 히터 30분</span><span class="ar">→</span><span class="pp">월 <b>30kWh</b> · 7,730원</span></li>
+      <li><span class="sit">측정 범위</span><span class="ar">→</span><span class="pp">꽂은 기기 <b>한 대만</b></span></li>
+    </ul>
+  </div>
+  <div class="knum" aria-label="핵심 숫자 3개">
+    <div><b>16A · 3,680W</b><span>최대 부하 (저항 부하 · 모터 1/6 HP)<br>2,000W 히터 약 9.1A는 한도 안</span></div>
+    <div><b>480kWh</b><span>2,000W 온풍기 하루 8시간·30일<br>한 달 추가요금 164,570원</span></div>
+    <div><b>15,400원</b><span>Tapo P110M (1개 옵션)<br>실시간 전력(W)·누적 사용량(kWh)·예상 요금</span></div>
+  </div><div class="tags"><span class="tag">16A · 3,680W</span><span class="tag">실시간 전력 · kWh</span><span class="tag">Matter</span><span class="tag">예약 · 자동 꺼짐</span></div>
 
   <a class="cta" href="https://link.coupang.com/a/jwi6z9OTQW" rel="sponsored nofollow noopener" target="_blank">쿠팡에서 최저가 확인하기 →<small>쿠팡 파트너스 · 일정액 수수료를 받습니다</small></a>
 
-  <div class="summary">
-    <b>한 줄 정리</b>
-    15,400원짜리 스마트플러그 하나로 겨울 가전의 <b style="display:inline">실시간 소비전력(W)과 한 달 사용량(kWh)</b>을 직접 잽니다. 2,000W 욕실 온풍기를 하루 8시간 쓰면 한 달 480kWh·약 <b style="display:inline">164,570원</b>이 더 나오는데, 며칠 켜 보면 우리 집 실제 사용 시간을 기준으로 바로 계산할 수 있습니다. 집 전체가 아니라 <b style="display:inline">꽂은 기기 한 대</b>만 잽니다.
-  </div>
-
   <section class="sec">
     <h2>무엇을 재고, 무엇은 못 재나</h2>
-    <table>
+    <div class="spec-card"><table class="spec-tbl">
       <tbody>
         <tr><th>잴 수 있는 것</th><td>플러그에 꽂은 기기 한 대의 실시간 소비전력(W), 누적 사용량(kWh), 오늘·이번 달 사용량, 입력 단가로 계산한 예상 요금</td></tr>
         <tr><th>못 재는 것</th><td>집 전체 전기 사용량·고지서 금액 — 한 콘센트 뒤에 꽂힌 기기만 측정합니다</td></tr>
         <tr><th>정확도 주의</th><td>예상 요금은 입력한 단가로 계산한 추정치입니다. 실제 고지서는 누진 구간·기본요금·기후환경요금·세금이 붙어 달라집니다</td></tr>
       </tbody>
     </table>
-  </section>
+  </div></section>
 
   <section class="sec">
     <h2>겨울 가전 한 달 전기요금, 이렇게 확인합니다</h2>
-    <p class="cap">2026년 4분기 주택용 저압(250kWh 사용 가정)에 더해지는 금액 · 30일 기준 · <a href="winter-heating-compare.html">욕실 온풍기 4종 비교(전기요금·방수등급)</a> 계산과 동일</p>
-    <div class="tbl-wrap">
-      <table>
-        <thead><tr><th>기기</th><th>하루 사용</th><th class="num">한 달 사용량</th><th class="num">한 달 추가요금</th></tr></thead>
-        <tbody>
-          <tr class="hi"><td>2,000W 욕실 온풍기 · PTC 히터</td><td>30분</td><td class="num">30kWh</td><td class="num">7,730원</td></tr>
-          <tr><td>2,000W 욕실 온풍기 · PTC 히터</td><td>2시간</td><td class="num">120kWh</td><td class="num">30,920원</td></tr>
-          <tr><td>2,000W 욕실 온풍기 · PTC 히터</td><td>8시간</td><td class="num">480kWh</td><td class="num">164,570원</td></tr>
-          <tr><td>9W 잉코 USB 온열방석</td><td>8시간</td><td class="num">2.2kWh</td><td class="num">330~560원</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="cap">플러그로 며칠 재 보면 표 대신 '우리 집 기기의 실제 사용 시간'이 나옵니다. 예를 들어 2,000W 히터가 하루 5시간 켜졌다면 300kWh·약 85,000원 수준으로 계산할 수 있습니다.</p>
-    <p class="srcs"><b>공식 출처 · 확인일 2026-12-23</b> — <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압, 2023-11-09 시행)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a></p>
-  </section>
+    <details class="fold"><summary>한 달 전기요금 표 보기 — 30분 7,730원 · 2시간 30,920원 · 8시간 164,570원</summary><p class="cap">2026년 4분기 주택용 저압(250kWh 사용 가정)에 더해지는 금액 · 30일 기준 · <a href="winter-heating-compare.html">욕실 온풍기 4종 비교(전기요금·방수등급)</a> 계산과 동일</p>
+    <div class="tbl-wrap fit"><table><thead><tr><th>기기 · 하루 사용</th><th class="num">한 달 사용량 · 한 달 추가요금</th></tr></thead><tbody><tr class="hi"><td>2,000W 욕실 온풍기 · PTC 히터<span class="s2">30분</span></td><td class="num">30kWh · 7,730원</td></tr><tr><td>2,000W 욕실 온풍기 · PTC 히터<span class="s2">2시간</span></td><td class="num">120kWh · 30,920원</td></tr><tr><td>2,000W 욕실 온풍기 · PTC 히터<span class="s2">8시간</span></td><td class="num">480kWh · 164,570원</td></tr><tr><td>9W 잉코 USB 온열방석<span class="s2">8시간</span></td><td class="num">2.2kWh · 330~560원</td></tr></tbody></table></div><p class="cap">플러그로 며칠 재 보면 표 대신 '우리 집 기기의 실제 사용 시간'이 나옵니다. 예를 들어 2,000W 히터가 하루 5시간 켜졌다면 300kWh·약 85,000원 수준으로 계산할 수 있습니다.</p>
+    </details></section>
 
   <section class="sec">
     <h2>스펙</h2>
     <p class="cap">TP-Link 공식 제품 페이지·판매 페이지 표기 기준 · 2026-12-16 확인</p>
-    <table>
+    <div class="spec-card"><table class="spec-tbl">
       <tbody>
         <tr><th>모델명</th><td>Tapo P110M (1개)</td></tr>
         <tr><th>최대 부하</th><td>16A · 3,680W (일반 사용/저항 부하) · 모터 1/6 HP</td></tr>
@@ -167,8 +226,7 @@
         <tr><th>가격</th><td>15,400원 (1개 옵션)</td></tr>
       </tbody>
     </table>
-    <p class="srcs"><b>공식 출처 · 확인일 2026-12-23</b> — <a href="https://www.tapo.com/kr/product/tapo-p110m-smart-plug/specs" target="_blank" rel="noopener">Tapo 공식 사양 페이지 P110M(16A·3,680W·100–240V·72×51×40mm·UL94-V0 난연 PC·Matter)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-tPC-TapoP110" target="_blank" rel="noopener">국립전파연구원 적합성평가 R-R-tPC-TapoP110(모델 Tapo P110·파생 Tapo P110M)</a><br><span class="vtag ok">공식 확인</span> Tapo 공식 사양·적합성평가 / <span class="vtag unk">미확인</span> 쿠팡 판매 페이지 고시 문구</p>
-  </section>
+    </div></section>
 
   <section class="sec">
     <h2>장점과 아쉬운 점</h2>
@@ -186,13 +244,13 @@
 
   <section class="sec">
     <h2>이렇게 쓰면 됩니다</h2>
-    <ul class="facts">
+    <details class="fold"><summary>이렇게 쓰면 됩니다 — 욕실 온풍기 실사용 시간 재기 · 9W 방석 330~560원 · 대기전력 찾기</summary><ul class="facts">
       <li class="good"><b>욕실 온풍기·히터</b> — <a href="rgen-ptc-heater.html">르젠 PTC</a>(2,000W)·<a href="shinil-bh18riv-bath-heater.html">신일 SEH-BH18RIV</a>(1,800W)·<a href="paseco-phh-sw2000-bath-heater.html">파세코 웜브릭</a>·<a href="hanil-bath-heater.html">한일 IPX4</a>(1,500W)처럼 1,500~2,000W 제품을 꽂아 하루 실제 사용 시간을 재 보세요. 2,000W는 30분이면 월 7,730원, 8시간이면 월 164,570원, 1,500W는 30분 5,800원, 8시간 121,110원입니다</li>
       <li class="good"><b>사무실 USB 온열방석</b> — <a href="inko-usb-cushion.html">9W 방석</a>이 하루 8시간 한 달 330~560원인지 직접 확인</li>
       <li class="good"><b>대기전력 찾기</b> — 셋톱박스·충전기·TV를 꽂아 꺼 둔 상태에서도 전력이 흐르는지 봅니다</li>
       <li><b>주의</b> — 히터는 <a href="high-power-strip-16a.html">16A 고용량 멀티탭</a>이 아니라 벽면 콘센트에 플러그를 단독으로 꽂는 쪽이 안전합니다. 플러그가 뜨거워지면 즉시 사용을 멈추세요</li>
     </ul>
-  </section>
+  </details></section>
 
   <section class="sec">
     <h2>자주 묻는 질문</h2>
@@ -205,7 +263,9 @@
     </div>
   </section>
 
-  <a class="cta" href="https://link.coupang.com/a/jwi6z9OTQW" rel="sponsored nofollow noopener" target="_blank">쿠팡에서 최저가 확인하기 →</a>
+  <section class="sec" id="sources"><h2>공식 출처 — 각주</h2><details class="fold"><summary>공식 출처·확인일 보기 — 2026-12-23</summary><p class="srcs"><b>공식 출처 · 확인일 2026-12-23</b> — <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압, 2023-11-09 시행)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a></p>
+  <p class="srcs"><b>공식 출처 · 확인일 2026-12-23</b> — <a href="https://www.tapo.com/kr/product/tapo-p110m-smart-plug/specs" target="_blank" rel="noopener">Tapo 공식 사양 페이지 P110M(16A·3,680W·100–240V·72×51×40mm·UL94-V0 난연 PC·Matter)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-tPC-TapoP110" target="_blank" rel="noopener">국립전파연구원 적합성평가 R-R-tPC-TapoP110(모델 Tapo P110·파생 Tapo P110M)</a><br><span class="vtag ok">공식 확인</span> Tapo 공식 사양·적합성평가 / <span class="vtag unk">미확인</span> 쿠팡 판매 페이지 고시 문구</p>
+  </details></section><a class="cta" href="https://link.coupang.com/a/jwi6z9OTQW" rel="sponsored nofollow noopener" target="_blank">쿠팡에서 최저가 확인하기 →</a>
 
   <p class="srcnote">
     겨울 난방가전 전기요금 계산은 <a href="winter-heating-compare.html">욕실 온풍기 4종 비교(전기요금·방수등급)</a>에서 볼 수 있어요.<br>

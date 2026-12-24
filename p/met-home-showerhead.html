@@ -7,11 +7,74 @@
 <meta name="description" content="코멧 홈 3단 수압조절 절수 샤워기 헤드(5,980원)로 샤워 10분 유량을 12L에서 6L로 줄이면 한 달 7,600원이 남습니다. 물·온수값 계산과 보온 커튼 비교를 정리했습니다.">
 <link rel="canonical" href="https://shop.hh-fun.com/p/met-home-showerhead.html">
 <link rel="stylesheet" href="../style.css?v=20261221c">
-<script type="application/ld+json">
+<style>
+/* 실속상점 상품 페이지 전용 — 결론·핵심 숫자·접이식·표 가독성 (배치 4) */
+.knum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.knum>div{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.knum b{display:block;font-size:18px;font-weight:800;letter-spacing:-.5px;line-height:1.25;color:#0F2544}
+.knum span{display:block;font-size:11.5px;color:var(--sub);line-height:1.4;margin-top:3px;word-break:keep-all}
+.summary{margin-top:14px}
+.concl{padding:9px 13px}
+.concl>b{font-size:12px;margin-bottom:5px}
+.concl ul{list-style:none;display:flex;flex-direction:column;gap:3px}
+.concl li{font-size:15.5px;line-height:1.38;color:#334155;font-weight:700;letter-spacing:-.2px}
+.concl li .ar{color:var(--accent);font-weight:800;margin:0 2px}
+.concl li .pp{white-space:nowrap}
+.concl li a{color:#0F2544;font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.concl li b{display:inline;font-size:15.5px;color:#0F2544;margin:0;font-weight:800}
+.fold{margin-top:9px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.fold>summary{cursor:pointer;padding:10px 12px;font-size:15px;font-weight:800;color:var(--accent);letter-spacing:-.3px;line-height:1.45}
+.fold>*:not(summary){margin-left:8px;margin-right:8px}
+.fold>p.cap{margin-top:8px;margin-bottom:8px}
+.fold .tbl-wrap{margin-bottom:10px}
+.fold ul.facts{padding-right:4px;padding-bottom:6px}
+.spec-card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:9px 12px;margin-top:8px}
+.spec-card h3{font-size:15px;font-weight:800;line-height:1.35}
+.spec-tbl{width:100%;table-layout:fixed;border-collapse:collapse;margin-top:4px}
+.spec-tbl th{width:31%;text-align:left;vertical-align:top;background:transparent;color:#334155;font-size:12px;font-weight:700;padding:6px 6px 6px 0;border-bottom:1px solid var(--line);line-height:1.45}
+.spec-tbl td{padding:6px 0;vertical-align:top;border-bottom:1px solid var(--line);font-size:13px;line-height:1.5;font-weight:600}
+.spec-tbl tr:last-child th,.spec-tbl tr:last-child td{border-bottom:0}
+.fnref{font-size:11px;line-height:1;vertical-align:super;margin-left:1px}
+.fnref a{color:var(--accent);font-weight:800;text-decoration:none}
+.fnlist{margin:8px 0 0;padding-left:20px;font-size:12px;line-height:1.6;color:var(--sub)}
+.fnlist li{font-size:12px;line-height:1.6;margin-bottom:2px;word-break:keep-all;overflow-wrap:break-word}
+.fnlist a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+.fndate{white-space:nowrap}
+.tbl-wrap.fit table{min-width:0;table-layout:fixed;width:100%}
+.tbl-wrap.fit .num{white-space:normal}
+.tbl-wrap.fit td,.tbl-wrap.fit th{padding:6px 5px}
+.tbl-wrap.fit .s2{display:block;font-weight:400;color:var(--sub);font-size:12px;margin-top:2px;line-height:1.45}
+.tbl-wrap.fit .ml{display:inline-block;font-size:11px;font-weight:800;color:var(--accent);margin-right:3px;line-height:1.35}
+.tbl-wrap.fit td .s2 .ml{margin-right:2px}
+.tbl-wrap.fit table th:first-child,.tbl-wrap.fit table td:first-child{min-width:0}
+@media (max-width:700px){.tbl-wrap.fit+.cap::before{content:''}}
+/* 본문 글씨 — 문단·목록·FAQ 15.5px, 표·각주는 사이트 기본 */
+.sec{margin-top:14px}
+.sec h2{margin-bottom:2px}
+.sec p:not(.cap):not(.srcs){font-size:15.5px;line-height:1.7}
+.sec table td{font-size:13px;line-height:1.5}
+.sec table th{font-size:12px}
+.sec p.cap{font-size:11.5px;line-height:1.55}
+.whybox{margin-top:10px;padding:11px 13px}
+.whybox li{font-size:15.5px;line-height:1.5}
+.whybox h2{font-size:15.5px}
+ul.facts{font-size:15.5px;line-height:1.6}
+ul.facts li{font-size:15.5px;line-height:1.6}
+.faq details{padding:8px 0}
+.faq summary{font-size:15.5px;line-height:1.45}
+.faq p{font-size:15.5px;line-height:1.55}
+@media (max-width:600px){
+  .knum b{font-size:16px}
+  .knum span{font-size:11px}
+  .fnlist{padding-left:18px;font-size:11.5px}
+  .fnlist li{font-size:11.5px}
+}
+
+</style><script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Product",
-  "dateModified": "2026-12-20",
+  "dateModified": "2026-12-24",
   "name": "코멧 홈 3단 수압조절 절수 샤워기 헤드",
   "image": "https://t4a.coupangcdn.com/thumbnails/remote/800x800ex/image/1025_amir_coupang_oct_80k/498e/52eaf6277996bcddba00aa3532cb27510355918cbfc1fc01ef047f5549a0.jpg",
   "description": "3단 분사 절수 샤워기 헤드. 분당 12L를 6L로 줄이면 샤워 10분에 60L가 줄어 한 달 약 7,600원이 절약됩니다.",
@@ -112,50 +175,38 @@
   <p class="crumb">욕실 · 절수 › 샤워기 헤드</p>
   <h1 class="pt">코멧 홈 3단 수압조절 절수 샤워기 헤드</h1>
   <div class="pricerow"><span class="p">5,980원</span><span class="ref">쿠팡 판매가 · 2026-12-20 확인</span></div>
-  <div class="tags"><span class="tag">3단 분사</span><span class="tag">절수형</span><span class="tag">6천 원대</span></div>
+  <div class="summary concl" id="concl">
+    <b>결론 한 줄 — 이럴 때 코멧 홈 절수 샤워기 헤드</b>
+    <ul>
+      <li><span class="sit">유량 12L → 6L</span><span class="ar">→</span><span class="pp">코멧 샤워헤드 <b>5,980원</b></span></li>
+      <li><span class="sit">한 달 30회</span><span class="ar">→</span><span class="pp"><b>7,600원</b> 절약</span></li>
+      <li><span class="sit">샤워 1회</span><span class="ar">→</span><span class="pp">505원 → <b>252원</b></span></li>
+      <li><span class="sit">회수 기간</span><span class="ar">→</span><span class="pp"><b>1개월</b> · 가장 빠름</span></li>
+    </ul>
+  </div>
+  <div class="knum" aria-label="핵심 숫자 3개">
+    <div><b>7,600원</b><span>한 달 절약 (샤워 10분·월 30회)<br>12L 15,200원 → 6L 7,600원</span></div>
+    <div><b>5,980원</b><span>한 달이면 본전 (회수 1개월)<br>3단 수압조절 · 절수형(유량 제한)</span></div>
+    <div><b>252원</b><span>샤워 10분 1회 비용 (12L는 505원)<br>60L 줄여 회당 250원 절약</span></div>
+  </div><div class="tags"><span class="tag">3단 분사</span><span class="tag">절수형</span><span class="tag">6천 원대</span></div>
 
   <a class="cta" href="https://link.coupang.com/a/juxHKYpRbU" rel="sponsored nofollow noopener" target="_blank">쿠팡에서 최저가 확인하기 →<small>쿠팡 파트너스 · 일정액 수수료를 받습니다</small></a>
 
-  <div class="summary">
-    <b>한 줄 정리</b>
-    샤워 10분 유량을 12L에서 6L로 줄이면 한 달 <b style="display:inline">7,600원</b>이 남아요. 5,980원짜리라 <b style="display:inline">한 달이면 본전</b>이고, 그 뒤로는 매달 남습니다.
-  </div>
-
   <section class="sec">
     <h2>한눈에 보는 스펙·가격·절감액 비교</h2>
-    <p class="cap">대전 도시가스 2026년 7월 고시 단가 · 대전 상하수도 요금 기준 · 샤워 월 30회</p>
-    <div class="tbl-wrap">
-    <table>
-      <thead><tr><th>항목</th><th class="num">절수 샤워헤드</th><th class="num">욕실 보온 커튼</th><th class="num">욕실 온풍기</th></tr></thead>
-      <tbody>
-        <tr class="hi"><td>가격</td><td class="num">5,980원</td><td class="num">2만~4만원대</td><td class="num">3만~10만원대</td></tr>
-        <tr><td>월 효과</td><td class="num">약 7,600원 절약</td><td class="num">수백~2,000원</td><td class="num">월 3,400원 지출</td></tr>
-        <tr><td>회수 기간</td><td class="num">1개월</td><td class="num">한 철 넘게</td><td class="num">—</td></tr>
-        <tr><td>체감</td><td class="num">물살은 세고 헹굼이 조금 김</td><td class="num">찬 바람이 덜함</td><td class="num">즉시 따뜻함</td></tr>
-      </tbody>
-    </table>
-    </div>
-    <p class="cap">효과는 대전 기준 한 달 샤워 30회로 계산한 값입니다.</p>
-  </section>
+    <details class="fold"><summary>절수 샤워헤드·보온 커튼·온풍기 비교 보기 — 5,980원 · 월 7,600원 절약 · 회수 1개월</summary><p class="cap">대전 도시가스 2026년 7월 고시 단가 · 대전 상하수도 요금 기준 · 샤워 월 30회</p>
+    <div class="tbl-wrap fit"><table><thead><tr><th>항목</th><th class="num">절수 샤워헤드 · 욕실 보온 커튼 · 욕실 온풍기</th></tr></thead><tbody><tr class="hi"><td>가격</td><td class="num"><span class="ml">절수 샤워헤드</span>5,980원<span class="s2"><span class="ml">욕실 보온 커튼</span>2만~4만원대 · <span class="ml">욕실 온풍기</span>3만~10만원대</span></td></tr><tr><td>월 효과</td><td class="num"><span class="ml">절수 샤워헤드</span>약 7,600원 절약<span class="s2"><span class="ml">욕실 보온 커튼</span>수백~2,000원 · <span class="ml">욕실 온풍기</span>월 3,400원 지출</span></td></tr><tr><td>회수 기간</td><td class="num"><span class="ml">절수 샤워헤드</span>1개월<span class="s2"><span class="ml">욕실 보온 커튼</span>한 철 넘게 · <span class="ml">욕실 온풍기</span>—</span></td></tr><tr><td>체감</td><td class="num"><span class="ml">절수 샤워헤드</span>물살은 세고 헹굼이 조금 김<span class="s2"><span class="ml">욕실 보온 커튼</span>찬 바람이 덜함 · <span class="ml">욕실 온풍기</span>즉시 따뜻함</span></td></tr></tbody></table></div><p class="cap">효과는 대전 기준 한 달 샤워 30회로 계산한 값입니다.</p>
+  </details></section>
 
   <section class="sec">
     <h2>유량별 샤워 물·온수값</h2>
-    <p class="cap">온수 1L 약 3원(도시가스 23.7082원/MJ·보일러 효율 90%) + 물 1L 약 1.2원 · 샤워 10분 기준</p>
-    <table>
-      <thead><tr><th class="num">분당 유량</th><th class="num">샤워 10분</th><th class="num">1회 비용</th><th class="num">월 30회</th></tr></thead>
-      <tbody>
-        <tr><td class="num">12L</td><td class="num">120L</td><td class="num">505원</td><td class="num">15,200원</td></tr>
-        <tr><td class="num">9L</td><td class="num">90L</td><td class="num">378원</td><td class="num">11,300원</td></tr>
-        <tr class="hi"><td class="num">6L</td><td class="num">60L</td><td class="num">252원</td><td class="num">7,600원</td></tr>
-      </tbody>
-    </table>
-    <p class="cap">샤워 물 전부를 온수로 가정한 상한선입니다. 겨울에는 유입 수온이 낮아 물을 데우는 값이 더 커지니 이 계산은 오히려 보수적이에요.</p>
-    <p class="srcs"><b>공식 출처 · 확인일 2026-12-23</b> — <a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=166239033" target="_blank" rel="noopener">국가법령정보센터 수도법 시행규칙 별표 1(절수설비·절수기기 기준 — 샤워용 최대토수유량 1분당 7.5리터 이하)</a> · <a href="https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=3312" target="_blank" rel="noopener">대전광역시 도시가스 소비자요금(주택취사용 23.7082원/MJ, 2026-07-01 기준)</a> · <a href="https://www.waterworks.daejeon.kr/kor/content/cntn/view?currentMenuUid=0198823904A270808EF553ED5F74B0BB&amp;trgtUid=0198976A01FB7BF8AA0B5DD6104FFD6B" target="_blank" rel="noopener">대전광역시 상수도사업본부 업종별/구경별요금표(가정용 상수도 610원·하수도 530원·물이용부담금 170원/㎥)</a><br><span class="vtag ok">공식 확인</span> 수도법 시행규칙·대전시 도시가스·상수도 요금표 / <span class="vtag calc">계산값</span> 온수 1L·월 30회 절감액(보일러 효율 90% 가정)</p>
-  </section>
+    <details class="fold"><summary>유량별 샤워 물·온수값 보기 — 12L 505원 · 9L 378원 · 6L 252원 (월 30회 7,600원)</summary><p class="cap">온수 1L 약 3원(도시가스 23.7082원/MJ·보일러 효율 90%) + 물 1L 약 1.2원 · 샤워 10분 기준</p>
+    <div class="tbl-wrap fit"><table><thead><tr><th>분당 유량</th><th class="num">샤워 10분 · 1회 비용 · 월 30회</th></tr></thead><tbody><tr><td>12L</td><td class="num"><span class="ml">샤워 10분</span>120L · 505원<span class="s2"><span class="ml">월 30회</span>15,200원</span></td></tr><tr><td>9L</td><td class="num"><span class="ml">샤워 10분</span>90L · 378원<span class="s2"><span class="ml">월 30회</span>11,300원</span></td></tr><tr class="hi"><td>6L</td><td class="num"><span class="ml">샤워 10분</span>60L · 252원<span class="s2"><span class="ml">월 30회</span>7,600원</span></td></tr></tbody></table></div><p class="cap">샤워 물 전부를 온수로 가정한 상한선입니다. 겨울에는 유입 수온이 낮아 물을 데우는 값이 더 커지니 이 계산은 오히려 보수적이에요.</p>
+    </details></section>
 
   <section class="sec">
     <h2>스펙</h2>
-    <table>
+    <div class="spec-card"><table class="spec-tbl">
       <tbody>
         <tr><th>분사</th><td>3단 수압조절</td></tr>
         <tr><th>방식</th><td>절수형(유량 제한)</td></tr>
@@ -164,7 +215,7 @@
         <tr><th>가격</th><td>5,980원</td></tr>
       </tbody>
     </table>
-  </section>
+  </div></section>
 
   <section class="sec">
     <h2>장점과 아쉬운 점</h2>
@@ -190,7 +241,8 @@
     </div>
   </section>
 
-  <a class="cta" href="https://link.coupang.com/a/juxHKYpRbU" rel="sponsored nofollow noopener" target="_blank">쿠팡에서 최저가 확인하기 →</a>
+  <section class="sec" id="sources"><h2>공식 출처 — 각주</h2><details class="fold"><summary>공식 출처·확인일 보기 — 2026-12-23</summary><p class="srcs"><b>공식 출처 · 확인일 2026-12-23</b> — <a href="https://www.law.go.kr/LSW/flDownload.do?flSeq=166239033" target="_blank" rel="noopener">국가법령정보센터 수도법 시행규칙 별표 1(절수설비·절수기기 기준 — 샤워용 최대토수유량 1분당 7.5리터 이하)</a> · <a href="https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=3312" target="_blank" rel="noopener">대전광역시 도시가스 소비자요금(주택취사용 23.7082원/MJ, 2026-07-01 기준)</a> · <a href="https://www.waterworks.daejeon.kr/kor/content/cntn/view?currentMenuUid=0198823904A270808EF553ED5F74B0BB&amp;trgtUid=0198976A01FB7BF8AA0B5DD6104FFD6B" target="_blank" rel="noopener">대전광역시 상수도사업본부 업종별/구경별요금표(가정용 상수도 610원·하수도 530원·물이용부담금 170원/㎥)</a><br><span class="vtag ok">공식 확인</span> 수도법 시행규칙·대전시 도시가스·상수도 요금표 / <span class="vtag calc">계산값</span> 온수 1L·월 30회 절감액(보일러 효율 90% 가정)</p>
+  </details></section><a class="cta" href="https://link.coupang.com/a/juxHKYpRbU" rel="sponsored nofollow noopener" target="_blank">쿠팡에서 최저가 확인하기 →</a>
 
   <p class="srcnote">
     이 상품의 계산 근거와 비교는 <a href="https://silsok-trip.blogspot.com/">실속살림 블로그</a>의 생활용품 비교 글에서 더 자세히 볼 수 있어요.<br>
