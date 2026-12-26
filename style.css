@@ -93,7 +93,8 @@ h1{font-size:31px;line-height:1.25;letter-spacing:-1px;font-weight:800}
 .tripcard:hover .chev{color:#1D4ED8;transform:translateX(2px)}
 /* 가격·핵심 요약 칩 */
 .pchip{display:inline-flex;align-items:center;font-size:12px;font-weight:700;color:#334155;background:#F8FAFC;border:1px solid #E2E8F0;border-radius:8px;padding:4px 9px;line-height:1.35;white-space:nowrap;letter-spacing:-.1px}
-@media (min-width:760px){.cmpslide{overflow-x:visible}.cmpcard{flex:1 1 0;width:auto;min-width:0;min-height:130px}.tripslide{overflow-x:visible}.tripcard{flex:0 0 360px;width:360px}}
+@media (min-width:760px){.cmpslide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;overflow:visible;padding:2px 0 12px;margin:0;max-width:none;scroll-snap-type:none}.cmpcard{flex:none;width:auto;min-width:0;min-height:130px}.cmpcard .s{-webkit-line-clamp:3}.tripslide{overflow-x:visible}.tripcard{flex:0 0 360px;width:360px}}
+@media (min-width:1024px){.cmpslide{grid-template-columns:repeat(4,minmax(0,1fr))}}
 
 /* 30초 결론 (추천 대상 / 주의 대상) */
 .q30{display:grid;grid-template-columns:1fr;gap:8px;margin-top:14px}
