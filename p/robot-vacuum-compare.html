@@ -108,6 +108,20 @@ ul.facts li{font-size:15px;line-height:1.5}
 .mcard .grid4 b.neg{color:#B45309}
 @media(max-width:600px){.lead{font-size:15px;line-height:1.68}.quote{font-size:13.5px}}
 
+/* 11탄 첫 화면 정리 — 1줄 고지·접이식 비교 기준 */
+.topdisc{margin:6px 0 0;font-size:12px;line-height:1.5}
+.criteria{margin-top:10px;border:1px solid #E2E8F0;border-radius:12px;background:#F8FAFC}
+.criteria>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:10px 12px;font-size:13px;font-weight:800;color:#334155;letter-spacing:-.2px;line-height:1.45}
+.criteria>summary::-webkit-details-marker{display:none}
+.criteria>summary::after{content:'＋';flex:none;font-size:13px;font-weight:800;color:var(--accent);line-height:1}
+.criteria[open]>summary::after{content:'－'}
+.criteria>.cbody{padding:0 12px 12px;border-top:1px solid #E2E8F0}
+.criteria .pricerow{display:block;margin-top:10px}
+.criteria .pricerow .ref{font-size:12.5px;line-height:1.65;color:#475569}
+.criteria .disc{margin:8px 0 0;font-size:13px;line-height:1.65}
+.criteria .lead{margin:8px 0 0;font-size:13px;line-height:1.7;font-weight:600;color:#334155}
+@media(max-width:560px){.criteria .pricerow .ref{font-size:12px}}
+
 </style>
 <script type="application/ld+json">
 {
@@ -274,11 +288,7 @@ ul.facts li{font-size:15px;line-height:1.5}
   </header>
   <p class="crumb">로봇청소기 › 비교표 11탄</p>
   <h1 class="pt">로봇청소기 2종 비교 — 실속살림<br>로보락 S10 MaxV Ultra · 드리미 X60 Ultra</h1>
-  <div class="pricerow"><span class="ref">수정 2026-12-28 · <b style="display:inline">2027년 대비</b> 표기, 본문 기준은 2026년 12월 현행 가격·스펙 · 가격 2026-12-28 확인 쿠팡 판매가(로보락 1,510,000원·드리미 990,000원, 쿠폰 전) · 전기 2026년 4분기 주택용 저압(2단계 258원/kWh) · 전기료는 총비용에서 제외<br><b style="display:inline">고른 기준</b>: 흡입력·물걸레 방식·문턱·본체 높이·직배수·소음·소모품값·1·3년 총비용·후기</span></div>
-
-  <p class="disc">이 페이지의 제품 이름·버튼 링크는 모두 이 사이트의 내부 비교·상품 페이지로 연결됩니다. 각 상품 페이지의 ‘쿠팡에서 최저가 확인하기’ 버튼은 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 가격은 2026-12-28 확인 값이며 수시로 바뀝니다.</p>
-
-  <p class="lead">실속살림이 비교한 결과, 2026-12-28 쿠팡 판매가는 <b>로보락 S10 MaxV Ultra 1,510,000원</b>(정가 1,890,000원·20%)과 <b>드리미 X60 Ultra 990,000원</b>(정가 1,590,000원·37%)으로 본체 차이가 520,000원입니다. 실속살림 비교 기준으로 두 제품 모두 100℃ 온수 물걸레 세척·최대 8.8cm 이중 문턱·7.95cm대 본체를 갖췄고, 3년 총비용(본체+소모품)은 로보락 1,807,000~2,104,000원, 드리미 1,166,700원입니다.</p>
+  <p class="disc topdisc">※ 쿠팡 파트너스 활동 포함(수수료 제공) · 2026-12-28 확인가 (가격 수시 변동)</p>
 
   <div class="summary concl" id="concl">
     <b>실속살림의 결론 한 줄 — 상황별로 고르면</b>
@@ -289,6 +299,17 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><span class="sit">3년 총비용 차이</span><span class="ar">→</span><span class="pp">드리미가 <b>640,300~937,300원</b> 저렴</span></li>
     </ul>
   </div>
+
+  <details class="criteria">
+    <summary>비교 기준·요약 원문 보기</summary>
+    <div class="cbody">
+  <div class="pricerow"><span class="ref">수정 2026-12-28 · <b style="display:inline">2027년 대비</b> 표기, 본문 기준은 2026년 12월 현행 가격·스펙 · 가격 2026-12-28 확인 쿠팡 판매가(로보락 1,510,000원·드리미 990,000원, 쿠폰 전) · 전기 2026년 4분기 주택용 저압(2단계 258원/kWh) · 전기료는 총비용에서 제외<br><b style="display:inline">고른 기준</b>: 흡입력·물걸레 방식·문턱·본체 높이·직배수·소음·소모품값·1·3년 총비용·후기</span></div>
+
+  <p class="disc">이 페이지의 제품 이름·버튼 링크는 모두 이 사이트의 내부 비교·상품 페이지로 연결됩니다. 각 상품 페이지의 ‘쿠팡에서 최저가 확인하기’ 버튼은 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 가격은 2026-12-28 확인 값이며 수시로 바뀝니다.</p>
+
+  <p class="lead">실속살림이 비교한 결과, 2026-12-28 쿠팡 판매가는 <b>로보락 S10 MaxV Ultra 1,510,000원</b>(정가 1,890,000원·20%)과 <b>드리미 X60 Ultra 990,000원</b>(정가 1,590,000원·37%)으로 본체 차이가 520,000원입니다. 실속살림 비교 기준으로 두 제품 모두 100℃ 온수 물걸레 세척·최대 8.8cm 이중 문턱·7.95cm대 본체를 갖췄고, 3년 총비용(본체+소모품)은 로보락 1,807,000~2,104,000원, 드리미 1,166,700원입니다.</p>
+    </div>
+  </details>
   <div class="knum" aria-label="핵심 숫자 3개">
     <div><b>520,000원</b><span>본체 차이 (로보락 1,510,000원 vs 드리미 990,000원)<br>정가 1,890,000원 vs 1,590,000원</span></div>
     <div><b>8.8cm</b><span>이중 문턱 · 100℃ 온수 세척 (둘 다)<br>본체 높이 7.98cm vs 7.95cm</span></div>
