@@ -248,9 +248,9 @@ h1.pt{font-size:26px;font-weight:800;letter-spacing:-.8px;margin-top:6px;line-he
 @media (max-width:560px){.pricerow{flex-direction:column;align-items:flex-start;gap:2px}.pricerow .ref{font-size:11.5px;line-height:1.5}}
 .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .tag{font-size:12px;border:1px solid var(--line);border-radius:99px;padding:5px 10px;color:var(--sub);background:var(--paper)}
-.cta{display:block;text-align:center;background:#ea580c;color:#fff;border-radius:14px;padding:15px;font-size:16px;font-weight:800;margin-top:14px}
-.cta small{display:block;font-size:11px;font-weight:500;opacity:.85;margin-top:3px}
-.cta:hover{background:#c2410c}
+.cta{display:block;text-align:center;background:#c2410c;color:#fff;border-radius:14px;padding:15px;font-size:16px;font-weight:800;margin-top:14px}
+.cta small{display:block;font-size:11px;font-weight:500;opacity:1;margin-top:3px}
+.cta:hover{background:#9a3412}
 .summary{margin-top:18px;background:var(--accent-soft);border:1px solid var(--accent-line);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.6}
 .summary b{display:block;font-size:12px;color:var(--accent);margin-bottom:4px}
 .sec{margin-top:26px}
@@ -321,7 +321,7 @@ ul.facts li.bad::before{background:var(--neg)}
 
 /* 2026-12-27 9번-3 — E-E-A-T 경험 한 줄 */
 .eeline{font-size:13px;line-height:1.6;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:8px;padding:6px 10px;margin:6px 0 10px;word-break:keep-all;overflow-wrap:break-word}
-.eeline .etag{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:#0d9488;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:1px}
+.eeline .etag{display:inline-block;font-size:11px;font-weight:800;color:#fff;background:#0f766e;border-radius:6px;padding:1px 6px;margin-right:6px;vertical-align:1px}
 
 /* 2026-12-27 10번 — AEO·GEO 정의 블록 */
 .defsec{margin-top:18px}
@@ -329,3 +329,26 @@ ul.facts li.bad::before{background:var(--neg)}
 .defbox p{margin:6px 0;font-size:14.5px;line-height:1.65;word-break:keep-all;overflow-wrap:break-word}
 .defbox b.defk{display:inline-block;font-size:11.5px;font-weight:800;color:#fff;background:#0f766e;border-radius:6px;padding:1px 7px;margin-right:6px;white-space:nowrap}
 @media (max-width:600px){.defbox{padding:8px 10px}.defbox p{font-size:14px}.defbox b.defk{margin-bottom:2px}}
+
+/* ===== 2026-12-28 진단 A 수정 — A-6 본문 링크 밑줄 · A-1 404 · A-4 모바일 터치 타깃 ===== */
+/* A-6 본문 속 링크 밑줄 — 각주(.fnref)·버튼(.pickgo/.cta)·카드(a.card 등) 제외 */
+p a, li a, td a, .defbox a{text-decoration:underline;text-underline-offset:2px}
+sup a, .fnref a, a.pickgo, a.cta{text-decoration:none}
+/* A-1 404 페이지 */
+.nfmain{margin-top:18px}
+.nfmain .lead{font-size:14.5px;line-height:1.65;color:var(--sub);margin-top:10px}
+.nfmain .finalbtns{margin-top:14px}
+.nfmain h2{font-size:19px;font-weight:800;letter-spacing:-.4px;color:var(--ink);margin:26px 0 10px}
+.nfmain .nflist{display:flex;flex-direction:column;gap:8px}
+.nfmain .nflist .xlink{margin-top:0}
+/* A-4 모바일 터치 타깃 44px */
+@media (max-width:700px){
+  .faq summary{padding:11px 0}
+  .criteria>summary{min-height:44px}
+  .pickgo,.finalbtns .pickgo{display:flex;align-items:center;justify-content:center;min-height:44px}
+  .pnav a{height:auto;min-height:44px}
+  .chips a,.chips button{display:inline-flex;align-items:center;min-height:44px}
+  a.more{padding:13px 0}
+  .hsearch{height:44px}
+  .hsearch input{height:100%}
+}

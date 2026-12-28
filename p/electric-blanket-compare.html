@@ -7,7 +7,7 @@
 <meta name="description" content="전기장판 4종 비교. 한일 HL-D205(25) 27,900원·일월 39,900원·곰표한일 MSP-C100GY 42,900원·경동나비엔 EME510-SP 218,000원. 하루 8시간 월 3,650~9,270원, 5년 131,150~380,250원, KC·소비자원 시험.">
 <link rel="canonical" href="https://shop.hh-fun.com/p/electric-blanket-compare.html">
 <link rel="alternate" type="application/rss+xml" title="실속살림 상점 RSS" href="https://shop.hh-fun.com/rss.xml" />
-<link rel="stylesheet" href="../style.css?v=20261228a">
+<link rel="stylesheet" href="../style.css?v=20261228b">
 <style>
 /* 6탄 전기히터 페이지 전용 — 모델 카드·접이식 전체 스펙·표 가독성. 기존 색·변수·컴포넌트 재사용 */
 .knum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
@@ -111,6 +111,14 @@ ul.facts li{font-size:15px;line-height:1.5}
 .criteria>.cbody>section.whybox{padding:0 0 2px;border:0;border-radius:0;background:transparent}
 .criteria>.cbody>section>.tbl-wrap{margin-top:8px}
 
+
+/* 2026-12-28 A-3 — 5열 이상 넓은 표: 모바일만 가로 스크롤(PC 레이아웃 유지) */
+@media (max-width:700px){
+  .tbl-wrap.scrollx{overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .tbl-wrap.scrollx table{min-width:640px;table-layout:auto;width:auto}
+  .tbl-wrap.scrollx td,.tbl-wrap.scrollx th{padding:6px 7px}
+  .tbl-wrap.scrollx+.cap::before{content:'← 표를 좌우로 넘겨 보세요. ';font-weight:700;color:var(--accent)}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -272,7 +280,7 @@ ul.facts li{font-size:15px;line-height:1.5}
 <div class="wrap">
 
   <header class="phead">
-    <a class="brand" href="../index.html" aria-label="실속살림 홈"><img class="logo" src="../assets/favicon-192.png" alt="" width="30" height="30"><b>실속살림</b></a>
+    <a class="brand" href="../index.html" aria-label="실속살림 홈"><img class="logo" src="../assets/logo-64.png" alt="" width="30" height="30"><b>실속살림</b></a>
     <nav class="pnav" aria-label="바로가기"><a href="guides.html">비교표</a><a href="../index.html">홈</a></nav>
   </header>
   <p class="crumb">전기장판 › 비교표</p>
@@ -667,7 +675,7 @@ ul.facts li{font-size:15px;line-height:1.5}
     <p class="cap">한국소비자원 「비교공감 제2025-22호」(2025-12-11 공개)<sup class="fnref"><a href="#fn3">3)</a></sup> · 최근 3년 안에 탄소매트를 쓴 소비자 500명 설문에서 선호도 상위 10개 브랜드의 1인용·세탁 가능 제품을 시험 · 가격은 2025년 9월 온라인 구입가 · 주위온도 20℃·습도 50%</p>
     <details class="fold">
       <summary>10종 성적표 — 최대 표면온도·온도편차·발열속도·8시간 소비전력량 보기 (굵은 줄이 이 페이지 4종)</summary>
-      <div class="tbl-wrap fit">
+      <div class="tbl-wrap fit scrollx">
         <table>
           <thead><tr><th>브랜드 · 모델</th><th class="num">최대 표면</th><th class="num">온도편차</th><th class="num">35℃까지</th><th class="num">8시간</th><th class="num">월 비용</th></tr></thead>
           <tbody>
@@ -804,7 +812,7 @@ ul.facts li{font-size:15px;line-height:1.5}
   </p>
 
   <footer class="foot">
-    <div class="footbrand"><img class="logo" src="../assets/favicon-192.png" alt="" width="22" height="22"><b>실속살림 상점</b><span class="footshop">shop.hh-fun.com</span></div>
+    <div class="footbrand"><img class="logo" src="../assets/logo-64.png" alt="" width="22" height="22"><b>실속살림 상점</b><span class="footshop">shop.hh-fun.com</span></div>
     <p class="footdesc">전기요금·스펙·가격을 직접 계산해 비교하는 생활 살림 상점입니다.</p>
     <ul class="footinfo">
       <li><span class="k">운영</span><span>히펀 (생활비절약연구소)</span></li>
