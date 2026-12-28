@@ -94,6 +94,27 @@ ul.facts li{font-size:15px;line-height:1.5}
 .qadd blockquote{margin:5px 0 0;padding:0;font-size:15px;font-weight:700;line-height:1.6;color:#0F2544;word-break:keep-all;overflow-wrap:break-word}
 .qadd .qsrc{font-size:11.5px;line-height:1.55;color:var(--sub);margin:6px 0 0}
 .qadd .qsrc a{color:#1D4ED8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
+
+/* 첫 화면 정리 — 1줄 고지·접이식 비교 기준 (11탄 템플릿) */
+.topdisc{margin:6px 0 0;font-size:12px;line-height:1.5}
+.criteria{margin-top:10px;border:1px solid #E2E8F0;border-radius:12px;background:#F8FAFC}
+.criteria>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:10px 12px;font-size:13px;font-weight:800;color:#334155;letter-spacing:-.2px;line-height:1.45}
+.criteria>summary::-webkit-details-marker{display:none}
+.criteria>summary::after{content:'＋';flex:none;font-size:13px;font-weight:800;color:var(--accent);line-height:1}
+.criteria[open]>summary::after{content:'－'}
+.criteria>.cbody{padding:0 12px 12px;border-top:1px solid #E2E8F0}
+.criteria .pricerow{display:block;margin-top:10px}
+.criteria .pricerow .ref{font-size:12.5px;line-height:1.65;color:#475569}
+.criteria .disc{margin:8px 0 0;font-size:13px;line-height:1.65}
+.criteria .lead{margin:8px 0 0;font-size:13px;line-height:1.7;font-weight:600;color:#334155}
+@media(max-width:560px){.criteria .pricerow .ref{font-size:12px}}
+
+/* 하단 각주·출처·부록 접이식 — 접힌 블록 안 원문 섹션 여백 */
+.criteria>.cbody>section{margin-top:0}
+.criteria>.cbody>section>h2{margin-top:12px}
+.criteria>.cbody>section.whybox{padding:0 0 2px;border:0;border-radius:0;background:transparent}
+.criteria>.cbody>section>.tbl-wrap{margin-top:8px}
+
 </style>
 <script type="application/ld+json">
 {
@@ -166,11 +187,7 @@ ul.facts li{font-size:15px;line-height:1.5}
 
   <p class="crumb"><a href="guides.html">비교표 모음</a> › 공기청정기 4종 1년 유지비 비교</p>
   <h1 class="pt">공기청정기 4종 비교<br>샤오미·위닉스·삼성·LG 1년 유지비</h1>
-  <div class="pricerow"><span class="ref">수정 2026-12-27 · 최초 작성 2026-12-17 · 최종 검증 2026-12-27 · 가격 점검 2026-12-27 확인 쿠팡 판매가(샤오미·삼성 2026-12-27 확인 · 위닉스·LG 2026-12-27 확인) · 전기 2026년 4분기 주택용 저압 기준 · 소모품 2026년 12월 제조사 공식 표시가 · 면적 2026-12-27 확인(에너지공단 121 품목·CA 인증현황) · <b style="display:inline">1년 유지비, 2026년 12월 현행 기준</b><br><b style="display:inline">고른 기준</b>: 본체값이 아니라 1년 총액(본체+정품 필터+24시간 전기)이 낮은 순</span></div>
-
-  <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
-
-  <p class="lead">실속살림이 공기청정기 4종의 쿠팡 판매가·정품 필터값·한전 요금표와 함께 에너지공단 표준사용면적·CA 적용면적을 대조했습니다. 1년 총액은 <b>샤오미 4 라이트 278,431원</b>, 3년 총액은 <b>삼성 블루스카이 3100 519,871원</b>이 최저입니다.</p>
+  <p class="disc topdisc">※ 쿠팡 파트너스 활동 포함(수수료 제공) · 2026-12-27 확인가 (가격 수시 변동)</p>
 
   <div class="summary concl" id="concl">
     <b>결론 한 줄 — 상황별로 고르면</b>
@@ -181,6 +198,20 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><span class="sit">15평·360°</span><span class="ar">→</span><span class="pp"><a href="lg-puricare-360-hit-50.html">LG 퓨리케어 360 Hit 50㎡</a> <b>305,000원</b></span></li>
     </ul>
   </div>
+  
+
+  <details class="criteria">
+    <summary>비교 기준·요약 원문 보기</summary>
+    <div class="cbody">
+<div class="pricerow"><span class="ref">수정 2026-12-27 · 최초 작성 2026-12-17 · 최종 검증 2026-12-27 · 가격 점검 2026-12-27 확인 쿠팡 판매가(샤오미·삼성 2026-12-27 확인 · 위닉스·LG 2026-12-27 확인) · 전기 2026년 4분기 주택용 저압 기준 · 소모품 2026년 12월 제조사 공식 표시가 · 면적 2026-12-27 확인(에너지공단 121 품목·CA 인증현황) · <b style="display:inline">1년 유지비, 2026년 12월 현행 기준</b><br><b style="display:inline">고른 기준</b>: 본체값이 아니라 1년 총액(본체+정품 필터+24시간 전기)이 낮은 순</span></div>
+
+  <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
+
+  <p class="lead">실속살림이 공기청정기 4종의 쿠팡 판매가·정품 필터값·한전 요금표와 함께 에너지공단 표준사용면적·CA 적용면적을 대조했습니다. 1년 총액은 <b>샤오미 4 라이트 278,431원</b>, 3년 총액은 <b>삼성 블루스카이 3100 519,871원</b>이 최저입니다.</p>
+
+  
+    </div>
+  </details>
   <div class="knum" aria-label="핵심 숫자 3개">
     <div><b>278,431원</b><span>1년 총액 최저 샤오미 4 라이트<br>최고 469,790원 LG</span></div>
     <div><b>519,871원</b><span>3년 총액 최저 삼성 블루스카이 3100<br>샤오미 525,353원, 5,482원 차이</span></div>
@@ -530,7 +561,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </details>
   </section>
 
-  <section class="whybox" id="reject-table">
+  <details class="criteria">
+    <summary>탈락 기준표 보기</summary>
+    <div class="cbody">
+<section class="whybox" id="reject-table">
     <h2><span class="ico">🚫</span>이런 가정이면 바로 탈락 — 탈락 기준표</h2>
     <p class="h2lead">1㎡당 소비전력 0.73W/㎡ 이상(삼성·샤오미)이거나 CA 소음도 48dB 이상(삼성 48.1·위닉스 48.3), CA 적용면적 미확인(샤오미)이면 기존 검증 숫자만으로 바로 탈락시켰습니다(확인 2026-12-26).</p>
     <div class="tbl-wrap fit">
@@ -548,6 +582,8 @@ ul.facts li{font-size:15px;line-height:1.5}
       </table>
     </div>
   </section>
+    </div>
+  </details>
 
   <section class="whybox">
     <h2><span class="ico">📋</span>선정 기준 · 탈락한 제품과 이유</h2>
@@ -703,7 +739,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </details>
   </section>
 
-  <section class="sec" id="price-history">
+  <details class="criteria">
+    <summary>최근 가격 변동 기록 보기</summary>
+    <div class="cbody">
+<section class="sec" id="price-history">
     <h2>최근 가격 변동 기록</h2>
     <p class="h2lead">이번 주(12-27 확인)에는 샤오미 4 라이트 157,800→154,970원(−2,830원, 12-20), 위닉스 제로S 154,390→159,000원(+4,610원, 12-21), LG 퓨리케어 360 Hit 50㎡ 305,180→305,000원(−180원, 12-22)이 바뀌었고, 12-27 확인가가 최신입니다. 1년 총액 최저는 샤오미 278,431원, 3년 총액 최저는 삼성 블루스카이 3100 519,871원입니다.</p>
     <div class="tbl-wrap fit">
@@ -721,6 +760,8 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
     <p class="cap">2026-12-20 주간 가격 점검 기준 · 바뀐 값만 날짜와 함께 새 줄로 남깁니다 · 쿠팡 판매가는 수시로 바뀝니다</p>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>자주 묻는 질문</h2>
@@ -744,11 +785,16 @@ ul.facts li{font-size:15px;line-height:1.5}
     <p style="margin-top:12px;font-size:15px;font-weight:800"><a href="air-purifier-questions.html" style="color:#1D4ED8;text-decoration:underline;text-underline-offset:2px">공기청정기 질문 더 보기 →</a></p>
   </section>
 
-  <section class="sec" id="sources">
+  <details class="criteria">
+    <summary>공식 출처·각주 보기</summary>
+    <div class="cbody">
+<section class="sec" id="sources">
     <h2>공식 출처 — 각주</h2>
     <p class="h2lead">이 페이지의 모든 수치는 한국전력·제조사 공식 사양·한국에너지공단·한국공기청정협회 CA 인증현황에서 확인한 값만 사용했습니다(확인일 2026-12-26).</p>
     <p class="srcs"><b>공식 출처 · 확인일 2026-12-26(가격 2026-12-20)</b> — <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a> · <a href="https://eep.energy.or.kr/certification/certi_view_121.aspx?no=288250042" target="_blank" rel="noopener">한국에너지공단 효율관리제도 AC-M17-SC(표준사용면적 44.2㎡·0.83W/㎡·연 15,000원·3등급)</a> · <a href="https://eep.energy.or.kr/certification/certi_view_121.aspx?no=288240190" target="_blank" rel="noopener">AZSE430-JWK(44㎡·0.63W/㎡·12,000원·2등급)</a> · <a href="https://eep.energy.or.kr/certification/certi_view_121.aspx?no=288250051" target="_blank" rel="noopener">AP70F03102RTD(33.7㎡·0.73W/㎡·10,000원·3등급)</a> · <a href="https://eep.energy.or.kr/certification/certi_view_121.aspx?no=288250174" target="_blank" rel="noopener">AS156HWWC(50.5㎡·0.53W/㎡·11,000원·2등급)</a> · <a href="https://www.kaca.or.kr/web_basic/certistatus_new/list.php?pagen=1415&amp;searchcerti=2" target="_blank" rel="noopener">한국공기청정협회 CA 인증현황(실내공기청정기 CA — 위닉스 43.1㎡·5.6㎥/min·48.3dB CA13AO17 / 삼성 33.1㎡·4.3㎥/min·48.1dB CA01ABV22 / LG 50.1㎡·6.5㎥/min·47.2dB CA132A0E25 / 샤오미 조회 결과 없음, 확인 2026-12-26)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-air-purifier-4-lite/" target="_blank" rel="noopener">샤오미 공식 제품 페이지(스마트 공기청정기 4 라이트 — 최대 출력 33W·25~43㎡·필터 6~12개월)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-air-purifier-4-lite/specs/" target="_blank" rel="noopener">샤오미 공식 사양 페이지(AC-M17-SC·25~43m²·360m³/h·약 4.8kg)</a> · <a href="https://winix.com/product/843" target="_blank" rel="noopener">위닉스 공식 제품 페이지 제로 S(AZSE430-JWK — 43m²·34W·7.9kg·PM10/조도 센서)</a> · <a href="https://www.winix.com/product/6" target="_blank" rel="noopener">위닉스 공식몰 제로S 필터세트 CAF-I0S3(57,000원)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=ZH07067-17009F" target="_blank" rel="noopener">제품안전정보센터 KC ZH07067-17009F(적합)</a> · <a href="https://www.samsungsvc.co.kr/shop/product/0000115269" target="_blank" rel="noopener">삼성전자서비스 소모품샵 CFX-K100D(49,000원·AP70F03102RTD 정식 호환)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-SEC-AIR2206" target="_blank" rel="noopener">국립전파연구원 적합성 인증 R-R-SEC-AIR2206(파생모델 AP70F03102RTD)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=YU07266-22001C&amp;certUid=5950354" target="_blank" rel="noopener">제품안전정보센터 KC YU07266-22001C(모델 AX033B310GGD·파생모델 AP70F03102RTD·적합)</a> · <a href="https://www.lge.co.kr/product/air-purifier/as156hwwc" target="_blank" rel="noopener">LG전자 공식 제품 페이지 AS156HWWC(50㎡·34W·2등급·6.7kg·PM1.0/냄새 센서·취침 21dB)</a> · <a href="https://www.lge.co.kr/product/care-accessories/360-air-purifier/adq30041401" target="_blank" rel="noopener">LG전자 공식몰 탈취청정 V2 필터 PFSAJC01(89,000원·회원가 78,000원)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-LGE-AS186HWWL" target="_blank" rel="noopener">국립전파연구원 R-R-LGE-AS186HWWL(파생 AS156HWWC)</a><br>샤오미 정품 필터 49,900원의 공식 스토어 원문 링크와 샤오미 KC 인증 원문은 확인 중(2026-12-17~18 공식 판매처 표시가 기준). 샤오미 AC-M17-SC는 CA 인증현황 조회 결과가 없어 CA 적용면적·청정화능력·소음도를 미확인으로 표기했습니다(2026-12-26). — <span class="vtag ok">공식 확인</span> 요금표·제조사 공식 사양·삼성/위닉스/LG 필터 공식 판매가·적합성/KC 인증 / <span class="vtag calc">계산값</span> 연간 전기요금·1년·2년 총액 / <span class="vtag unk">미확인</span> 샤오미 필터 공식 스토어 원문 링크·샤오미 KC 인증 원문·삼성닷컴 국내 제품 페이지·삼성 3100 소음 수치</p>
   </section>
+    </div>
+  </details>
 
   <p class="srcnote">
     <b>다른 비교표</b> — <a href="winter-heating-compare.html">1탄: 욕실 온풍기 4종 비교(전기요금·방수등급)</a> · <a href="2027-flight-carryon-rules.html">2탄: 기내 반입 20000mAh 보조배터리 4종 비교</a> · <a href="winter-condensation-freeze-compare.html">4탄: 창문 단열 뽁뽁이 4종 비교</a> · <a href="humidifier-compare.html">5탄: 가습기 4종 비교</a> · <a href="guides.html">비교표 모음 전체 보기</a><br>

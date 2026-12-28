@@ -108,6 +108,27 @@ ul.facts li{font-size:15px;line-height:1.5}
 .mcard .grid4 b.neg{color:#B45309}
 @media(max-width:600px){.lead{font-size:15px;line-height:1.68}.quote{font-size:13.5px}}
 
+
+/* 첫 화면 정리 — 1줄 고지·접이식 비교 기준 (11탄 템플릿) */
+.topdisc{margin:6px 0 0;font-size:12px;line-height:1.5}
+.criteria{margin-top:10px;border:1px solid #E2E8F0;border-radius:12px;background:#F8FAFC}
+.criteria>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:10px 12px;font-size:13px;font-weight:800;color:#334155;letter-spacing:-.2px;line-height:1.45}
+.criteria>summary::-webkit-details-marker{display:none}
+.criteria>summary::after{content:'＋';flex:none;font-size:13px;font-weight:800;color:var(--accent);line-height:1}
+.criteria[open]>summary::after{content:'－'}
+.criteria>.cbody{padding:0 12px 12px;border-top:1px solid #E2E8F0}
+.criteria .pricerow{display:block;margin-top:10px}
+.criteria .pricerow .ref{font-size:12.5px;line-height:1.65;color:#475569}
+.criteria .disc{margin:8px 0 0;font-size:13px;line-height:1.65}
+.criteria .lead{margin:8px 0 0;font-size:13px;line-height:1.7;font-weight:600;color:#334155}
+@media(max-width:560px){.criteria .pricerow .ref{font-size:12px}}
+
+/* 하단 각주·출처·부록 접이식 — 접힌 블록 안 원문 섹션 여백 */
+.criteria>.cbody>section{margin-top:0}
+.criteria>.cbody>section>h2{margin-top:12px}
+.criteria>.cbody>section.whybox{padding:0 0 2px;border:0;border-radius:0;background:transparent}
+.criteria>.cbody>section>.tbl-wrap{margin-top:8px}
+
 </style>
 <script type="application/ld+json">
 {
@@ -286,11 +307,7 @@ ul.facts li{font-size:15px;line-height:1.5}
   </header>
   <p class="crumb">음식물처리기 › 비교표 9탄</p>
   <h1 class="pt">음식물처리기 4종 비교 — 실속살림<br>미닉스 · 스마트카라 · 린클 · 쿠쿠</h1>
-  <div class="pricerow"><span class="ref">수정 2026-12-28 · 가격 2026-12-27~28 확인 쿠팡 판매가(미닉스 358,000원·스마트카라 379,000원·린클 578,000원·쿠쿠 328,900원, 쿠쿠는 쿠폰 전) · 전기 2026년 4분기 주택용 저압(월 250kWh 가정·2단계 258원/kWh) · 소비자원 시험은 비교공감 제2025-2호(2025-01-23)·2026년 12월 현행 기준<br><b style="display:inline">고른 기준</b>: 처리 방식(건조분쇄 vs 미생물)·용량·처리 시간·감량률·월 전기요금·소음·필터값과 교체 주기·1·3년 총비용·세척·인증·후기 표본</span></div>
-
-  <p class="disc">이 페이지의 제품 이름·버튼 링크는 모두 이 사이트의 내부 비교·상품 페이지로 연결됩니다. 각 상품 페이지의 ‘쿠팡에서 최저가 확인하기’ 버튼은 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 가격은 2026-12-27~28 확인 값이며 수시로 바뀝니다.</p>
-
-  <p class="lead">실속살림이 2026-12-27~28 확인한 결과, 같은 2L 건조분쇄식인 <b>미닉스 더 플렌더 PRO(358,000원)</b>·<b>스마트카라 400 Pro 2(379,000원)</b>·<b>쿠쿠 에코웨일 큐브 2L(328,900원)</b> 가운데 쿠쿠가 본체값은 가장 낮지만, 정품 활성탄 필터가 25,900원(3~4개월)으로 미닉스·스마트카라(22,000원)보다 비싸 <b>3년 총비용은 미닉스가 695,320~761,320원으로 가장 낮고 쿠쿠는 743,116~820,816원</b>입니다. 한국소비자원 9종 시험에서 4종 중 유일하게 실측 근거가 있는 스마트카라 SC-D0208은 감량 77.0%·작동 4시간 45분·소음 30dB(A)·필터 탈취 우수(초기·3개월 후)를 받았습니다. <b>린클 프라임300(578,000원)</b>은 미생물식으로 필터값이 1년 19,800~39,600원에 그치지만 상시 전원(월 9,660원)과 본체값 때문에 <b>3년 총비용은 미닉스보다 약 28만~29만 원 높고</b>, 매일 1회씩 돌리면 약 3.1년에 역전됩니다.</p>
+  <p class="disc topdisc">※ 쿠팡 파트너스 활동 포함(수수료 제공) · 2026-12-27~28 확인가 (가격 수시 변동)</p>
 
   <div class="summary concl" id="concl">
     <b>실속살림의 결론 한 줄 — 상황별로 고르면</b>
@@ -302,6 +319,20 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><span class="sit">매일 1회로 본체 차 회수</span><span class="ar">→</span><span class="pp">린클, 미닉스보다 <b>약 3.1년</b></span></li>
     </ul>
   </div>
+  
+
+  <details class="criteria">
+    <summary>비교 기준·요약 원문 보기</summary>
+    <div class="cbody">
+<div class="pricerow"><span class="ref">수정 2026-12-28 · 가격 2026-12-27~28 확인 쿠팡 판매가(미닉스 358,000원·스마트카라 379,000원·린클 578,000원·쿠쿠 328,900원, 쿠쿠는 쿠폰 전) · 전기 2026년 4분기 주택용 저압(월 250kWh 가정·2단계 258원/kWh) · 소비자원 시험은 비교공감 제2025-2호(2025-01-23)·2026년 12월 현행 기준<br><b style="display:inline">고른 기준</b>: 처리 방식(건조분쇄 vs 미생물)·용량·처리 시간·감량률·월 전기요금·소음·필터값과 교체 주기·1·3년 총비용·세척·인증·후기 표본</span></div>
+
+  <p class="disc">이 페이지의 제품 이름·버튼 링크는 모두 이 사이트의 내부 비교·상품 페이지로 연결됩니다. 각 상품 페이지의 ‘쿠팡에서 최저가 확인하기’ 버튼은 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 가격은 2026-12-27~28 확인 값이며 수시로 바뀝니다.</p>
+
+  <p class="lead">실속살림이 2026-12-27~28 확인한 결과, 같은 2L 건조분쇄식인 <b>미닉스 더 플렌더 PRO(358,000원)</b>·<b>스마트카라 400 Pro 2(379,000원)</b>·<b>쿠쿠 에코웨일 큐브 2L(328,900원)</b> 가운데 쿠쿠가 본체값은 가장 낮지만, 정품 활성탄 필터가 25,900원(3~4개월)으로 미닉스·스마트카라(22,000원)보다 비싸 <b>3년 총비용은 미닉스가 695,320~761,320원으로 가장 낮고 쿠쿠는 743,116~820,816원</b>입니다. 한국소비자원 9종 시험에서 4종 중 유일하게 실측 근거가 있는 스마트카라 SC-D0208은 감량 77.0%·작동 4시간 45분·소음 30dB(A)·필터 탈취 우수(초기·3개월 후)를 받았습니다. <b>린클 프라임300(578,000원)</b>은 미생물식으로 필터값이 1년 19,800~39,600원에 그치지만 상시 전원(월 9,660원)과 본체값 때문에 <b>3년 총비용은 미닉스보다 약 28만~29만 원 높고</b>, 매일 1회씩 돌리면 약 3.1년에 역전됩니다.</p>
+
+  
+    </div>
+  </details>
   <div class="knum" aria-label="핵심 숫자 3개">
     <div><b>695,320원</b><span>미닉스 3년 총비용 (월 10회)<br>쿠쿠 743,116원 · 스마트카라 744,184원 · 린클 985,142원~</span></div>
     <div><b>328,900원</b><span>쿠쿠 에코웨일 큐브 2L 본체 (4종 최저)<br>필터 25,900원 · 3~4개월 · 소음 19.2dB(건조)</span></div>
@@ -504,7 +535,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     <p class="cap">소비자원 시험의 연 에너지비용(주 2회·120원/kWh)은 스마트카라 SC-D0208이 7,900원으로, 정격 600W×3시간으로 계산한 값(연 65.8kWh → 2026년 258원/kWh 기준 약 16,960원)보다 낮습니다. 실제로는 건조 중 전력이 간헐적으로 들어가기 때문이며, 이 페이지 표는 상한(보수적) 기준입니다. 쿠쿠는 표준 5~6시간으로 돌리면 전기요금이 1회 3시간 기준의 1.7~2배까지 올라갑니다.</p>
   </section>
 
-  <section class="sec">
+  <details class="criteria">
+    <summary>한국소비자원 시험 결과 보기</summary>
+    <div class="cbody">
+<section class="sec">
     <h2>한국소비자원 비교공감 제2025-2호 — 음식물처리기 9종 시험</h2>
     <p class="h2lead">한국소비자원 비교공감 제2025-2호(2025-01-23 공개)는 건조분쇄형 9종을 시험했고, 이 페이지 4종 중 스마트카라 SC-D0208만 시험 대상으로 감량 77.0%·작동 4시간 45분·소음 30dB(A)·탈취 ★★★을 받았습니다.</p>
     <p class="cap">2025-01-23 공개 · 건조분쇄형 9종 · 표준 음식쓰레기(곡물·채소·과일·어육류 500g) 일반모드 · 10시간 간격 2회 투입 · 굵은 줄이 이 페이지 제품(스마트카라 SC-D0208)</p>
@@ -516,6 +550,8 @@ ul.facts li{font-size:15px;line-height:1.5}
     </table></div>
     <p class="cap">★ 상대적 우수 · ★★ 보통 · ★ 미흡. 감량성능은 9종 모두 76.0~78.1%로 유의미한 차이가 없었고, 작동시간은 3시간 13분(리쿡)~12시간 15분(휴렉)으로 최대 3.8배, 최대 소음은 23~42dB(A)로 모두 조용한 수준이었습니다. 연 에너지비용은 1kWh당 120원(2025년 한전 전력량 최하등급 기준)·주 2회 사용, 연 필터비는 사용설명서 권장 횟수(연 2~6회) 기준입니다. 9종 중 8개 업체는 감량성능을 수분이 많은 재료(오이·수박 등)로 표시·광고하고 있어 표준 음식쓰레기 기준 병기를 권고받았습니다. 환경표지 인증 4종(쿠쿠 CFD-D301DCNW·에코체 ECC-888·휴롬 FD-B03FWH·스마트카라 SC-D0208)은 구매 시 국가보조금(2024년 기준 20만~70만 원, 지자체별 상이)을 받을 수 있었습니다.</p>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>🧭 이럴 땐 이 제품</h2>
@@ -532,7 +568,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </ul>
   </section>
 
-  <section class="sec">
+  <details class="criteria">
+    <summary>선정·탈락 기준 원문 보기</summary>
+    <div class="cbody">
+<section class="sec">
     <h2>📋 선정 기준 · 탈락한 제품 · 이런 분께는 비추천</h2>
     <p class="h2lead">실속살림은 판매량 상위 4개 브랜드를 건조분쇄 3종+미생물 1종으로 나눠 고르고, 소비자원 시험에 포함된 스마트카라 SC-D0208의 실측 근거를 함께 확인했으며 탈락 제품은 아래에 적었습니다(확인 2026-12-28).</p>
     <div class="whybox">
@@ -554,6 +593,8 @@ ul.facts li{font-size:15px;line-height:1.5}
     </ul>
     </div>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>구매자 후기에서 갈리는 지점</h2>
@@ -571,7 +612,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </table></div>
   </section>
 
-  <section class="sec" id="price-history">
+  <details class="criteria">
+    <summary>최근 가격 변동 기록 보기</summary>
+    <div class="cbody">
+<section class="sec" id="price-history">
     <h2>최근 가격 변동 기록</h2>
     <p class="h2lead">2026-12-18 미닉스가 353,000원에서 358,000원으로 올랐고, 스마트카라·린클은 2026-12-27 첫 등록, 쿠쿠는 12-22 35,000원 내려 328,900원이 됐습니다(쿠팡 판매가).</p>
     <div class="tbl-wrap fit">
@@ -587,6 +631,8 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
     <p class="cap">2026-12-27~28 확인 · 쿠팡 판매가는 수시로 바뀌니 결제 전 판매처에서 다시 확인하세요.</p>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>핵심 질문 4개 — 숫자로 바로 답</h2>
@@ -605,7 +651,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
   </section>
 
-  <section class="sec datacard">
+  <details class="criteria">
+    <summary>비교 분석 데이터 카드 보기</summary>
+    <div class="cbody">
+<section class="sec datacard">
     <h2>HH-FUN 비교 분석 데이터 카드</h2>
     <p class="h2lead">이 페이지의 1·2·3년 총비용은 실속살림이 본체값·필터값·한전 2026년 4분기 주택용 저압 요금(2단계 258원/kWh)으로 같은 기준에서 직접 계산한 값입니다(확인 2026-12-28).</p>
     <p class="cap">2026-12-28 확인 · 이 페이지 수치의 출처와 계산 방식을 8줄로 정리했습니다</p>
@@ -625,6 +674,8 @@ ul.facts li{font-size:15px;line-height:1.5}
       </table>
     </div>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>자주 묻는 질문</h2>
@@ -644,13 +695,18 @@ ul.facts li{font-size:15px;line-height:1.5}
   <p class="cap">실속살림이 이 페이지의 비교표·공식 출처 기준으로 답했습니다.</p>
   </section>
 
-  <section class="sec" id="sources">
+  <details class="criteria">
+    <summary>공식 출처·각주 보기</summary>
+    <div class="cbody">
+<section class="sec" id="sources">
     <h2>공식 출처 — 각주</h2>
     <p class="h2lead">이 페이지의 모든 수치는 한국전력·한국소비자원·제조사 공식몰 등 아래 공식 출처에서 확인한 값만 사용했습니다(확인일 2026-12-27~28).</p>
     <p class="srcs"><b>각주 · 공식 출처</b> (확인일 2026-12-27~28) — 한국소비자원 비교공감 제2025-2호·미닉스 설명서·판매 고시·제조사 공식몰·쿠팡 상품 페이지·쿠팡 가격 추적 집계·한전 요금표입니다.</p>
     <ol class="fnlist"><li id="fn1">한국소비자원 「비교공감 제2025-2호」 가정용 음식물 처리기 (소비자24, 2025-01-23) — 9종 감량·작동시간·소음·탈취·연 에너지·필터비·환경표지·시험가격 <a href="https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=A1080755" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn2">한국소비자원 보도자료 「가정용 음식물(쓰레기)처리기 품질비교시험」 (2025-01-23) — 감량 76.0~78.1%, 작동시간 최대 3.8배 차이, 탈취 우수 5종, 연 에너지 6,000~24,300원, 연 필터 46,000~159,600원 <a href="https://www.kca.go.kr/home/sub.do?menukey=4002&mode=view&no=1003808748" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn3">미닉스 더 플렌더 PRO 공식 사용설명서(2025.03) — MNFD-120·정격 0.5kW·감량률 80% 내외·필터 평균 3~4개월 <a href="https://minix.life/web/upload/pdf/manual_flender_pro_20250331.pdf" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn4">미닉스 더플렌더 PRO MNFD-120G 판매 고시(현대Hmall) — 적합등록 YH07333-23001C, 0.5kW·220V/60Hz·2L·195×422×341mm·9kg·2025년 3월 출시·제조 (주)앳홈 <a href="https://www.hmall.com/md/pda/itemPtc?slitmCd=2260525987" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn5">로우차트 「미닉스 더 플렌더 PRO 음식물 처리기 가정용, MNFD-120G, 그레이지」 쿠팡 가격 추이 — 2026-12-26 358,000원·후기 5,413건·3주 평균 355,550원·역대 최저 353,000원 <a href="https://www.lowchart.com/8658187977-25128899200" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn6">스마트카라 400Pro2 음식물처리기 2L SC-D0208+추가필터1개 판매 고시(현대Hmall) — 안전인증 YM07029-24001, 적합인증 R-R-7SC-SC-D0208, 0.6kW·260×460×360mm·2L·13kg·2024년 5월·무상보증 1년 <a href="https://www.hmall.com/md/pda/itemPtc?slitmCd=2211220538" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn7">타이밍 「스마트카라 400 Pro 2 음식물 처리기 건조기 분쇄기 SC-D0208 (라이트베이지)+추가1필터」 — 2026-12-27 379,000원(판매자로켓)·후기 22건·5.0·평균 405,538원·최저 379,000원(11-10) <a href="https://timing.im/product/MOQspKhs46RUBfvYtdjBDUv3jVvRU6ZHP62shOwNHw4" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn8">스마트카라 공식몰(smartcara.com) 400 시리즈 전용필터 — 1세트 22,000원·4세트 79,000원, SC-D0208 호환, 주 2~3회 약 3~4개월(주방픽 2026-12-08 공식몰 화면 정리) <a href="https://smartcara.com/" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn9">바닥가 「스마트카라 400 시리즈 리필 필터」 — 2026-12-26 22,000원(로켓배송) <a href="https://badakga.com/p/9131616046-26869906059/" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn10">린클 공식몰 「린클 프라임 음식물처리기 Reencle Prime」 — 소비자가 990,000원·판매가 588,000원 <a href="https://reenclestore.com/product/%EB%A6%B0%ED%81%B4-%ED%94%84%EB%9D%BC%EC%9E%84-%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0-reencle-prime/25" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn11">린클 공식몰 「린클 프라임S / 프라임 전용 간편교체 음식물처리기 필터」 — 소비자가 35,000원·판매가 19,800원 <a href="https://reenclestore.com/product/%EB%A6%B0%ED%81%B4-%ED%94%84%EB%9D%BC%EC%9E%84-%ED%94%84%EB%9D%BC%EC%9E%84s-%EC%A0%84%EC%9A%A9-%EA%B0%84%ED%8E%B8%EA%B5%90%EC%B2%B4-%EC%9D%8C%EC%8B%9D%EB%AC%BC%EC%B2%98%EB%A6%AC%EA%B8%B0-%ED%95%84%ED%84%B0-reencle-prime-reencle-primes/39/category/24/display/1/" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn12">린클 공식몰 「린클 전용 미생물 푸드클리너」 — 판매가 55,000원 <a href="https://reenclestore.com/product/%EB%A6%B0%ED%81%B4-%EC%A0%84%EC%9A%A9-%EB%AF%B8%EC%83%9D%EB%AC%BC-%ED%91%B8%EB%93%9C%ED%81%B4%EB%A6%AC%EB%84%88/38/category/86/display/1/" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn13">로우차트 「린클 프라임300 미생물 음식물 처리기 가정용, 스타화이트, RC-PRIME300」 — 2026-12-25 578,000원(로켓배송)·후기 554건·3주 평균 568,561원·역대 최저 528,600원·최고 628,000원 <a href="https://www.lowchart.com/8785180813-25564012541" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn14">다나와 「한미프렉시블 린클 프라임300 (스타화이트)」 스펙 — 미생물·130W·1kg·14L·24시간·감소량 98.6%·소음 28dB·UV살균·9.1kg·305×467×331mm·R-R-BTh-RC-Prime300 <a href="https://prod.danawa.com/info/?cate=10256661&pcode=16970567" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn15">오늘의집 「린클 프라임 미생물 음식물 처리기 (RC-prime300)」 판매 고시 — 전기용품 안전확인 KTC XU070528-21001B·R-R-BTh-RC-Prime300·839개 리뷰 <a href="https://store.ohou.se/goods/3270412" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn16">노써치 「한미프렉시블 린클 Prime300(스타화이트)」 리뷰·스펙 — 소비전력 52W·14L·1kg·24시간·28dB·감소량 98%·자동문열림(모션 센서, 끄기 가능)·활성탄 필터 6~9개월 <a href="https://nosearch.com/product/kitchen/garbage_disposer/detail/Prime300(%EC%8A%A4%ED%83%80%ED%99%94%EC%9D%B4%ED%8A%B8)" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn17">쇼핑집사 「린클 프라임300 미생물 음식물 처리기 가정용, 아이언실버, RC-Prime300」 — 쿠팡 평점 5.0(554)·578,000원(12-26) <a href="https://shoppingjipsa.com/p/8785180813/%EB%A6%B0%ED%81%B4-%ED%94%84%EB%9D%BC%EC%9E%84300-%EB%AF%B8%EC%83%9D%EB%AC%BC-%EC%9D%8C%EC%8B%9D%EB%AC%BC-%EC%B2%98%EB%A6%AC%EA%B8%B0-%EA%B0%80%EC%A0%95%EC%9A%A9-%EC%95%84%EC%9D%B4%EC%96%B8%EC%8B%A4%EB%B2%84-rc-prime300" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn18">한국전력 사이버지점 한글 전기요금표(주택용 저압) · 2026년 4분기 연료비조정단가 (+5.0원/kWh) — 2단계 257.6원/kWh, 월 250kWh 가정 누진 반영 <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li><li id="fn19">쿠팡 「쿠쿠 건조분쇄형 에코웨일 큐브 눌음방지 음식물 처리기 가정용 2L, 그레이스 화이트, CFD-FNL201DCGW」 상품 페이지 — 쿠폰 전 판매가 328,900원·정가 363,800원(9%)·쿠폰 적용가 327,900원·평점 5.0(763)·로켓배송·무료배송 <a href="https://www.coupang.com/vp/products/9496481170?itemId=28287910166&amp;vendorItemId=95258288086" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn20">쿠팡 「쿠쿠 에코웨일 건조분쇄 음식물처리기 교체용 3중복합 탈취필터」 상품 페이지 — 25,900원(정가 26,900원·1,000원 쿠폰)·상품평 1,295·한 달간 3,000명 이상 구매·모델 CFDF-E20C <a href="https://www.coupang.com/vp/products/9157951902" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn21">다나와 「쿠쿠전자 에코웨일 큐브 CFD-FNL201DCGW (일반구매)」 상품 스펙 — 등록 2026.04·분쇄+건조·650W·2L·감소량 97%·소음 19.2dB(건조)·24.8dB(분쇄)·활성탄필터·필터교체주기 3~4개월·고온살균·12kg·199×348×443mm·안전확인 YM07010-25001·적합성 R-R-cke-CFD-F201·최저가 328,900원(쿠팡) <a href="https://prod.danawa.com/info/?cate=10256660&amp;pcode=122621378" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn22">노써치 「쿠쿠전자 에코웨일 큐브 CFD-FNL201DCGW」 스펙·리뷰 — 처리방식 분쇄건조·내부 용량 2L·1회 처리량 1kg·처리시간 5~6시간·소비전력 650W·감소량 90%·소음 22dB·제품크기 199×443×348mm·무게 12kg·가격 33~39만원 <a href="https://nosearch.com/product/kitchen/garbage_disposer/detail/CFD-FNL201DCGW" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn23">오늘의집 「쿠쿠 건조분쇄형 음식물처리기 교체용 3중복합탈취필터 CFDF-E20C」 판매 고시 — 에코웨일 큐브(CFD-FNL201DCGW/GG) 호환·쿠쿠전자·대한민국·40,000원 <a href="https://store.ohou.se/goods/3513587" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn24">쿠쿠 공식몰 「(특가판매) CFD-FNL201DCGW 쿠쿠 건조분쇄형 에코웨일 큐브 2L 음식물처리기」 — 정상가 699,000원·판매가 390,000원(44%)·W199×D443×H348mm·약 12kg·원터치 자동세척·예약 모드·화상 방지 노브 <a href="https://www.cuckoo.co.kr/mall/productView?productNo=10361" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn25">로우차트 「쿠쿠 건조분쇄형 에코웨일 큐브 눌음방지 음식물 처리기 가정용 2L, 그레이스 화이트, CFD-FNL201DCGW」 쿠팡 가격 추이 — 2026-12-28 328,900원(로켓배송)·후기 763건·3주 평균 352,233원·역대 최저 328,900원·최고 424,090원·12-22 −35,000원 <a href="https://www.lowchart.com/9496481170-28287910166" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn26">나누픽 「쿠쿠 에코웨일 큐브 2L CFD-FNL201DCGW」 — 처리통 2L·1회 최대 1kg·199×443×348mm·약 12kg·650W·예약 1~14시간·4단계 복합 탈취(활성탄 1,000g)·필터 3~4개월(하루 500g 기준)·쾌속 50분(100g 조건) <a href="https://nanupick.com/cuckoo-ecowhale-cube-2l/" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li><li id="fn27">네이버 블로그(곰탱이, 2026-09-20) 「쿠쿠 에코웨일 큐브 2L 음식물처리기 CFD-FNL201DCGW 활성탄 필터 교체 방법」 — 약 두 달 반 사용 후 교체 알림·필터 CFDF-20C <a href="https://m.blog.naver.com/babogom87/224417930878" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-28)</span></li></ol>
     <p class="srcs"><span class="vtag ok">공식 확인</span> 소비자원 9종 시험(SC-D0208)·미닉스 설명서·KC 번호·공식몰 필터·미생물 가격·쿠쿠 공식몰·다나와 스펙 · <span class="vtag calc">계산값</span> 월·연 전기요금, 1·2·3년 총비용, 회수 기간, 1년 필터값 · <span class="vtag unk">미확인</span> 미닉스·쿠쿠·린클의 소비자원 시험 결과(시험 대상 아님), 린클 KC 번호 표기 불일치, 린클 소비전력 52W vs 130W 기준 차이, 쿠쿠 감량률 97% vs 90% 표기 차이</p>
   </section>
+    </div>
+  </details>
 
   <p class="srcnote">
     음식물처리기 4종 개별 페이지 — <a href="minix-plender-pro-food-waste.html">미닉스 더 플렌더 PRO</a> · <a href="smartcara-400-pro-2-sc-d0208.html">스마트카라 400 Pro 2</a> · <a href="reencle-prime300-rc-prime300.html">린클 프라임300</a> · <a href="cuckoo-ecowhale-cube-cfd-fnl201dcgw.html">쿠쿠 에코웨일 큐브 2L</a> · <a href="minix-vs-smartcara-food-waste.html">미닉스 vs 스마트카라 1:1 대결</a>.<br>

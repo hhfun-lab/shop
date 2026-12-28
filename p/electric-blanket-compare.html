@@ -90,6 +90,27 @@ ul.facts li{font-size:15px;line-height:1.5}
   .fnlist{padding-left:18px;font-size:11.5px}
   .fnlist li{font-size:11.5px}
 }
+
+/* 첫 화면 정리 — 1줄 고지·접이식 비교 기준 (11탄 템플릿) */
+.topdisc{margin:6px 0 0;font-size:12px;line-height:1.5}
+.criteria{margin-top:10px;border:1px solid #E2E8F0;border-radius:12px;background:#F8FAFC}
+.criteria>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:10px 12px;font-size:13px;font-weight:800;color:#334155;letter-spacing:-.2px;line-height:1.45}
+.criteria>summary::-webkit-details-marker{display:none}
+.criteria>summary::after{content:'＋';flex:none;font-size:13px;font-weight:800;color:var(--accent);line-height:1}
+.criteria[open]>summary::after{content:'－'}
+.criteria>.cbody{padding:0 12px 12px;border-top:1px solid #E2E8F0}
+.criteria .pricerow{display:block;margin-top:10px}
+.criteria .pricerow .ref{font-size:12.5px;line-height:1.65;color:#475569}
+.criteria .disc{margin:8px 0 0;font-size:13px;line-height:1.65}
+.criteria .lead{margin:8px 0 0;font-size:13px;line-height:1.7;font-weight:600;color:#334155}
+@media(max-width:560px){.criteria .pricerow .ref{font-size:12px}}
+
+/* 하단 각주·출처·부록 접이식 — 접힌 블록 안 원문 섹션 여백 */
+.criteria>.cbody>section{margin-top:0}
+.criteria>.cbody>section>h2{margin-top:12px}
+.criteria>.cbody>section.whybox{padding:0 0 2px;border:0;border-radius:0;background:transparent}
+.criteria>.cbody>section>.tbl-wrap{margin-top:8px}
+
 </style>
 <script type="application/ld+json">
 {
@@ -256,11 +277,8 @@ ul.facts li{font-size:15px;line-height:1.5}
   </header>
   <p class="crumb">전기장판 › 비교표</p>
   <h1 class="pt">전기장판 4종 비교<br>한일·일월·곰표한일·경동나비엔</h1>
-  <div class="pricerow"><span class="ref">수정 2026-12-26 · 가격 2026-12-27 확인 쿠팡 판매가(한일 27,900원·일월 39,900원·곰표한일 42,900원·경동나비엔 218,000원) · 2026~27년 겨울 기준, 2026년 12월 현행(한전 2026년 4분기 요금표·한국소비자원 탄소전기매트 10종 시험)<br><b style="display:inline">고른 기준</b>: 탄소 열선 방식·소비전력(59~150W)·하루 2시간·8시간 월 전기요금·1·2·3·5년 총유지비·크기·온도조절·자동 꺼짐·세탁·KC·한국소비자원 시험·후기</span></div>
+  <p class="disc topdisc">※ 쿠팡 파트너스 활동 포함(수수료 제공) · 2026-12-27 확인가 (가격 수시 변동)</p>
 
-  <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
-
-  <p class="lead">실속살림이 가격과 공시값을 같은 기준으로 놓고 비교했습니다. 전기장판 4종 비교. 한일 HL-D205(25) 27,900원·일월 39,900원·곰표한일 MSP-C100GY 42,900원·경동나비엔 EME510-SP 218,000원. 하루 8시간 월 3,650~9,270원, 5년 131,150~380,250원, KC·소비자원 시험.</p>
   <div class="summary concl" id="concl">
     <b>실속살림의 결론 한 줄 — 상황별로 고르면</b>
     <ul>
@@ -270,6 +288,19 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><span class="sit">0.5℃ 단위·온도 균일·3년 무상</span><span class="ar">→</span><span class="pp"><a href="navien-eme510-sp-carbon-mat.html">경동나비엔 EME510-SP</a> <b>218,000원</b></span></li>
     </ul>
   </div>
+  
+
+  <details class="criteria">
+    <summary>비교 기준·요약 원문 보기</summary>
+    <div class="cbody">
+<div class="pricerow"><span class="ref">수정 2026-12-26 · 가격 2026-12-27 확인 쿠팡 판매가(한일 27,900원·일월 39,900원·곰표한일 42,900원·경동나비엔 218,000원) · 2026~27년 겨울 기준, 2026년 12월 현행(한전 2026년 4분기 요금표·한국소비자원 탄소전기매트 10종 시험)<br><b style="display:inline">고른 기준</b>: 탄소 열선 방식·소비전력(59~150W)·하루 2시간·8시간 월 전기요금·1·2·3·5년 총유지비·크기·온도조절·자동 꺼짐·세탁·KC·한국소비자원 시험·후기</span></div>
+
+  <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
+
+  <p class="lead">실속살림이 가격과 공시값을 같은 기준으로 놓고 비교했습니다. 전기장판 4종 비교. 한일 HL-D205(25) 27,900원·일월 39,900원·곰표한일 MSP-C100GY 42,900원·경동나비엔 EME510-SP 218,000원. 하루 8시간 월 3,650~9,270원, 5년 131,150~380,250원, KC·소비자원 시험.</p>
+  
+    </div>
+  </details>
   <div class="knum" aria-label="핵심 숫자 3개">
     <div><b>5,620원</b><span>하루 8시간 월 최대 차이(2.5배)<br>9,270원 vs 3,650원</span></div>
     <div><b>2.2℃</b><span>경동나비엔 온도편차(10종 중 3번째로 작음)<br>0.5℃ 단위·머리부 무열선</span></div>
@@ -521,7 +552,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
   </section>
 
-  <section class="sec datacard">
+  <details class="criteria">
+    <summary>비교 분석 데이터 카드 보기</summary>
+    <div class="cbody">
+<section class="sec datacard">
     <h2>HH-FUN 비교 분석 데이터 카드</h2>
     <p class="h2lead">이 페이지의 전기요금·총유지비는 실속살림이 판매 표기 소비전력(한일 150W·일월 59W·곰표한일 90W·경동나비엔 105W)과 한전 2026년 4분기 주택용 저압 요금표로 직접 계산한 값입니다(확인 2026-12-27).</p>
     <p class="cap">2026-12-27 확인 · 이 페이지 수치의 출처와 계산 방식을 8줄로 정리했습니다</p>
@@ -541,6 +575,8 @@ ul.facts li{font-size:15px;line-height:1.5}
       </table>
     </div>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>하루 2시간·8시간 월 전기요금 — 누진 반영</h2>
@@ -652,7 +688,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </details>
   </section>
 
-  <section class="whybox">
+  <details class="criteria">
+    <summary>선정·탈락 기준 원문 보기</summary>
+    <div class="cbody">
+<section class="whybox">
     <h2><span class="ico">📋</span>선정 기준 · 탈락한 제품과 이유</h2>
     <p class="h2lead">실속살림은 소비자원 탄소전기매트 10종 시험의 선호도 상위 브랜드 가운데 1인용 4종(한일·일월·곰표한일·경동나비엔)을 골랐고, 탈락 제품은 이유와 함께 아래에 적었습니다(확인 2026-12-27).</p>
     <ul>
@@ -668,6 +707,8 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><b>탈락 — 경동나비엔 EME520-SP</b>(싱글 95×195cm·105W·앱 제어·수면모드) — EME510-SP와 열선·소비전력(105W)·0.5℃ 조절이 같고 세로 15cm·앱·수면모드가 더해진 모델로, 2026-12-16 기준 275,670원으로 EME510-SP(202,740원)보다 72,930원 비싸 프리미엄 1종은 EME510-SP를 남겼습니다.</li>
     </ul>
   </section>
+    </div>
+  </details>
 
   <section class="whybox">
     <h2><span class="ico">🧭</span>이럴 땐 이 제품</h2>
@@ -703,7 +744,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </ul>
   </section>
 
-  <section class="sec" id="price-history">
+  <details class="criteria">
+    <summary>최근 가격 변동 기록 보기</summary>
+    <div class="cbody">
+<section class="sec" id="price-history">
     <h2>최근 가격 변동 기록</h2>
     <p class="h2lead">2026-12-17 한일이 20,900원까지 내렸다 12-18 27,900원으로, 12-24 곰표한일이 52,900원에서 42,900원으로, 12-21 경동나비엔이 202,740원에서 218,000원으로 바뀌었습니다(쿠팡 판매가·2026-12-27 확인).</p>
     <div class="tbl-wrap fit">
@@ -719,6 +763,8 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
     <p class="cap">2026-12-27 확인 · 바뀐 값만 날짜와 함께 새 줄로 남깁니다 · 쿠팡 판매가는 수시로 바뀝니다(한일 12-17 20,900원, 일월 12-04 37,900원 → 39,900원, 곰표한일 12-24 52,900원 → 42,900원, 경동나비엔 12-15 202,740원 → 12-21 218,000원).</p>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>자주 묻는 질문</h2>
@@ -738,12 +784,17 @@ ul.facts li{font-size:15px;line-height:1.5}
   <p class="cap">실속살림이 이 페이지의 비교표·공식 출처 기준으로 답했습니다.</p>
   </section>
 
-  <section class="sec" id="sources">
+  <details class="criteria">
+    <summary>공식 출처·각주 보기</summary>
+    <div class="cbody">
+<section class="sec" id="sources">
     <h2>공식 출처 — 각주</h2>
     <p class="h2lead">이 페이지의 모든 수치는 한국전력·한국소비자원·제품안전정보센터 등 아래 공식 출처에서 확인한 값만 사용했습니다(확인일 2026-12-25).</p>
     <p class="srcs"><b>각주 · 공식 출처</b> (확인일 2026-12-26) — 번호는 본문·표의 각주와 같습니다.</p>
     <ol class="fnlist"><li id="fn1">한국전력 사이버지점 한글 전기요금표(주택용 저압) — 2026년 4분기 <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn2">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh) <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn3">한국소비자원 「비교공감 제2025-22호 탄소전기매트」 품질비교(2025-12-11 공개·탄소매트 10종) <a href="https://www.consumer.go.kr/user/ftc/consumer/cnsmrBBS/79/selectInfoRptDetail.do?infoId=A1081252" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn4">한국소비자원 비교공감 제2025-22호 붙임1 「탄소매트 품질비교 시험평가 결과」 PDF(취침 조건 소비전력량·표시사항) <a href="https://www.consumer.go.kr/user/ftc/consumer/scCmmUtil/79/userFileInfoDownload.do?fileDetailSn=01&amp;fileGroupNo=000224849&amp;funcType=colctInfoFunction" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn5">공정거래위원회·한국소비자원 겨울철 난방용품 소비자안전주의보(2025-12-04) <a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=46724" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn6">제품안전정보센터 안전인증 HH071257-25036(모델 HL-D205(25)·적합 2025-04-10·변경 2025-10-14·(주)한일의료기·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=HH071257-25036" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn7">제품안전정보센터 안전인증 HJ07079-22094K(기본 모델 IW-KM30S·적합 2023-12-14·(주)일월·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=HJ07079-22094K" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn8">제품안전정보센터 안전인증 HH071513-15008J(기본 모델 YK-100·적합 2020-07-03·변경 2022-11-17·(주)영광하이테크·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=HH071513-15008J" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn9">제품안전정보센터 안전인증 JH07487-21001(기본 모델 EME500-DP·적합 2021-09-09·(주)경동나비엔·리콜 없음) <a href="https://www.safetykorea.kr/release/certDetail?certNum=JH07487-21001" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn10">국립전파연구원 적합성평가 R-R-46A-HL-D205_25 <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-46A-HL-D205_25" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn11">국립전파연구원 적합성평가 R-R-IWG-IW-KM30S <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-IWG-IW-KM30S" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn12">국립전파연구원 적합성평가 MSIP-REM-wri-YK-100(파생모델 MSP-C100GY 포함·인증 2015-06-25) <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=MSIP-REM-wri-YK-100" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn13">국립전파연구원 적합성평가 R-R-kdn-EME520-QP(파생모델 EME510-SP 포함·인증 2023-07-04) <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-kdn-EME520-QP" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li><li id="fn14">일월지엠엘 본사 공식몰 체크그레이 워셔블 카본매트(소비자가 99,000원·판매가 49,000원) <a href="https://ilwoulshop.co.kr/product/detail.html?product_no=34" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-26)</span></li></ol>
   </section>
+    </div>
+  </details>
 
   <p class="srcnote">
     <b>다른 비교표</b> — <a href="winter-heating-compare.html">1탄: 욕실 온풍기 4종 비교(전기요금·방수등급)</a> · <a href="2027-flight-carryon-rules.html">2탄: 기내 반입 20000mAh 보조배터리 4종 비교</a> · <a href="appliance-running-cost-compare.html">3탄: 공기청정기 4종 1년 유지비 비교</a> · <a href="winter-condensation-freeze-compare.html">4탄: 창문 단열 뽁뽁이 4종 비교</a> · <a href="humidifier-compare.html">5탄: 가습기 4종 비교</a> · <a href="electric-heater-compare.html">6탄: 전기히터 4종 비교</a> · <a href="fabric-deodorizer-compare.html">8탄: 섬유탈취제 4종 비교</a> · <a href="guides.html">비교표 모음 전체 보기</a><br>

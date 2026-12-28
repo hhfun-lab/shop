@@ -119,6 +119,27 @@ ul.facts li{font-size:15px;line-height:1.5}
 .concl li{font-size:15.5px}
 }
 
+
+/* 첫 화면 정리 — 1줄 고지·접이식 비교 기준 (11탄 템플릿) */
+.topdisc{margin:6px 0 0;font-size:12px;line-height:1.5}
+.criteria{margin-top:10px;border:1px solid #E2E8F0;border-radius:12px;background:#F8FAFC}
+.criteria>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:10px 12px;font-size:13px;font-weight:800;color:#334155;letter-spacing:-.2px;line-height:1.45}
+.criteria>summary::-webkit-details-marker{display:none}
+.criteria>summary::after{content:'＋';flex:none;font-size:13px;font-weight:800;color:var(--accent);line-height:1}
+.criteria[open]>summary::after{content:'－'}
+.criteria>.cbody{padding:0 12px 12px;border-top:1px solid #E2E8F0}
+.criteria .pricerow{display:block;margin-top:10px}
+.criteria .pricerow .ref{font-size:12.5px;line-height:1.65;color:#475569}
+.criteria .disc{margin:8px 0 0;font-size:13px;line-height:1.65}
+.criteria .lead{margin:8px 0 0;font-size:13px;line-height:1.7;font-weight:600;color:#334155}
+@media(max-width:560px){.criteria .pricerow .ref{font-size:12px}}
+
+/* 하단 각주·출처·부록 접이식 — 접힌 블록 안 원문 섹션 여백 */
+.criteria>.cbody>section{margin-top:0}
+.criteria>.cbody>section>h2{margin-top:12px}
+.criteria>.cbody>section.whybox{padding:0 0 2px;border:0;border-radius:0;background:transparent}
+.criteria>.cbody>section>.tbl-wrap{margin-top:8px}
+
 </style>
 <script type="application/ld+json">
 {
@@ -283,11 +304,7 @@ ul.facts li{font-size:15px;line-height:1.5}
   </header>
   <p class="crumb">치약 › 비교표</p>
   <h1 class="pt">치약 4종 비교 — 실속살림<br>메디안 잇몸과학 vs 센소다인·2080</h1>
-  <div class="pricerow"><span class="ref">수정 2026-12-27 · 가격 2026-12-27 확인(쿠폰 전 쿠팡 판매가 — 메디안 120g×3 6,450원·센소다인 후레쉬 100g×3 9,520원·2080 시린이치약 투 140g×4 8,280원·센소다인 검케어 100g×3 23,900원) · 확인처: 쿠팡 상품 페이지·아모레몰·식약처 의약품 통합정보시스템 · 계정별 쿠폰·와우 할인은 뺀 가격<br><b style="display:inline">고른 기준</b>: 불소 함량(1,000 / 1,000 / 무불소 / 1,426ppm)·시린이·잇몸 효능 유무(식약처 허가 효능)·10g당 단가·의약외품 품목기준코드·성분·직접 사용 1종(메디안)</span></div>
-
-  <p class="disc">이 페이지의 판매처 링크는 제휴(파트너스) 링크가 아닌 공식 안내·가격 확인 링크입니다. 각 제품 상세 페이지의 ‘쿠팡에서 최저가 확인하기’ 버튼은 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 가격은 2026-12-27 확인한 쿠폰 전 기준이며 수시로 바뀝니다.</p>
-
-  <p class="lead">실속살림이 2026-12-27 확인한 결과, 불소 함량은 메디안 잇몸과학·센소다인 후레쉬가 <b>1,000ppm</b>, 2080 닥터크리닉 시린이치약 투는 <b>무불소</b>, 센소다인 센서티비티 앤 검케어는 <b>1,426ppm</b>입니다. 10g당 단가는 2080이 148원으로 가장 싸고 검케어는 797원으로 2080의 <b>5.4배</b>이며, 시린이와 잇몸(치은염·치주염 예방) 효능을 함께 허가받은 제품은 메디안·2080·검케어 셋이고 센소다인 후레쉬는 시린이만 담당합니다.</p>
+  <p class="disc topdisc">※ 쿠팡 파트너스 활동 포함(수수료 제공) · 2026-12-27 확인가 (가격 수시 변동)</p>
 
   <div class="summary concl" id="concl">
     <b>실속살림의 결론 한 줄 — 상황별로 고르면</b>
@@ -298,6 +315,20 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><span class="sit">불소 1,426ppm 최고 + 시린이·잇몸</span><span class="ar">→</span><span class="pp"><a href="sensodyne-sensitivity-gum-care.html">센소다인 센서티비티 앤 검케어</a> <b>23,900원</b></span></li>
     </ul>
   </div>
+  
+
+  <details class="criteria">
+    <summary>비교 기준·요약 원문 보기</summary>
+    <div class="cbody">
+<div class="pricerow"><span class="ref">수정 2026-12-27 · 가격 2026-12-27 확인(쿠폰 전 쿠팡 판매가 — 메디안 120g×3 6,450원·센소다인 후레쉬 100g×3 9,520원·2080 시린이치약 투 140g×4 8,280원·센소다인 검케어 100g×3 23,900원) · 확인처: 쿠팡 상품 페이지·아모레몰·식약처 의약품 통합정보시스템 · 계정별 쿠폰·와우 할인은 뺀 가격<br><b style="display:inline">고른 기준</b>: 불소 함량(1,000 / 1,000 / 무불소 / 1,426ppm)·시린이·잇몸 효능 유무(식약처 허가 효능)·10g당 단가·의약외품 품목기준코드·성분·직접 사용 1종(메디안)</span></div>
+
+  <p class="disc">이 페이지의 판매처 링크는 제휴(파트너스) 링크가 아닌 공식 안내·가격 확인 링크입니다. 각 제품 상세 페이지의 ‘쿠팡에서 최저가 확인하기’ 버튼은 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 가격은 2026-12-27 확인한 쿠폰 전 기준이며 수시로 바뀝니다.</p>
+
+  <p class="lead">실속살림이 2026-12-27 확인한 결과, 불소 함량은 메디안 잇몸과학·센소다인 후레쉬가 <b>1,000ppm</b>, 2080 닥터크리닉 시린이치약 투는 <b>무불소</b>, 센소다인 센서티비티 앤 검케어는 <b>1,426ppm</b>입니다. 10g당 단가는 2080이 148원으로 가장 싸고 검케어는 797원으로 2080의 <b>5.4배</b>이며, 시린이와 잇몸(치은염·치주염 예방) 효능을 함께 허가받은 제품은 메디안·2080·검케어 셋이고 센소다인 후레쉬는 시린이만 담당합니다.</p>
+
+  
+    </div>
+  </details>
   <div class="knum" aria-label="핵심 숫자 3개">
     <div><b>179원</b><span>메디안 120g×3 10g당 (6,450원)<br>불소 1,000ppm · 시린이+잇몸</span></div>
     <div><b>148원</b><span>2080 140g×4 10g당 (8,280원)<br>4종 최저 · 무불소</span></div>
@@ -578,7 +609,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </ul>
   </section>
 
-  <section class="whybox">
+  <details class="criteria">
+    <summary>선정·탈락 기준 원문 보기</summary>
+    <div class="cbody">
+<section class="whybox">
     <h2><span class="ico">📋</span>선정 기준 · 탈락한 제품 · 이런 분께는 비추천</h2>
     <p class="h2lead">실속살림이 직접 써 보고 촬영한 메디안과 식약처 의약외품 허가정보로 불소·효능이 확인되는 시린이·잇몸 치약 3종을 골랐고, 용량이 100~140g으로 비슷한 4종을 비교했습니다(확인 2026-12-27).</p>
     <ul>
@@ -594,6 +628,8 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><b>이런 분께는 비추천 ④</b> — 강한 청량감(시원한 감)을 최우선으로 본다면 <b>메디안 잇몸과학은 비추천</b>일 수 있습니다. 실속살림 직접 사용에서 “시원한 감이 좀 적어서 더 강했으면 좋겠다”고 적었습니다.</li>
     </ul>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>직접 사용 메모 — 메디안 잇몸과학 스트롱민트 120g</h2>
@@ -634,7 +670,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </ul>
   </section>
 
-  <section class="sec" id="price-history">
+  <details class="criteria">
+    <summary>최근 가격 변동 기록 보기</summary>
+    <div class="cbody">
+<section class="sec" id="price-history">
     <h2>최근 가격 변동 기록</h2>
     <p class="h2lead">2026-12-27 처음 등록한 쿠폰 전 쿠팡 판매가입니다. 메디안 120g×3 6,450원(10g당 179원), 센소다인 후레쉬 100g×3 9,520원(317원), 2080 140g×4 8,280원(148원), 센소다인 검케어 100g×3 23,900원(797원)입니다.</p>
     <div class="tbl-wrap fit">
@@ -650,6 +689,8 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
     <p class="cap">2026-12-27 확인 · 첫 등록만 있습니다 · 가격은 수시로 바뀌니 결제 전 판매처에서 다시 확인하세요.</p>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>핵심 질문 4개 — 숫자로 바로 답</h2>
@@ -668,7 +709,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
   </section>
 
-  <section class="sec datacard">
+  <details class="criteria">
+    <summary>비교 분석 데이터 카드 보기</summary>
+    <div class="cbody">
+<section class="sec datacard">
     <h2>HH-FUN 비교 분석 데이터 카드</h2>
     <p class="h2lead">이 페이지의 10g당 단가는 실속살림이 확인 가격 ÷ 총량 × 10으로 계산한 값이고, 불소·효능은 식약처 의약품 통합정보시스템의 의약외품 허가정보와 대조했습니다(확인 2026-12-27).</p>
     <p class="cap">2026-12-27 확인 · 이 페이지 수치의 출처와 계산 방식을 8줄로 정리했습니다</p>
@@ -688,6 +732,8 @@ ul.facts li{font-size:15px;line-height:1.5}
       </table>
     </div>
   </section>
+    </div>
+  </details>
 
   <section class="sec">
     <h2>자주 묻는 질문</h2>
@@ -704,7 +750,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
   </section>
 
-  <section class="sec" id="sources">
+  <details class="criteria">
+    <summary>공식 출처·각주 보기</summary>
+    <div class="cbody">
+<section class="sec" id="sources">
     <h2>공식 출처 — 각주</h2>
     <p class="h2lead">이 페이지의 모든 수치는 식약처 의약품 통합정보시스템·제조사 공식·쿠팡 상품 페이지 등 아래 공식 출처에서 확인한 값만 사용했습니다(확인일 2026-12-27).</p>
     <p class="srcs"><b>각주 · 공식 출처</b> (확인일 2026-12-27) — 번호는 본문·표의 각주와 같습니다.</p>
@@ -721,6 +770,8 @@ ul.facts li{font-size:15px;line-height:1.5}
 <li id="fn11">다나와 가격비교 「센소다인 센서티비티 앤 검케어 치약 100g」 상품 스펙 — 불소함량 1,426ppm, 튜브형, 등록 2026-06 <a href="https://prod.danawa.com/info/?pcode=122684115" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li>
 <li id="fn12">전자신문 「센소다인, 민감성 치아·잇몸 동시 케어 치약 출시」(2026-06-01) — 플루오르화석(Stannous Fluoride) 적용, 하루 2회·4주 이상 임상, 마이크로폼 포뮬러로 플라그 제거 <a href="https://www.etnews.com/20260601000431" target="_blank" rel="noopener">원문</a> <span class="fndate">(확인 2026-12-27)</span></li></ol>
   </section>
+    </div>
+  </details>
 
   <p class="srcnote">
     <b>다른 비교표</b> — <a href="food-waste-disposer-compare.html">9탄: 음식물처리기 4종 비교</a> · <a href="fabric-deodorizer-compare.html">8탄: 섬유탈취제 4종 비교</a> · <a href="electric-blanket-compare.html">7탄: 전기장판 4종 비교</a> · <a href="electric-heater-compare.html">6탄: 전기히터 4종 비교</a> · <a href="guides.html">비교표 모음 전체 보기</a><br>

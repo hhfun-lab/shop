@@ -84,6 +84,27 @@ ul.facts li{font-size:15px;line-height:1.5}
   .knum span{font-size:11px}
   .mcard .grid4 b{font-size:17px}
 }
+
+/* 첫 화면 정리 — 1줄 고지·접이식 비교 기준 (11탄 템플릿) */
+.topdisc{margin:6px 0 0;font-size:12px;line-height:1.5}
+.criteria{margin-top:10px;border:1px solid #E2E8F0;border-radius:12px;background:#F8FAFC}
+.criteria>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;list-style:none;padding:10px 12px;font-size:13px;font-weight:800;color:#334155;letter-spacing:-.2px;line-height:1.45}
+.criteria>summary::-webkit-details-marker{display:none}
+.criteria>summary::after{content:'＋';flex:none;font-size:13px;font-weight:800;color:var(--accent);line-height:1}
+.criteria[open]>summary::after{content:'－'}
+.criteria>.cbody{padding:0 12px 12px;border-top:1px solid #E2E8F0}
+.criteria .pricerow{display:block;margin-top:10px}
+.criteria .pricerow .ref{font-size:12.5px;line-height:1.65;color:#475569}
+.criteria .disc{margin:8px 0 0;font-size:13px;line-height:1.65}
+.criteria .lead{margin:8px 0 0;font-size:13px;line-height:1.7;font-weight:600;color:#334155}
+@media(max-width:560px){.criteria .pricerow .ref{font-size:12px}}
+
+/* 하단 각주·출처·부록 접이식 — 접힌 블록 안 원문 섹션 여백 */
+.criteria>.cbody>section{margin-top:0}
+.criteria>.cbody>section>h2{margin-top:12px}
+.criteria>.cbody>section.whybox{padding:0 0 2px;border:0;border-radius:0;background:transparent}
+.criteria>.cbody>section>.tbl-wrap{margin-top:8px}
+
 </style>
 <script type="application/ld+json">
 {
@@ -267,11 +288,8 @@ ul.facts li{font-size:15px;line-height:1.5}
 
   <p class="crumb">가습기 › 비교표</p>
   <h1 class="pt">가습기 4종 비교<br>가열식·복합식·기화식·초음파식</h1>
-  <div class="pricerow"><span class="ref">수정 2026-12-24 · 가격 2026-12-27 확인 쿠팡 판매가(조지루시 254,320원·에어메이드 149,000원·LG 퓨리케어 299,000원·샤오미 77,900원) · 2026~27년 겨울 기준, 2026년 12월 현행(한전 2026년 4분기 요금표·한국소비자원 2025년 가습기 13종 시험)<br><b style="display:inline">고른 기준</b>: 가습 방식 4종(가열식·복합식·기화식·초음파식)·물통 용량·하루 8시간 월 전기요금·필터 유지비·세척 편의·소음·화상 위험</span></div>
+  <p class="disc topdisc">※ 쿠팡 파트너스 활동 포함(수수료 제공) · 2026-12-27 확인가 (가격 수시 변동)</p>
 
-  <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
-
-  <p class="lead">실속살림이 가격과 공시값을 같은 기준으로 놓고 비교했습니다. 가습기 4종(가열·복합·기화·초음파)을 비교했습니다. 하루 8시간 월 전기요금은 조지루시 42,040원, 에어메이드 10,417원, LG 퓨리케어 866원, 샤오미 1,731원이고 1년 차 총유지비는 89,286~506,562원입니다.</p>
   <div class="summary concl" id="concl">
     <b>실속살림의 결론 한 줄 — 상황별로 고르면</b>
     <ul>
@@ -281,6 +299,19 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><span class="sit">가성비·초음파</span><span class="ar">→</span><span class="pp"><a href="xiaomi-smart-humidifier-2.html">샤오미 스마트 가습기 2</a> <b>77,900원</b></span></li>
     </ul>
   </div>
+  
+
+  <details class="criteria">
+    <summary>비교 기준·요약 원문 보기</summary>
+    <div class="cbody">
+<div class="pricerow"><span class="ref">수정 2026-12-24 · 가격 2026-12-27 확인 쿠팡 판매가(조지루시 254,320원·에어메이드 149,000원·LG 퓨리케어 299,000원·샤오미 77,900원) · 2026~27년 겨울 기준, 2026년 12월 현행(한전 2026년 4분기 요금표·한국소비자원 2025년 가습기 13종 시험)<br><b style="display:inline">고른 기준</b>: 가습 방식 4종(가열식·복합식·기화식·초음파식)·물통 용량·하루 8시간 월 전기요금·필터 유지비·세척 편의·소음·화상 위험</span></div>
+
+  <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.</p>
+
+  <p class="lead">실속살림이 가격과 공시값을 같은 기준으로 놓고 비교했습니다. 가습기 4종(가열·복합·기화·초음파)을 비교했습니다. 하루 8시간 월 전기요금은 조지루시 42,040원, 에어메이드 10,417원, LG 퓨리케어 866원, 샤오미 1,731원이고 1년 차 총유지비는 89,286~506,562원입니다.</p>
+  
+    </div>
+  </details>
   <div class="knum" aria-label="핵심 숫자 3개">
     <div><b>48.5배</b><span>하루 8시간 월 전기요금 최대 차이<br>42,040원 vs 866원</span></div>
     <div><b>77,900원</b><span>본체값 최저 샤오미<br>최고 299,000원 LG 퓨리케어</span></div>
@@ -616,7 +647,10 @@ ul.facts li{font-size:15px;line-height:1.5}
       <p class="cap">사계절 내내 하루 8시간 켜는 집은 1년 전기요금이 샤오미 20,773원, 에어메이드 125,008원, LG 퓨리케어 10,386원, 조지루시 504,484원입니다. 가장 비싼 조지루시와 가장 싼 LG 퓨리케어는 1년 전기요금만 494,098원 차이입니다. 매일 8시간 사용 기준이고, 실제 요금은 습도 조절로 가열이 켜졌다 꺼지는 시간에 따라 달라집니다(조지루시 정격 680W는 상한).</p>
     </details>
   </section>
-  <section class="whybox">
+  <details class="criteria">
+    <summary>선정·탈락 기준 원문 보기</summary>
+    <div class="cbody">
+<section class="whybox">
     <h2><span class="ico">📋</span>선정 기준 · 탈락한 제품과 이유</h2>
     <p class="h2lead">실속살림은 가습 방식이 갈리는 대표 4종(조지루시·에어메이드·LG 퓨리케어·샤오미)을 골랐고, 나머지 제품은 가격·인증·시험값 확인 가능 여부로 탈락시킨 이유를 아래에 적었습니다(확인 2026-12-27).</p>
     <ul>
@@ -634,6 +668,8 @@ ul.facts li{font-size:15px;line-height:1.5}
       <li><b>제외</b> — 정수 복합식(LG 하이드로에센셜 HY505RWLAH 70만 원대·하이드로타워 120만 원대)·공기청정 겸용(다이슨 PH05·PH2 85만~120만 원대)·발뮤다 레인(90만 원대)·벤타 LW45(80만 원대)는 가격대가 달라 뺐습니다.</li>
     </ul>
   </section>
+    </div>
+  </details>
   <section class="whybox">
     <h2><span class="ico">🧭</span>이럴 땐 이 제품</h2>
     <p class="h2lead">17㎡ 침실은 조지루시 254,320원, 넓은 방·조용함은 에어메이드 149,000원(월 10,417원), 35㎡·월 866원은 LG 퓨리케어 299,000원, 77,900원 최저가는 샤오미 77,900원입니다(확인 2026-12-27).</p>
@@ -697,7 +733,10 @@ ul.facts li{font-size:15px;line-height:1.5}
     </ul>
     </details>
   </section>
-  <section class="sec" id="price-history">
+  <details class="criteria">
+    <summary>최근 가격 변동 기록 보기</summary>
+    <div class="cbody">
+<section class="sec" id="price-history">
     <h2>최근 가격 변동 기록</h2>
     <p class="h2lead">2026-12-23 조지루시가 256,390원에서 254,320원으로 내렸고, 에어메이드는 12-23 149,000원으로 확인됐습니다(쿠팡 판매가·2026-12-27 확인).</p>
         <div class="tbl-wrap fit">
@@ -712,6 +751,8 @@ ul.facts li{font-size:15px;line-height:1.5}
     </div>
     <p class="cap">2026-12-27 확인 · 바뀐 값만 날짜와 함께 새 줄로 남깁니다 · 쿠팡 판매가는 수시로 바뀝니다(에어메이드 AMH-9002는 12-19 134,100원·12-22 138,570원·12-23 오전 149,000원, HW500DAS는 최근 17일 289,000~299,000원 사이 변동)</p>
   </section>
+    </div>
+  </details>
   <section class="sec">
     <h2>자주 묻는 질문</h2>
     <p class="h2lead">실속살림이 하루 8시간 월 전기요금(조지루시 42,040원~LG 866원)·1~3년 총유지비·필터값을 한전 2026년 4분기 저압·한국소비자원 시험 기준으로 정리했습니다(확인 2026-12-27).</p>
@@ -732,11 +773,16 @@ ul.facts li{font-size:15px;line-height:1.5}
     <p style="margin-top:12px;font-size:15px;font-weight:800"><a href="humidifier-questions.html" style="color:#1D4ED8;text-decoration:underline;text-underline-offset:2px">가습기 질문 더 보기 →</a></p>
   <p class="cap">실속살림이 이 페이지의 비교표·공식 출처 기준으로 답했습니다.</p>
   </section>
-  <section class="sec" id="sources">
+  <details class="criteria">
+    <summary>공식 출처·각주 보기</summary>
+    <div class="cbody">
+<section class="sec" id="sources">
     <h2>공식 출처 — 각주</h2>
     <p class="h2lead">이 페이지의 모든 수치는 한국전력·한국소비자원·제조사 공식 페이지 등 아래 공식 출처에서 확인한 값만 사용했습니다(확인일 2026-12-24).</p>
     <p class="srcs"><b>공식 출처 · 확인일 2026-12-24</b> — <a href="https://www.kca.go.kr/home/sub.do?menukey=4002&amp;mode=view&amp;no=1003943880" target="_blank" rel="noopener">한국소비자원 보도자료 「가습기 13개 제품 비교정보 제공」(2025-10-30)</a> · <a href="https://zojirushi.co.kr/product/%EC%A1%B0%EC%A7%80%EB%A3%A8%EC%8B%9C-%EA%B0%80%EC%97%B4%EC%8B%9D-%EA%B0%80%EC%8A%B5%EA%B8%B0-31l-eedch35k/105/" target="_blank" rel="noopener">조지루시코리아 공식 제품 페이지 EE-DCH35K(소비자가 289,000원)</a> · <a href="https://airmade.co.kr/product/999%EC%82%B4%EA%B7%A0%EA%B0%80%EC%8A%B5-%EC%9E%90%EB%8F%99-%EC%97%B4%ED%92%8D-%EA%B1%B4%EC%A1%B0-%EC%97%90%EC%96%B4%EB%A9%94%EC%9D%B4%EB%93%9C-%EA%B0%80%EC%97%B4-%EC%82%B4%EA%B7%A0-9l-%EB%B3%B5%ED%95%A9%EC%8B%9D-%EA%B0%80%EC%8A%B5%EA%B8%B0-%EC%95%84%EC%BF%A0%EC%95%84%EB%A7%88%EB%A6%B0-9002/237/category/1/display/2/" target="_blank" rel="noopener">에어메이드 공식몰 아쿠아마린 9002</a> · <a href="https://www.lge.co.kr/product/humidifiers/hw500das-akor1" target="_blank" rel="noopener">LG전자 공식 제품 페이지 HW500DAS(자연기화식·5L·505cc·14W·35㎡·KC SM07044-13001·MSIP-REM-LGE-LAW-A049SV)</a> · <a href="https://www.lge.co.kr/product/care-accessories/humidifier-airwasher/ADQ73794001" target="_blank" rel="noopener">LG전자 공식 소모품 가습기 수분디스크 ADQ73794001(89,300원·할인 전 94,100원)</a> · <a href="https://www.lge.co.kr/product/care-accessories/humidifier-airwasher/MDJ63687601" target="_blank" rel="noopener">LG전자 공식 소모품 가습기 큰먼지필터 MDJ63687601(6,900원·쿠폰가 6,500원)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-humidifier-2/" target="_blank" rel="noopener">Xiaomi 대한민국 공식 제품 페이지 스마트 가습기 2(UV-C 99.9%·4.5L·350mL/h·32dB·32시간)</a> · <a href="https://www.mi.com/kr/product/xiaomi-smart-humidifier-2/specs/" target="_blank" rel="noopener">Xiaomi 공식 사양 페이지 MJJSQ05DY(28W·4.5L·1.57kg·Φ190×335mm·KC R-R-Dee-MJJSQ05DY·HU072278-22020C)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=HU072278-22020C" target="_blank" rel="noopener">제품안전정보센터 안전확인 HU072278-22020C(MJJSQ05DY·적합)</a> · <a href="https://www.safetykorea.kr/release/certDetail?certNum=SM07044-13001" target="_blank" rel="noopener">제품안전정보센터 안전확인 SM07044-13001(LG 가습기·적합)</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=R-R-Dee-MJJSQ05DY" target="_blank" rel="noopener">국립전파연구원 적합성평가 R-R-Dee-MJJSQ05DY</a> · <a href="https://www.rra.go.kr/ko/license/A_b_popup_keyno.do?key_no=MSIP-REM-LGE-LAW-A049SV" target="_blank" rel="noopener">국립전파연구원 적합등록 MSIP-REM-LGE-LAW-A049SV</a> · <a href="https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp" target="_blank" rel="noopener">한국전력 사이버지점 한글 전기요금표(주택용 저압/고압)</a> · <a href="https://www.kepco.co.kr/home/media/newsroom/notice/boardView.do?boardMngNo=14&amp;boardNo=2759" target="_blank" rel="noopener">한국전력 2026년 4분기 연료비조정단가 산정내역(+5.0원/kWh)</a></p>
   </section>
+    </div>
+  </details>
 
   <p class="srcnote">
     <b>다른 비교표</b> — <a href="winter-heating-compare.html">1탄: 욕실 온풍기 4종 비교(전기요금·방수등급)</a> · <a href="2027-flight-carryon-rules.html">2탄: 기내 반입 20000mAh 보조배터리 4종 비교</a> · <a href="appliance-running-cost-compare.html">3탄: 공기청정기 4종 1년 유지비 비교</a> · <a href="winter-condensation-freeze-compare.html">4탄: 창문 단열 뽁뽁이 4종 비교</a> · <a href="guides.html">비교표 모음 전체 보기</a><br>
