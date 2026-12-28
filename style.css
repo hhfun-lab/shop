@@ -343,7 +343,7 @@ sup a, .fnref a, a.pickgo, a.cta{text-decoration:none}
 .nfmain .nflist .xlink{margin-top:0}
 /* A-4 모바일 터치 타깃 44px */
 @media (max-width:700px){
-  .faq summary{padding:11px 0}
+  .faq summary{padding:12px 0}
   .criteria>summary{min-height:44px}
   .pickgo,.finalbtns .pickgo{display:flex;align-items:center;justify-content:center;min-height:44px}
   .pnav a{height:auto;min-height:44px}
